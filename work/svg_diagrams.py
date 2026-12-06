@@ -2,7 +2,7 @@
 
 def _wrap(body, w=280, h=190, viewbox=None):
     vb = viewbox or f"0 0 {w} {h}"
-    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{vb}" role="img" aria-hidden="true">{body}</svg>'
+    return f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="{vb}" role="img" aria-hidden="true">{body}</svg>'
 
 
 def _car(x, y, rot, color, label):
