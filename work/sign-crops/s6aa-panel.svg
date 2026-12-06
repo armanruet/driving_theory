@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120" width="200" height="120">
+<rect x="4" y="4" width="192" height="112" rx="12" fill="#ffffff" stroke="#111827" stroke-width="5"/>
+  <rect x="26" y="28" width="148" height="34" rx="6" fill="#111827"/>
+  <text x="100" y="52" text-anchor="middle" font-family="Arial,sans-serif" font-weight="900" font-size="22" fill="#fde047" letter-spacing="3">TAXI</text>
+  <text x="100" y="84" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="13" fill="#111827">+ Ambulances · Médecins</text>
+  <text x="100" y="102" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="11.5" fill="#607580">Modèle 6aa (under D,10)</text>
+</svg>

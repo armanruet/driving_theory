@@ -1,0 +1,33 @@
+# OS & editor junk
+.DS_Store
+Thumbs.db
+
+# Large source PDFs & scraped reference dumps
+*.pdf
+*.txt
+guichet.html
+transports-code.html
+snca-demo.html
+snca-demo.js
+
+# Local backup / duplicate HTML outputs
+Luxembourg-Category-B-Theory-Guide.html
+Luxembourg-Category-B-Theory-Guide.before-corrections.html
+work/backup-before-review/
+
+# Intermediate PDF renders, unused crops & QA artifacts
+work/pages/
+work/sign-crops/*-original.webp
+work/source-bbox.html
+work/print-check.*
+work/*.png
+work/browser-test-results.json
+work/review-browser-results.json
+work/link-check.json
+work/reviewed-link-check.json
+work/crop-report.json
+work/__pycache__/
+work/extract_signs.py
+work/generate_questions.py
+work/browser_test.py
+work/review_browser_test.py

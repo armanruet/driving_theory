@@ -1,0 +1,235 @@
+# Luxembourg sign atlas. code|plain-English name|rule or recognition cue
+A,1a|Dangerous bend|Slow down for a bend in the direction shown by the symbol.
+A,1b|Double bend or series of bends|The first bend follows the direction shown; reduce speed and keep your lane.
+A,2|Steep descent|The percentage shows the steepest gradient. Use engine braking and avoid overheating the brakes.
+A,3|Steep ascent|The percentage shows the steepest gradient. Expect slow vehicles and limited overtaking opportunities.
+A,4a|Road narrows on both sides|Both road edges move inward; reduce speed and prepare to merge or yield.
+A,4b|Road narrows on one side|The symbol shows which side narrows. Mirror, signal and merge only when safe.
+A,6|Quay or unprotected riverbank|The road leads to water. Approach slowly and avoid leaving the carriageway.
+A,7a|Uneven or damaged road|Reduce speed and expect poor surface conditions.
+A,7b|Road hump or raised bridge|Slow before the hump to retain control and protect the vehicle.
+A,7c|Dip or depression|Slow before the dip, especially when loaded or driving a low vehicle.
+A,8|Slippery road|Increase distance, brake gently and avoid sudden steering or acceleration.
+A,9|Loose chippings|Expect gravel spray and reduced grip; keep distance and protect the windscreen.
+A,10|Falling rocks or stones on the road|Watch both the slope and carriageway and be ready to stop safely.
+A,11a|Pedestrian crossing ahead|Approach at moderate speed and be prepared to stop for intending or crossing pedestrians.
+A,11b|Pedestrian-and-cyclist crossing ahead|Be prepared to stop for pedestrians or cyclists intending to cross or already crossing.
+A,12|Pedestrians and cyclists entering or crossing|Warns of a shared crossing/entry point or a ford-like crossing ahead.
+A,12a|Pedestrians particularly likely to enter or cross|Variant of A,12 emphasising locations frequently used by pedestrians.
+A,12b|Cyclists particularly likely to enter or cross|Variant of A,12 emphasising locations frequently used by cyclists.
+A,12c|Horse riders entering or crossing|Slow down, leave space and avoid noise or sudden movement that may frighten horses.
+A,13|Children|Expect unpredictable movement; reduce speed and increase observation near schools, parks and playgrounds.
+A,14|Wild animals|Reduce speed and watch for animals, especially at dawn, dusk and night.
+A,14a|Domestic or farm animals|Expect animals on or entering the road; slow, leave space and stop if needed.
+A,15|Roadworks|Expect workers, changed lanes, temporary markings and lower speed limits. Yellow temporary markings override white ones.
+A,16a|Traffic lights ahead|Prepare to obey coloured light signals even if the junction initially appears clear.
+A,17|Reduced visibility|Weather or another cause may reduce visibility. Slow and use appropriate lights.
+A,18|Crosswind|Hold the wheel firmly, reduce speed and allow space, especially for high-sided vehicles and cyclists.
+A,19|Two-way traffic ahead|A one-way arrangement ends or two-way traffic begins on the same carriageway.
+A,20a|Traffic queues likely|Look well ahead, increase safe spacing and use hazard lights if required when joining the rear of a queue.
+A,20b|Temporary road obstruction|Expect one or more vehicles obstructing the carriageway; approach ready to stop.
+A,21|Other danger|Read any supplementary panel for the specific danger and adapt your driving.
+A,22a|Priority junction ahead—crossroads|You are on the priority road; the thick line shows its configuration. Do not assume right-hand priority applies.
+A,22b|Priority junction ahead—side road|The thick line shows your priority route and the layout of the non-priority approach.
+A,22c|Priority junction ahead—staggered junction|Read the thick priority route carefully; your road may bend through the junction.
+A,23|Right-hand priority junction ahead|Unless another rule or sign says otherwise, yield to traffic approaching from the right.
+A,24|Roundabout ahead|Prepare for the direction of circulation and any B,1/B,2a signs. Do not assume the circulating traffic always has priority.
+A,25|Level crossing with barriers ahead|Approach carefully and never enter when barriers/lights prohibit passage or your exit is blocked.
+A,26|Level crossing without barriers ahead|Look and listen for rail traffic and follow any STOP or St Andrew’s Cross instructions.
+A,27a|Level-crossing countdown marker|Distance/countdown marker used with A,25 or A,26; usually the first of three markers.
+A,27b|Level-crossing countdown marker|Intermediate countdown marker, placed about two-thirds of the way from A,27a to the crossing.
+A,27c|Level-crossing countdown marker|Final countdown marker, placed about one-third of the way from A,27a to the crossing.
+A,28|Tramway intersection ahead|Expect rail vehicles. Never stop on tracks and yield as signs or signals require.
+A,29|Bus stop ahead|Expect buses, passengers and people stepping into the road; slow and be ready to stop.
+B,1|Give way|Yield to drivers on the carriageway you approach, in both directions. At a cycle crossing, yield to cyclists crossing or intending to cross.
+B,2a|STOP|Make a genuine full stop at the marked line or observation point, then yield. At a cycle crossing, stop and yield to cyclists crossing or intending to cross.
+B,3|Priority road|You have priority at successive intersections, unless another higher instruction applies. The side roads should have B,1 or B,2a.
+B,4|End of priority road|Priority-road status ends. Apply the signs or default priority rules at following junctions.
+B,5|Give way to oncoming traffic at a narrow passage|Do not enter if you would force oncoming traffic to stop. B,6 normally governs the opposite direction.
+B,6|Priority over oncoming traffic at a narrow passage|You have priority, but enter only if the passage is clear and safe.
+B,7a|St Andrew’s Cross—single-track railway|At an unsignalled crossing, clear the railway immediately for an approaching rail vehicle.
+B,7b|St Andrew’s Cross—multiple-track railway|As B,7a, but marks a crossing with more than one railway track.
+C,1a|No entry|Entry is prohibited from your direction. It does not automatically prohibit vehicles already travelling the permitted way.
+C,2|Road closed in both directions except residents and suppliers|Access is banned in both directions except the exempt local access stated by law or a supplementary panel.
+C,2a|Road closed in both directions|Access is prohibited to vehicles and animals, with only specific works or other legal exceptions.
+C,3a|No motor vehicles except two-wheeled motorcycles and mopeds|Cars are prohibited; the exception covers two-wheeled motorcycles without sidecars and mopeds.
+C,3b|No motorcycles|Motorcycles may not enter.
+C,3c|No cycles|Cycles may not enter; do not confuse this with a cycle-compulsory blue circle.
+C,3d|No mopeds|Mopeds may not enter.
+C,3e|No goods vehicles|Goods vehicles may not enter. A marked tonnage limits the prohibition by maximum authorised mass.
+C,3f|No motor vehicles towing the specified trailer|Applies to a trailer other than a semi-trailer or single-axle trailer; tonnage can further qualify the restriction.
+C,3fbis|No motor vehicles towing any trailer or semi-trailer|A tonnage inscription can restrict the ban by trailer maximum authorised mass.
+C,3g|No pedestrians|Pedestrians must not enter this part of the road.
+C,3h|No animal-drawn vehicles|Animal-drawn vehicles may not enter.
+C,3j|No handcarts|Handcarts may not enter.
+C,3k|No tractors or self-propelled machinery|These vehicles may not enter.
+C,3l|No vehicles carrying explosive or readily flammable products|A supplementary panel may specify the quantity at which the ban applies.
+C,3m|No vehicles carrying water-polluting products|A supplementary panel may specify the quantity at which the ban applies.
+C,3n|No vehicles carrying placarded dangerous goods|Applies to dangerous loads requiring special danger signs under dangerous-goods rules.
+C,4a|Two classes of users prohibited|Read both pictograms together; the sign bans the two categories illustrated.
+C,4b|Three classes of users prohibited|Read all three pictograms together. This model is only installed inside built-up areas.
+C,5|Maximum vehicle width|Vehicles wider than the dimension shown may not enter.
+C,6|Maximum vehicle height|Vehicles higher than the dimension shown, including their load, may not enter.
+C,7|Maximum actual laden weight|Vehicles whose actual laden weight exceeds the tonnage shown may not enter.
+C,8|Maximum actual axle weight|No vehicle may enter if an axle’s actual weight exceeds the value shown.
+C,9|Maximum vehicle or combination length|Vehicles or combinations longer than the length shown may not enter.
+C,10|Minimum following interval|Motor vehicles must maintain at least the distance shown between vehicles.
+C,11a|No left turn|Continue using a permitted direction; plan another route rather than turning left.
+C,11b|No right turn|Continue using a permitted direction; plan another route rather than turning right.
+C,12|No U-turn|Do not turn to travel back in the opposite direction.
+C,13aa|No overtaking|Motor vehicles must not overtake other motor vehicles, apart from the statutory two-wheeled exceptions shown by the rule.
+C,13ba|No overtaking by heavy goods vehicles|Goods vehicles over 3.5 tonnes must not overtake motor vehicles, subject to the stated two-wheeled exceptions and any weight panel.
+C,14|Maximum speed limit|The number is a maximum, never a target. Lower limits, weather and safe control still apply.
+C,15|No audible warning|Do not use the horn except where a general safety rule genuinely requires a warning.
+C,16|Compulsory stop—customs or other control|Do not pass the indicated post without stopping. Other wording can identify another type of compulsory stop.
+C,17a|End of all moving-vehicle prohibitions|Earlier prohibitions applying to moving traffic end here, except rules independently imposed elsewhere.
+C,17b|End of speed limit|The preceding C,14 limit ends; apply the next sign or the general default maximum.
+C,17c|End of general overtaking prohibition|The prohibition corresponding to C,13aa ends.
+C,17d|End of goods-vehicle overtaking prohibition|The prohibition corresponding to C,13ba ends.
+C,18|No parking|Parking is forbidden; a single diagonal slash distinguishes it from no stopping. Additional panels can alter time/scope.
+C,19|No stopping or parking|The red X means both stopping and parking are prohibited, subject to supplementary conditions.
+C,20a|Alternate parking—first half of month|Parking prohibition on this side normally applies from 08:00 on day 1 until day 16; a panel may alter the time.
+C,20b|Alternate parking—second half of month|Parking prohibition on this side normally applies from 08:00 on day 16 until the next first-half period.
+D,1a|Compulsory direction(s)|Follow only a direction shown by an arrow on your sign or lane.
+D,2|Pass on the required side|Keep to the side of the obstruction or refuge indicated by the arrow.
+D,3|Roundabout circulation compulsory|Circulate in the arrow direction around the central island; normally anticlockwise in right-hand traffic.
+D,4|Compulsory cycle path or cycle lane|Reserved for cycles; cyclists must use it where required and other vehicles must not.
+D,4a|End of compulsory cycle path or lane|The compulsory route reservation ends.
+D,5|Compulsory pedestrian path|Reserved for pedestrians, who must use it where the legal conditions apply; other users may not.
+D,5a|Compulsory segregated pedestrian-and-cycle path|Each group uses its marked side; the white line or surface separates them.
+D,5b|Compulsory shared pedestrian-and-cycle path|Both groups share the path and must not endanger or unnecessarily obstruct each other.
+D,5c|End of compulsory pedestrian path|The pedestrian-path obligation and reservation end.
+D,5aa|End of compulsory separated shared path|Ends the D,5a separated pedestrian/cycle arrangement.
+D,5ba|End of compulsory shared path|Ends the D,5b common pedestrian/cycle arrangement.
+D,6|Compulsory bridleway|Reserved for horse riders where legally compulsory; other users may not enter.
+D,6a|End of compulsory bridleway|The bridleway obligation and reservation end.
+D,7|Minimum speed|Travel at least the indicated speed when traffic and safety permit; never confuse it with a target or maximum.
+D,8|End of minimum speed|The D,7 requirement ends.
+D,9|Snow chains compulsory|Affected motor vehicles must use chains on at least two driven wheels.
+D,9a|End of compulsory snow chains|The D,9 requirement ends.
+D,10|Lane reserved for public service and school transport|Other users may not enter unless a supplementary panel authorises their category.
+D,10a|End of reserved public-transport lane|The D,10 reservation ends.
+D,11|Tram-only lane|Other road users may not use the tram lane unless specific rules or panels allow crossing/access.
+D,11a|End of tram-only lane|The D,11 reservation ends.
+D,12|Compulsory direction for dangerous-goods vehicles|Vehicles carrying placarded dangerous goods must follow the direction shown by the arrow.
+E,9a|Built-up area begins|The general 50 km/h default now applies unless another valid sign imposes a different limit.
+E,9b|Built-up area ends|The default rural-road limit applies after the sign unless signs specify otherwise.
+E,10|Route confirmation|Confirms the direction to the named destinations and may show distances.
+E,10a|Route confirmation with road identification|Confirms route/destination information and may show remaining distances.
+E,11a|Pedestrian crossing at the sign|Marks the actual zebra crossing. Stop for pedestrians intending to enter or already crossing when unregulated.
+E,11b|Pedestrian-and-cyclist crossing at the sign|Marks the actual combined crossing; both groups receive the statutory protection described in Lesson 5.
+E,11c|Pedestrian underpass or overpass|Shows nearby grade-separated pedestrian access.
+E,12a|Hospital ahead|Take care and avoid unnecessary noise near a medical establishment.
+E,12b|Hospital zone or alternative hospital indication|Drive quietly and cautiously near medical facilities.
+E,13a|One-way road|Travel only in the permitted direction indicated.
+E,13b|One-way road with directional arrow|Follow the one-way route shown by the long arrow.
+E,14|No through road|The road is a dead end or cannot be used as a through route for your vehicle.
+E,15|Motorway begins|Special motorway rules begin here: access, no reversing/U-turns and the default speed regime.
+E,16|Motorway ends|Motorway-specific rules cease; adapt early to ordinary-road conditions and limits.
+E,17|Road for motor vehicles begins|Special rules for this road class begin, including access and no-reversing rules.
+E,18|End of road for motor vehicles|Those special rules end.
+E,18a|Bicycle street|Maximum 30 km/h; motor vehicles must not overtake another vehicle or endanger/obstruct cyclists.
+E,18aa|End of bicycle street|The special bicycle-street rules end.
+E,19|Bus stop|Expect passengers and bus manoeuvres. General stopping/parking restrictions apply nearby.
+E,20|Tram stop|Expect passengers, tram movements and nearby stopping restrictions.
+E,21a|Crawler/slow lane|Specified vehicles must use the slow lane from this point; read any weight or vehicle panel.
+E,21b|School crossing patrol|A crossing where authorised patrols may help schoolchildren cross.
+E,21c|Public lighting switches off at night|The sign may show the switch-off time; do not rely on street lighting remaining on.
+E,21d|Motorway route number|Blue route identification panel for a motorway.
+E,21da|European route number|Green route identification panel; it can accompany another route marker.
+E,21db|National road number|Red national-road route identification panel.
+E,21dc|Secondary road (Chemin Repris / CR) number|Yellow route identification panel for a Luxembourg Chemin Repris (CR) secondary road.
+E,22a|Diversion direction|Follow the signed diversion route; variants identify destinations or street names.
+E,23|Parking|Shows a parking place. Supplementary panels can impose duration, direction or disc conditions.
+E,23a|Covered parking|Shows a covered parking place; panels may add conditions or directions.
+E,23b|Park and ride|Parking connected with public transport; follow panels for conditions/directions.
+E,23c|Park and ride—with transport symbol|Parking from which users can take the indicated public transport.
+E,23d|Park and ride—alternative layout|Parking connected to public transport; read the accompanying route information.
+E,24a|Physical end of road or barrier|Marks the drivable end of a road with alternate stripes.
+E,24b|Chevron or sharp-deviation marker|Shows the road’s course at a bend or narrowing; pass on the open side.
+E,24c|Bifurcation or obstacle marker board|Warns of a split/narrowing and guides the carriageway direction; works variants exist.
+E,24d|Traffic cone|Delimits works frontally or laterally. Follow the open channel, never the cone line.
+E,25a|Residential zone begins|20 km/h. Pedestrians may use the full width; parking only at signed/marked places.
+E,25b|Residential zone ends|The special residential-zone rules cease.
+E,26a|Meeting/shared zone begins|20 km/h. Do not endanger or obstruct pedestrians; park only where authorised.
+E,26b|Meeting/shared zone ends|The special meeting-zone rules cease.
+E,27a|Pedestrian zone begins|20 km/h for authorised vehicles. Yield to pedestrians, use the shortest route and observe access/parking conditions.
+E,27b|Pedestrian zone ends|The special pedestrian-zone rules cease.
+E,28a|Tunnel begins|Special tunnel rules apply; default maximum 90 km/h on motorways, no reversing or U-turns, and required lighting.
+E,28b|Tunnel ends|The special tunnel rules cease; adapt to the following road.
+E,29|Emergency stopping place|Reserved for emergency stopping—not ordinary parking or a picnic stop.
+E,30a|Emergency station with fire extinguisher|Shows the location of emergency equipment.
+E,30b|Emergency station with emergency telephone|Shows an emergency-call point.
+E,31a|Emergency exit|Shows an emergency exit; mirror-image variants identify its side.
+E,31b|Direction and distance to emergency exit|Follow the arrow and distance to the nearest emergency exit.
+E,31c|Distance to emergency exits in both directions|Shows the nearest exits in each direction; tunnel installations are repeated regularly.
+F,2|Repair station nearby|Service/repair facilities are close; no special priority is created.
+F,4a|Petrol station nearby|Fuel available nearby.
+F,4b|LPG available nearby|Filling station with liquefied petroleum gas.
+F,4c|CNG available nearby|Filling station with compressed natural gas.
+F,4d|LNG available nearby|Filling station with liquefied natural gas.
+F,4e|Hydrogen available nearby|Filling station with hydrogen.
+F,4f|Fuel and electric charging nearby|Station with electric-vehicle charging points.
+F,5|Hotel or motel nearby|Accommodation information.
+F,6|Restaurant nearby|Restaurant information.
+F,7|Bar or cafeteria nearby|Refreshment information.
+F,8|Picnic area nearby|Picnic facilities information.
+F,9|Walking-excursion starting point nearby|A walking route starts nearby; average duration may be shown.
+F,10|Campsite nearby|Camping information.
+F,11|Caravan site nearby|Caravan-site information.
+F,12|Camping and caravan site nearby|Combined camping and caravan information.
+F,13|Youth hostel nearby|Youth-hostel information.
+F,14a|Named locality or site begins|Identifies a place/site; do not automatically equate this with the E,9a built-up-area speed rule.
+F,14b|Named locality or site ends|Ends the named locality/site and may name the next one.
+F,15|Footway parking authorised|Only as illustrated/marked and for vehicles up to 3.5 tonnes; never generalise it to other pavements.
+F,16|Shoulder not passable|Do not use the shoulder as a running surface.
+F,17|Escape lane|Shows an emergency escape lane on a steep descent, normally with distance information.
+F,18a|Recommended speed|An advisory—not compulsory—speed when conditions permit; safe control still takes priority.
+F,18b|End of recommended speed|The F,18a advisory ends.
+F,19a|Advised cycle path|Reserved for cycles but cyclists are not legally obliged to use it; other vehicles may not use it.
+F,19aa|End of advised cycle path|The F,19a arrangement ends.
+F,20a|Advised segregated shared pedestrian/cycle path|Reserved for both groups but use is not compulsory; remain on the side allocated to each group.
+F,20aa|End of advised segregated shared path|The F,20a arrangement ends.
+F,20b|Advised common shared pedestrian/cycle path|Reserved for both groups but use is not compulsory; share without endangering or obstructing each other.
+F,20ba|End of advised common shared path|The F,20b arrangement ends.
+F,20c|Advised carpool lane|Reserved for qualifying carpool vehicles with at least the occupancy shown; use is advisory, not compulsory for eligible drivers.
+F,20ca|End of advised carpool lane|The F,20c arrangement ends.
+F,21a|Drinking-water protection zone begins|Drivers carrying water-polluting substances must exercise heightened care to prevent groundwater contamination.
+F,21aa|End of drinking-water protection zone|The F,21a drinking-water protection zone ends.
+F,22|General speed limits in Luxembourg (border sign)|Summarises ordinary national speed defaults (50 built-up, 90 rural, 130/110 motorway dry/rain). Renumbered from F,19 in 2024.
+F,23|General speed limits for heavy & coupled vehicles|Summarises national speed limits (75 rural, 90 motorway) for vehicles > 7.5 t and applicable coupled/heavy classes.
+G,1a|Lane-specific danger warning|A hazard applies only to the lane(s) carrying that warning in the arrow diagram.
+G,1b|Lane-specific danger warning—alternative layout|Read the arrows and embedded warning together; apply it only where indicated.
+G,2a|Lane-specific prohibition or restriction|The displayed prohibition/restriction applies to the marked lane(s).
+G,2b|Lane-specific prohibition or restriction—alternative layout|Use the arrows to identify which lanes the rule governs.
+G,3a|Lane-specific obligation|The displayed obligation applies only to the indicated lane(s).
+G,3b|Lane-specific obligation—alternative layout|Follow the mandatory instruction on your indicated lane.
+G,4a|Lane-specific information|The information indication applies only where the arrows identify it.
+G,4b|Lane-specific information—alternative layout|Read the information with its lane arrows.
+G,5a|Works lane layout|Follow the work-zone arrows and temporary lane configuration; do not rely on the normal lane pattern.
+G,5b|Works lane layout—alternative configuration|Follow the modified path shown, including contraflow arrangements where indicated.
+H,1|Start of zone|The sign’s indicated prohibition, restriction, obligation or parking rule applies throughout the zone.
+H,2|End of zone|The rules introduced by the zonal sign end; a new zone can begin here with its own sign.
+H,3a|Bus station begins—layout A|A reserved bus-station arrangement begins; symbols identify served public transport.
+H,3b|Bus station begins—layout B|Reserved bus-station arrangement with the indicated transport modes.
+H,3c|Bus station begins—layout C|Reserved bus-station arrangement with the indicated transport modes.
+H,4a|End of bus station—layout A|The corresponding H,3a reservation ends.
+H,4b|End of bus station—layout B|The corresponding H,3b reservation ends.
+H,4c|End of bus station—layout C|The corresponding H,3c reservation ends.
+S,0|Priority road configuration panel (Panneau de configuration)|Complements B,3, B,1 or B,2a where a priority road bends. The thick line is the priority road; thin lines are non-priority approaches. Indicate when following the bend.
+S,1|Model 1 · User or vehicle-class scope|Limits the main sign strictly to the pictured user, vehicle class or weight threshold (e.g. goods vehicles > 3.5 t).
+S,1ev|Model 1 · Electric vehicles while charging|Reserves the bay strictly for electric or plug-in hybrid vehicles actively connected to the charging point.
+S,2|Model 2 · Delivery / loading bays|Under C,18 reserves marked bays for stopping/deliveries during stated hours; under E,27a restricts supplier entry hours in a pedestrian zone.
+S,3a|Model 3a · Distance ahead|The hazard, prohibition or rule shown on the main sign begins at the stated distance ahead (not over a length).
+S,3b|Model 3b · Section length (with vertical arrows)|The hazard or rule applies continuously over the stated length starting at the sign. Do not confuse with Model 3a distance ahead.
+S,3c|Model 3c · Prohibition starts here (upward arrow)|Under C,18 or C,19, marks the exact starting point of the parking/stopping prohibition in the travel direction.
+S,3d|Model 3d · Prohibition ends here (downward arrow)|Under C,18 or C,19, marks the exact end of the parking/stopping prohibition.
+S,3e|Model 3e · Prohibition continues before & after (double arrow)|Under C,18 or C,19, reminds you that the prohibition applies both before and after the sign.
+S,4|Model 4 · Days and time window|Restricts the main sign to the stated days (Lu–Ve = Mon–Fri) and hours. Outside that window, ordinary general rules apply.
+S,5|Model 5 · Exception (excepté)|Exempts the named or pictured category (e.g. riverains = residents, fournisseurs = suppliers, cycles) from the main sign.
+S,6a|Model 6a · Cycles permitted on bus lane or pedestrian zone|Under D,10 or E,27a, authorises cyclists to ride on the reserved public-transport lane or inside the pedestrian zone.
+S,6aa|Model 6aa · Taxis, ambulances & doctors on bus lane|Under D,10, authorises taxis, ambulances, doctors on duty and driving-school buses/coaches to use the bus lane.
+S,6ac|Model 6ac · Carpool permission (covoiturage)|Authorises qualifying carpool vehicles carrying at least the indicated minimum number of occupants (e.g. 2+ or 3+) on the reserved lane.
+S,7a|Model 7a · Compulsory blue parking disc|Parking is free only up to the stated duration using a standard blue disc set to the next half-hour immediately upon immobilisation.
+S,7b|Model 7b · Paid parking (ticket machine / app)|Under C,18 or E,23–E,23d, requires paying the parking fee via ticket dispenser or authorised payment app.
+S,8|Model 8 · Unexpected black ice / snow|Placed under A,8 to warn specifically of unexpected black ice, frost or snow patches on bridges, shaded bends or exposed stretches.
