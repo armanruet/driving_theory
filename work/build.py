@@ -47,6 +47,7 @@ for key in order:
     family = sign['code'][0].upper()
     search = ' '.join([sign['code'], sign['title'], sign['meaning']])
     cards.append(f'''<article class="sign-card" data-family="{family}" data-code="{html.escape(sign['code'], quote=True)}" data-title="{html.escape(sign['title'], quote=True)}" data-meaning="{html.escape(sign['meaning'], quote=True)}" data-search="{html.escape(search, quote=True)}">
+      <button class="card-star" type="button" aria-label="Save {html.escape(sign['code'], quote=True)}" aria-pressed="false">☆</button>
       <div class="sign-art"><img src="{data}" alt="{html.escape(sign['code'] + ': ' + sign['title'], quote=True)}" width="199" height="199" loading="lazy"></div>
       <div class="sign-meta"><span class="sign-code">{html.escape(sign['code'])}</span><h3>{html.escape(sign['title'])}</h3><p>{html.escape(sign['meaning'])}</p></div><span class="reveal-hint">Tap to reveal &amp; enlarge →</span>
     </article>''')
