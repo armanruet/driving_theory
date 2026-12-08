@@ -4,9 +4,9 @@ An independent, offline-ready, mobile-friendly English study companion for Luxem
 
 ## What's Inside
 - **12 structured reading lessons** covering signs, police injunctions (Art. 115), traffic lights & markings (Art. 109–110), priority & intersections, speed/distances, motorways/carpool lanes, vulnerable users & crossings, lighting & winter tyres, driver fitness & phone laws, vehicle safety & load overhangs, stopping/parking, emergencies, accompanied driving, trailers (B/B96/BE), and eco-driving.
-- **234 illustrated road signs & supplementary panels** with instant search, family filters, Recognition mode, and a swipeable mobile viewer.
-- **42 custom offline SVG visual diagrams** (police gestures, special lights, crossings, priority scenarios, emergency corridors, and dashboard warnings).
-- **216 original practice questions** + **234-sign flashcard generator**, with Exam Simulation mode (54 questions / 30 min), Study mode, Topic Practice, Priority Visual Drill, and a browser-saved Mistake Bank.
+- **249 illustrated road signs & supplementary panels** with instant search, family filters, Recognition mode, and a swipeable mobile viewer.
+- **43 custom offline SVG visual diagrams** (police gestures, special lights, crossings, turning positioning, priority scenarios, emergency corridors, and dashboard warnings).
+- **260 original practice questions** + **249-sign flashcard generator**, with Exam Simulation mode (54 questions / 30 min, shuffled options), Study mode, Topic Practice, Priority Visual Drill, and a browser-saved Mistake Bank.
 - **French-on-signs decoder** and **Numbers revision** quick reference.
 
 ## Rebuilding Locally

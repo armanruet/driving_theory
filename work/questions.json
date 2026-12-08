@@ -5,8 +5,8 @@
     "q": "You enter a signed meeting zone (zone de rencontre) with no additional speed sign. What maximum applies?",
     "o": [
       "20 km/h",
-      "30 km/h",
-      "50 km/h"
+      "50 km/h",
+      "30 km/h"
     ],
     "a": 0,
     "x": "The default maximum in a meeting zone (E,26a) is 20 km/h. Pedestrians may use the full width and must not be endangered or needlessly obstructed.",
@@ -17,9 +17,9 @@
     "t": "Speed",
     "q": "You are authorised to deliver goods inside a pedestrian zone. What default maximum applies?",
     "o": [
-      "50 km/h",
+      "30 km/h",
       "20 km/h",
-      "30 km/h"
+      "50 km/h"
     ],
     "a": 1,
     "x": "A pedestrian zone (E,27a) has a 20 km/h default maximum for authorised vehicles. Always yield to pedestrians.",
@@ -57,8 +57,8 @@
     "q": "On an ordinary road inside a built-up area, outside any special lower-speed zone, what default maximum applies to your car?",
     "o": [
       "50 km/h",
-      "70 km/h",
-      "90 km/h"
+      "90 km/h",
+      "70 km/h"
     ],
     "a": 0,
     "x": "The built-up-area default (from E,9a to E,9b) is 50 km/h unless signs prescribe another limit.",
@@ -69,11 +69,11 @@
     "t": "Speed",
     "q": "On an ordinary rural road outside a built-up area—not a motorway—what is a passenger car's default maximum?",
     "o": [
+      "90 km/h",
       "50 km/h",
-      "110 km/h",
-      "90 km/h"
+      "110 km/h"
     ],
-    "a": 2,
+    "a": 0,
     "x": "Outside built-up areas on ordinary roads, the passenger-car default maximum is 90 km/h.",
     "id": 6
   },
@@ -82,11 +82,11 @@
     "t": "Speed",
     "q": "Outside a built-up area, what minimum time interval must motor-vehicle drivers normally keep behind the vehicle ahead?",
     "o": [
-      "One second",
       "At least two seconds",
-      "Exactly three seconds in all conditions"
+      "Exactly three seconds in all conditions",
+      "One second"
     ],
-    "a": 1,
+    "a": 0,
     "x": "Outside built-up areas, the prescribed minimum is at least two seconds except when overtaking. Increase it in rain, fog, darkness or heavy traffic.",
     "id": 7
   },
@@ -95,12 +95,12 @@
     "t": "Police & signals",
     "q": "A traffic officer raises one arm straight up vertically. What does this signal mean?",
     "o": [
-      "Proceed slowly through the junction",
       "Stop for all road users, except those already inside the intersection who must clear it",
+      "Proceed slowly through the junction",
       "Only oncoming traffic must stop"
     ],
-    "a": 1,
-    "x": "Art. 115(a): an arm raised vertically means STOP for all users from every direction; vehicles already inside the intersection must clear it.",
+    "a": 0,
+    "x": "Art. 115.2(a): an arm raised vertically means STOP for all users from every direction; vehicles already inside the intersection must clear it.",
     "svg": "police-vertical",
     "id": 8
   },
@@ -114,7 +114,7 @@
       "No one—it is only a caution gesture"
     ],
     "a": 0,
-    "x": "Art. 115(b): outstretched horizontal arm(s) stop traffic facing the officer's front and back (cutting across the arms); parallel traffic may proceed.",
+    "x": "Art. 115.2(b): outstretched horizontal arm(s) stop traffic facing the officer's front and back (cutting across the arms); parallel traffic may proceed.",
     "svg": "police-horizontal",
     "id": 9
   },
@@ -124,11 +124,11 @@
     "q": "A police officer extends the left arm horizontally and bends the right arm at a right angle (équerre). What does this indicate?",
     "o": [
       "Compulsory stop for all lanes",
-      "Start moving / proceed in the open direction",
-      "Turn around immediately"
+      "Turn around immediately",
+      "Start moving / proceed in the open direction"
     ],
-    "a": 1,
-    "x": "Art. 115(c): left arm horizontal with right arm bent upward at 90° signals traffic in the open direction to start moving.",
+    "a": 2,
+    "x": "Art. 115.2(c): left arm horizontal with right arm bent upward at 90° signals traffic in the open direction to start moving.",
     "svg": "police-equerre",
     "id": 10
   },
@@ -137,12 +137,12 @@
     "t": "Police & signals",
     "q": "What do repeated whistle blasts from a traffic-control officer signify?",
     "o": [
+      "Permission to ignore a red light",
       "Proceed faster to clear congestion",
-      "A regulatory infraction and a compulsory stop",
-      "Permission to ignore a red light"
+      "A regulatory infraction and a compulsory stop"
     ],
-    "a": 1,
-    "x": "Art. 115(f): repeated whistle blasts signal an infraction and mean Compulsory Stop (arrêt obligatoire).",
+    "a": 2,
+    "x": "Art. 115.2(f): repeated whistle blasts signal an infraction and mean Compulsory Stop (arrêt obligatoire).",
     "svg": "police-whistle",
     "id": 11
   },
@@ -151,12 +151,12 @@
     "t": "Police & signals",
     "q": "A police officer swings a red light transversely or holds up a 'Halte Police' disc. What must you do?",
     "o": [
-      "Slow down to 30 km/h and pass carefully",
       "Make a compulsory stop",
+      "Slow down to 30 km/h and pass carefully",
       "Flash your headlights and continue"
     ],
-    "a": 1,
-    "x": "Art. 115(g): a transversely swinging red light or 'Halte Police' disc means a compulsory stop for users towards whom the light or disc face is directed.",
+    "a": 0,
+    "x": "Art. 115.2(g): a transversely swinging red light or 'Halte Police' disc means a compulsory stop for users towards whom the light or disc face is directed.",
     "svg": "police-halte",
     "id": 12
   },
@@ -166,11 +166,11 @@
     "q": "A traffic officer waves a hand repeatedly up and down towards you. What is the officer asking?",
     "o": [
       "Speed up",
-      "Slow down (ralentissez)",
-      "Reverse immediately"
+      "Reverse immediately",
+      "Slow down (ralentissez)"
     ],
-    "a": 1,
-    "x": "Art. 115(e): an up-and-down hand movement means slow down; a horizontal swinging of the arm means speed up.",
+    "a": 2,
+    "x": "Art. 115.2(e): an up-and-down hand movement means slow down; a horizontal swinging of the arm means speed up.",
     "svg": "police-speed",
     "id": 13
   },
@@ -179,11 +179,11 @@
     "t": "Lights & signals",
     "q": "You approach a steady circular red traffic light with no authorising green arrow. What must you do?",
     "o": [
-      "Stop at the stop line or before the signal and wait",
       "Continue if the road is completely empty",
-      "Turn right after stopping"
+      "Turn right after stopping",
+      "Stop at the stop line or before the signal and wait"
     ],
-    "a": 0,
+    "a": 2,
     "x": "A steady red light requires a full stop. There is no free right turn on red unless a green arrow authorises it.",
     "id": 14
   },
@@ -206,11 +206,11 @@
     "t": "Lights & signals",
     "q": "A steady red circular light is displayed together with a green horizontal arrow pointing right. What is permitted?",
     "o": [
-      "Turning right in the arrow's direction, while straight/left traffic stays stopped",
+      "Only cyclists may move",
       "Going straight ahead slowly",
-      "Only cyclists may move"
+      "Turning right in the arrow's direction, while straight/left traffic stays stopped"
     ],
-    "a": 0,
+    "a": 2,
     "x": "Art. 109: a horizontal green arrow shown beside a steady red light authorises turning in the arrow's direction.",
     "svg": "light-green-arrow",
     "id": 16
@@ -220,11 +220,11 @@
     "t": "Lights & signals",
     "q": "What does a flashing amber circular traffic light require?",
     "o": [
-      "Absolute priority over side roads",
       "Proceed with caution under the applicable signs and priority rules",
-      "Wait until the light turns green"
+      "Wait until the light turns green",
+      "Absolute priority over side roads"
     ],
-    "a": 1,
+    "a": 0,
     "x": "Flashing amber is a caution signal that grants no priority—follow the signs present or default priority to the right.",
     "id": 17
   },
@@ -233,11 +233,11 @@
     "t": "Lights & signals",
     "q": "Your green light is showing, but a traffic queue ahead would leave your car stationary inside the intersection. What should you do?",
     "o": [
+      "Move onto the pedestrian crossing to show intent",
       "Enter because green overrides obstructions",
-      "Wait before the intersection until your exit is clear",
-      "Move onto the pedestrian crossing to show intent"
+      "Wait before the intersection until your exit is clear"
     ],
-    "a": 1,
+    "a": 2,
     "x": "Even on green, you must never enter a junction or crossing if congestion will leave you blocking transverse traffic.",
     "id": 18
   },
@@ -246,11 +246,11 @@
     "t": "Lights & signals",
     "q": "At a red light, a flashing orange bicycle symbol with a right arrow is lit beside the signal. You are driving a car. May you turn right?",
     "o": [
-      "Yes, cars may follow the orange arrow if clear",
       "No—this signal authorises cyclists only (who must yield); car drivers must stay stopped at red",
+      "Yes, cars may follow the orange arrow if clear",
       "Yes, if no pedestrians are present"
     ],
-    "a": 1,
+    "a": 0,
     "x": "Art. 109.2: the flashing orange cycle-plus-arrow applies solely to cyclists. Cars remain bound by the red light and must anticipate cyclists turning.",
     "svg": "light-cycle-red",
     "id": 19
@@ -260,11 +260,11 @@
     "t": "Lights & signals",
     "q": "On a two-colour (red and green) traffic light system without an amber lens, how is the imminent change from green to red shown?",
     "o": [
-      "The green light flashes rapidly",
       "Both red and green lights illuminate simultaneously",
-      "Both lights switch off completely"
+      "Both lights switch off completely",
+      "The green light flashes rapidly"
     ],
-    "a": 1,
+    "a": 0,
     "x": "Art. 109.1: in a bicolour red/green system, simultaneous red + green replaces amber.",
     "id": 20
   },
@@ -273,11 +273,11 @@
     "t": "Lights & signals",
     "q": "On a bus or tram lane, a white horizontal bar is illuminated on the black signal box. What does it mean for the bus or tram?",
     "o": [
+      "Yield without stopping",
       "Proceed straight",
-      "Compulsory stop",
-      "Yield without stopping"
+      "Compulsory stop"
     ],
-    "a": 1,
+    "a": 2,
     "x": "Art. 109.4: horizontal white bar = stop; vertical/oblique bar = go; white disc = amber/clear; inverted triangle = yield.",
     "svg": "light-tram-bars",
     "id": 21
@@ -287,9 +287,9 @@
     "t": "Lights & signals",
     "q": "Before turning green in Luxembourg, do ordinary traffic lights display red and amber together?",
     "o": [
-      "Yes, always for two seconds",
+      "Only on motorways",
       "No—Luxembourg traffic lights switch directly from red to green",
-      "Only on motorways"
+      "Yes, always for two seconds"
     ],
     "a": 1,
     "x": "Unlike Germany, Luxembourg's standard tricolour lights switch directly from steady red to green without a red+amber phase.",
@@ -300,9 +300,9 @@
     "t": "Markings",
     "q": "A continuous white safety line runs alongside a broken white line in the centre of the road. Which rule applies?",
     "o": [
-      "Neither driver may ever cross",
+      "Both drivers may cross if overtaking a slow vehicle",
       "Each driver obeys the line on their own side",
-      "Both drivers may cross if overtaking a slow vehicle"
+      "Neither driver may ever cross"
     ],
     "a": 1,
     "x": "When continuous and broken lines are paired, you obey the line closest to your side: broken = may cross if safe; continuous = do not cross.",
@@ -314,9 +314,9 @@
     "t": "Markings",
     "q": "Temporary yellow road-works markings conflict with the permanent white lane lines. Which markings must you follow?",
     "o": [
-      "Always follow the permanent white markings",
+      "Choose whichever line is wider",
       "Follow the temporary yellow markings, which override white markings",
-      "Choose whichever line is wider"
+      "Always follow the permanent white markings"
     ],
     "a": 1,
     "x": "Yellow temporary works markings always supersede normal white road markings.",
@@ -329,10 +329,10 @@
     "q": "What do white triangular 'shark teeth' painted across your lane indicate?",
     "o": [
       "A mandatory full stop even if the road is empty",
-      "Where to yield when approaching a B,1 Give Way junction",
-      "Start of a pedestrian zebra crossing"
+      "Start of a pedestrian zebra crossing",
+      "Where to yield when approaching a B,1 Give Way junction"
     ],
-    "a": 1,
+    "a": 2,
     "x": "Transverse white triangles (shark teeth) correspond to B,1 Give Way; a solid thick transverse bar corresponds to B,2a STOP.",
     "svg": "mark-stop-yield",
     "id": 25
@@ -368,11 +368,11 @@
     "t": "Vulnerable users",
     "q": "At an uncontrolled combined pedestrian-and-cyclist crossing (E,11b), a pedestrian intends to enter and a cyclist is crossing. What must you do?",
     "o": [
-      "Stop and let both cross",
+      "Continue slowly once the cyclist passes",
       "Stop only for the pedestrian",
-      "Continue slowly once the cyclist passes"
+      "Stop and let both cross"
     ],
-    "a": 0,
+    "a": 2,
     "x": "At unregulated pedestrian (E,11a) and combined (E,11b) crossings, drivers must stop whenever a pedestrian or cyclist is crossing or signals intent to enter.",
     "svg": "cross-combined",
     "id": 28
@@ -382,11 +382,11 @@
     "t": "Vulnerable users",
     "q": "You approach a crossing marked by continuous white borders with sign B,1 or B,2a at the crossing. Who has priority here?",
     "o": [
-      "Drivers always have priority",
       "Cyclists crossing or intending to cross—yield at B,1, or stop fully and yield at B,2a",
-      "Pedestrians only"
+      "Pedestrians only",
+      "Drivers always have priority"
     ],
-    "a": 1,
+    "a": 0,
     "x": "2024 rules require B,1 or B,2a at cycle-only crossings: drivers must yield (B,1) or stop and yield (B,2a) to cyclists crossing or intending to cross.",
     "svg": "cross-cycle",
     "id": 29
@@ -396,11 +396,11 @@
     "t": "Vulnerable users",
     "q": "You approach a crossing marked with broken white squares/parallelograms (a combined ford / gué) with no traffic lights or priority signs. What is the rule?",
     "o": [
-      "Drivers must always stop before the squares",
       "Pedestrians and cyclists normally yield to road traffic, though drivers must still drive prudently and avoid danger",
-      "Motor vehicles are prohibited from crossing it"
+      "Motor vehicles are prohibited from crossing it",
+      "Drivers must always stop before the squares"
     ],
-    "a": 1,
+    "a": 0,
     "x": "At an unregulated gué (ford), pedestrians and cyclists yield to vehicles—unlike zebra/combined crossings—but drivers still owe vigilance and care.",
     "svg": "cross-gue",
     "id": 30
@@ -410,11 +410,11 @@
     "t": "Vulnerable users",
     "q": "An adult rides an electric scooter (≤ 1,000 W, max 25 km/h). How is this vehicle legally classified in Luxembourg?",
     "o": [
-      "As a pedestrian—must use the pavement only",
       "Assimilated to a cycle—cycle rules and the 1.5 m passing clearance apply",
-      "As a motorcycle requiring Category A1"
+      "As a motorcycle requiring Category A1",
+      "As a pedestrian—must use the pavement only"
     ],
-    "a": 1,
+    "a": 0,
     "x": "Art. 2 (2023 amendment): electric micro-vehicles (> 6 to ≤ 25 km/h, ≤ 1,000 W) are legally assimilated to cycles.",
     "id": 31
   },
@@ -423,11 +423,11 @@
     "t": "Vulnerable users",
     "q": "How does Luxembourg law classify a Speed-Pedelec (pedal-assist up to 45 km/h) compared to a standard 25 km/h Pedelec?",
     "o": [
-      "Both are treated identically as bicycles",
       "A 45 km/h Speed-Pedelec is a moped (L1e): helmet, registration plate and carriageway use apply",
-      "A Speed-Pedelec may ride on pedestrian pavements"
+      "A Speed-Pedelec may ride on pedestrian pavements",
+      "Both are treated identically as bicycles"
     ],
-    "a": 1,
+    "a": 0,
     "x": "Pedal-assisted cycles whose auxiliary propulsion cuts off at 25 km/h and whose continuous rated power does not exceed 1,000 W are cycles à pédalage assisté, generally assimilated to cycles unless specifically classified otherwise. A separate cycle électrique is capped at 25 km/h and 0.5 kW. A 45 km/h Speed-Pedelec is an L1e moped requiring a helmet, licence/plate and carriageway use unless signed otherwise.",
     "id": 32
   },
@@ -436,11 +436,11 @@
     "t": "Driver fitness",
     "q": "For an ordinary experienced driver not in a lower-limit category, where does the punishable blood-alcohol threshold begin?",
     "o": [
+      "0.8 g/L blood",
       "0.5 g/L blood (0.25 mg/L exhaled air)",
-      "0.2 g/L blood (0.10 mg/L exhaled air)",
-      "0.8 g/L blood"
+      "0.2 g/L blood (0.10 mg/L exhaled air)"
     ],
-    "a": 0,
+    "a": 1,
     "x": "The general threshold starts at 0.5 g/L blood (0.25 mg/L breath)—never a target, as impairment begins earlier.",
     "id": 33
   },
@@ -462,9 +462,9 @@
     "t": "Driver fitness",
     "q": "You are stopped at a red light with the engine running and pick up your phone to read a message. Is this legal?",
     "o": [
-      "Yes, because the wheels are not turning",
+      "Yes, if held below dashboard level",
       "No—being stopped in traffic is not stationnement/parcage; penalty is €250 and 4 points",
-      "Yes, if held below dashboard level"
+      "Yes, because the wheels are not turning"
     ],
     "a": 1,
     "x": "The 2024–2025 screen-device law forbids holding or manipulating a phone unless genuinely parked (stationnement/parcage). Penalty: €250 + 4 points.",
@@ -475,11 +475,11 @@
     "t": "Eco-driving",
     "q": "Which driving habit reduces fuel/energy consumption while keeping full vehicle control?",
     "o": [
+      "Warm up the engine while parked for 10 minutes on cold mornings",
       "Anticipate traffic, shift up early without labouring, and ease off the accelerator early before stops",
-      "Coast downhill in neutral with the engine idling",
-      "Warm up the engine while parked for 10 minutes on cold mornings"
+      "Coast downhill in neutral with the engine idling"
     ],
-    "a": 0,
+    "a": 1,
     "x": "Anticipation and smooth gear use save energy safely. Neutral coasting downhill and unnecessary idling while parked are both prohibited.",
     "id": 36
   },
@@ -488,9 +488,9 @@
     "t": "Signs",
     "q": "What does this sign require?",
     "o": [
-      "Always stop for 3 seconds even on an empty road",
+      "You have priority over oncoming vehicles",
       "Yield to traffic on the approached road; stop if needed for safety",
-      "You have priority over oncoming vehicles"
+      "Always stop for 3 seconds even on an empty road"
     ],
     "a": 1,
     "x": "B,1 (Give Way) requires yielding to traffic on the road you approach (or cyclists at a cycle crossing), stopping only when needed.",
@@ -502,9 +502,9 @@
     "t": "Signs",
     "q": "You approach this sign and the cross-road looks completely empty. May you roll through slowly without stopping?",
     "o": [
-      "Yes, if visibility is clear both ways",
+      "Yes, outside built-up areas only",
       "No—you must make a genuine full stop at the stop line or observation point, then yield",
-      "Yes, outside built-up areas only"
+      "Yes, if visibility is clear both ways"
     ],
     "a": 1,
     "x": "B,2a (STOP) always requires a complete standstill before yielding; a rolling stop is an infraction.",
@@ -517,8 +517,8 @@
     "q": "What does this sign indicate?",
     "o": [
       "You are on a priority road at successive intersections",
-      "Right-hand priority applies ahead",
-      "Pedestrian zone begins"
+      "Pedestrian zone begins",
+      "Right-hand priority applies ahead"
     ],
     "a": 0,
     "x": "B,3 marks a priority road; cross-roads have B,1 or B,2a unless regulated by lights or an officer.",
@@ -530,11 +530,11 @@
     "t": "Signs",
     "q": "What changes immediately after you pass this sign?",
     "o": [
-      "Speed limit drops automatically to 30 km/h",
       "Priority-road status ends; follow signs or default priority to the right at upcoming junctions",
-      "Overtaking is prohibited"
+      "Overtaking is prohibited",
+      "Speed limit drops automatically to 30 km/h"
     ],
-    "a": 1,
+    "a": 0,
     "x": "B,4 ends priority-road status. Watch carefully for right-hand priority at the next unmarked intersections.",
     "sign": "B,4",
     "id": 40
@@ -544,9 +544,9 @@
     "t": "Signs",
     "q": "At a narrow passage displaying this sign, what must you do?",
     "o": [
-      "Proceed first because you have priority",
+      "Sound the horn before entering",
       "Give way to oncoming traffic and do not enter if you would force them to stop",
-      "Sound the horn before entering"
+      "Proceed first because you have priority"
     ],
     "a": 1,
     "x": "B,5 (red circle, red arrow in your direction) requires giving way to oncoming vehicles.",
@@ -586,11 +586,11 @@
     "t": "Signs",
     "q": "You see this warning sign approaching a junction. What does the thick vertical line tell you?",
     "o": [
-      "You must yield to the side road",
       "You are on the priority road at the upcoming junction",
+      "You must yield to the side road",
       "Two lanes merge into one"
     ],
-    "a": 1,
+    "a": 0,
     "x": "A,22a/b shows you have priority over the crossing/side road(s), while still driving prudently.",
     "sign": "A,22a",
     "id": 44
@@ -601,10 +601,10 @@
     "q": "What does this warning sign indicate?",
     "o": [
       "One-way traffic begins",
-      "Two-way traffic ahead on the same carriageway",
-      "Overtaking is permitted on both sides"
+      "Overtaking is permitted on both sides",
+      "Two-way traffic ahead on the same carriageway"
     ],
-    "a": 1,
+    "a": 2,
     "x": "A,19 warns that a one-way or separated carriageway ends and oncoming traffic now shares your carriageway.",
     "sign": "A,19",
     "id": 45
@@ -614,9 +614,9 @@
     "t": "Signs",
     "q": "What does this circular red sign with a white horizontal bar prohibit?",
     "o": [
-      "Road closed in both directions",
+      "No parking on this side",
       "No entry from your direction (one-way traffic may approach you)",
-      "No parking on this side"
+      "Road closed in both directions"
     ],
     "a": 1,
     "x": "C,1a prohibits entering from your direction; traffic coming the opposite way is usually permitted.",
@@ -642,9 +642,9 @@
     "t": "Signs",
     "q": "Which vehicles are still permitted to enter past this sign (C,3a)?",
     "o": [
-      "All passenger cars under 3.5 t",
+      "Buses and taxis only",
       "Two-wheeled motorcycles without sidecars and mopeds (plus cycles)",
-      "Buses and taxis only"
+      "All passenger cars under 3.5 t"
     ],
     "a": 1,
     "x": "C,3a prohibits motor vehicles except two-wheeled motorcycles without sidecar and mopeds.",
@@ -698,11 +698,11 @@
     "t": "Signs",
     "q": "What does this sign (C,19) with a red X prohibit?",
     "o": [
+      "U-turns only",
       "Parking only",
-      "Both stopping (arrêt) and parking (stationnement)",
-      "U-turns only"
+      "Both stopping (arrêt) and parking (stationnement)"
     ],
-    "a": 1,
+    "a": 2,
     "x": "C,19's red X prohibits both stopping and parking on that side of the road.",
     "sign": "C,19",
     "id": 52
@@ -713,10 +713,10 @@
     "q": "What does this blue circular sign (D,4) mean for cyclists and car drivers?",
     "o": [
       "Advisory cycle path; cars may park on it",
-      "Compulsory cycle path/lane—cyclists must use it where required, and all other vehicles are excluded",
-      "Bicycles are prohibited"
+      "Bicycles are prohibited",
+      "Compulsory cycle path/lane—cyclists must use it where required, and all other vehicles are excluded"
     ],
-    "a": 1,
+    "a": 2,
     "x": "Blue circles (D-series) impose obligations: D,4 is compulsory for cycles and strictly closed to motor vehicles.",
     "sign": "D,4",
     "id": 53
@@ -727,10 +727,10 @@
     "q": "Compare this blue square sign (F,19a) with D,4 (blue circle). What is the key difference?",
     "o": [
       "Cars may drive on F,19a",
-      "F,19a is an advised cycle path: still closed to motor vehicles, but cyclists are not legally obliged to use it",
-      "F,19a allows mopeds and motorcycles"
+      "F,19a allows mopeds and motorcycles",
+      "F,19a is an advised cycle path: still closed to motor vehicles, but cyclists are not legally obliged to use it"
     ],
-    "a": 1,
+    "a": 2,
     "x": "Both D,4 and F,19a exclude motor vehicles; the blue square F,19a makes cycle use advisory rather than compulsory.",
     "sign": "F,19a",
     "id": 54
@@ -740,11 +740,11 @@
     "t": "Signs",
     "q": "What does this sign (D,5a) require?",
     "o": [
+      "No cyclists or pedestrians allowed",
       "Shared mixed path where cyclists and pedestrians walk anywhere",
-      "Compulsory segregated path—cyclists and pedestrians must each stay on their indicated side",
-      "No cyclists or pedestrians allowed"
+      "Compulsory segregated path—cyclists and pedestrians must each stay on their indicated side"
     ],
-    "a": 1,
+    "a": 2,
     "x": "D,5a (vertical dividing line) is a compulsory segregated pedestrian-and-cycle path; D,5b (horizontal split) is shared.",
     "sign": "D,5a",
     "id": 55
@@ -754,11 +754,11 @@
     "t": "Signs",
     "q": "What does this sign (D,7) mean?",
     "o": [
+      "Recommended advisory speed",
       "Maximum speed 30 km/h",
-      "Minimum speed—drive at least the shown speed when traffic and safety permit",
-      "Recommended advisory speed"
+      "Minimum speed—drive at least the shown speed when traffic and safety permit"
     ],
-    "a": 1,
+    "a": 2,
     "x": "D,7 (blue circle) prescribes a minimum speed when conditions permit—never confuse it with C,14 (max) or F,18a (recommended).",
     "sign": "D,7",
     "id": 56
@@ -768,11 +768,11 @@
     "t": "Signs",
     "q": "Who may use a lane marked with this sign (D,10)?",
     "o": [
-      "Any car carrying 2+ occupants",
       "Public-service and school-transport buses (and any other category explicitly added by a supplementary panel)",
-      "All vehicles during off-peak hours"
+      "All vehicles during off-peak hours",
+      "Any car carrying 2+ occupants"
     ],
-    "a": 1,
+    "a": 0,
     "x": "D,10 reserves the lane for public transport and school buses; other vehicles may enter only if a supplementary panel explicitly permits them.",
     "sign": "D,10",
     "id": 57
@@ -796,9 +796,9 @@
     "t": "Signs",
     "q": "What does this sign (E,9a) immediately trigger?",
     "o": [
-      "Only a tourist place name—speed stays 90 km/h",
+      "Start of a 30 km/h residential zone",
       "Start of a built-up area: the 50 km/h general default speed limit now applies",
-      "Start of a 30 km/h residential zone"
+      "Only a tourist place name—speed stays 90 km/h"
     ],
     "a": 1,
     "x": "E,9a marks the legal built-up-area boundary, activating the 50 km/h default (unlike F,14a named locality).",
@@ -810,11 +810,11 @@
     "t": "Signs",
     "q": "What is the difference between this sign (F,14a) and E,9a (built-up area)?",
     "o": [
+      "F,14a marks the end of a motorway",
       "F,14a identifies a named locality/site and does not automatically impose the 50 km/h built-up-area rule",
-      "F,14a sets a 30 km/h limit",
-      "F,14a marks the end of a motorway"
+      "F,14a sets a 30 km/h limit"
     ],
-    "a": 0,
+    "a": 1,
     "x": "F,14a names a locality/site without automatically changing the general built-up-area speed regime.",
     "sign": "F,14a",
     "id": 60
@@ -824,11 +824,11 @@
     "t": "Signs",
     "q": "What does this blue square sign (F,18a) indicate?",
     "o": [
-      "Compulsory maximum speed",
       "Compulsory minimum speed",
-      "Recommended (advisory) speed when conditions are favourable"
+      "Recommended (advisory) speed when conditions are favourable",
+      "Compulsory maximum speed"
     ],
-    "a": 2,
+    "a": 1,
     "x": "F,18a gives a recommended speed—not compulsory, and safe control always takes precedence.",
     "sign": "F,18a",
     "id": 61
@@ -866,11 +866,11 @@
     "t": "Signs",
     "q": "What does this warning sign (A,26) indicate?",
     "o": [
-      "Level crossing without barriers ahead—look and listen carefully",
       "Tram stop ahead",
-      "Railway station parking"
+      "Railway station parking",
+      "Level crossing without barriers ahead—look and listen carefully"
     ],
-    "a": 0,
+    "a": 2,
     "x": "A,26 warns of an unbarriered level crossing ahead; slow down, look and listen carefully.",
     "sign": "A,26",
     "id": 64
@@ -880,12 +880,12 @@
     "t": "Signs",
     "q": "What does this warning sign (A,28) alert you to?",
     "o": [
-      "Bus lane ahead",
-      "Tramway intersection ahead—never stop on tracks and expect rail priority",
-      "High-speed motorway tunnel"
+      "High-speed motorway tunnel",
+      "Tramway intersection ahead—never stop on tracks and watch for signals, priority rules, and long tram braking distances",
+      "Bus lane ahead"
     ],
     "a": 1,
-    "x": "A,28 warns of a tramway crossing ahead; expect Luxtram rail vehicles with long stopping distances.",
+    "x": "A,28 warns of a tramway crossing ahead; never stop on tracks and allow for signals, priority rules, and Luxtram's long stopping distances.",
     "sign": "A,28",
     "id": 65
   },
@@ -894,9 +894,9 @@
     "t": "Signs",
     "q": "What does this supplementary panel (Model 3a) beneath a warning or prohibition sign mean?",
     "o": [
-      "The rule/hazard continues for 200 m starting here",
+      "Keep 200 m behind the next car",
       "The rule/hazard begins 200 m ahead",
-      "Keep 200 m behind the next car"
+      "The rule/hazard continues for 200 m starting here"
     ],
     "a": 1,
     "x": "A distance without vertical arrows (Model 3a) gives the distance ahead until the hazard/rule begins. Arrows (↑ 400 m ↑, Model 3b) mean section length.",
@@ -909,73 +909,73 @@
     "q": "What does this supplementary panel (Model 3b, with arrows on both sides) mean?",
     "o": [
       "The hazard or rule starts in 400 m",
-      "The hazard or rule applies continuously over a 400 m stretch starting at the sign",
-      "Turn around after 400 m"
+      "Turn around after 400 m",
+      "The hazard or rule applies continuously over a 400 m stretch starting at the sign"
     ],
-    "a": 1,
+    "a": 2,
     "x": "Vertical arrows flanking the distance (Model 3b) indicate the length of road over which the main sign applies.",
     "sign": "S,3b",
     "id": 67
   },
   {
+    "id": 68,
     "m": "TC-Signs",
     "t": "Signs",
-    "q": "When you see C,18 (No Parking) combined with this upward arrow panel (Model 3c), where does the ban apply?",
+    "q": "When C,18 (No Parking) is mounted parallel to the kerb with this horizontal arrow panel (Model 3c), where does the ban apply?",
     "o": [
-      "It ends at this sign",
-      "It starts at this sign and continues forward along this side",
-      "It applies only behind the sign"
+      "Only on the opposite side of the street",
+      "It cancels all parking bans along the street",
+      "On the side indicated by the horizontal arrow (or direction to a car park under E,23–E,23d)"
     ],
-    "a": 1,
-    "x": "Upward arrow (Model 3c) = prohibition starts here; downward arrow (3d) = ends here; double arrow (3e) = continues before and after.",
+    "a": 2,
+    "x": "Art. 107 (Models 3c/3d): on C,18/C,19 placed parallel to the road axis, horizontal arrow(s) show the side(s) or length covered. A bare C,18 already starts at the sign until the next junction.",
     "sign": [
       "C,18",
       "S,3c"
-    ],
-    "id": 68
+    ]
   },
   {
+    "id": 69,
     "m": "TC-Signs",
     "t": "Signs",
-    "q": "When C,18 (No Parking) is paired with this downward arrow panel (Model 3d), what does it tell you?",
+    "q": "When C,18 (No Parking) is paired with this downward arrow panel (Model 3g), what does it tell you?",
     "o": [
       "No parking starts here",
-      "The parking prohibition ends at this sign",
-      "Parking is banned in both directions"
+      "Parking is banned in both directions",
+      "The parking prohibition prevailing before the sign ends here"
     ],
-    "a": 1,
-    "x": "Model 3d (downward arrow) marks the end of the parking/stopping prohibition.",
+    "a": 2,
+    "x": "Art. 107 (Models 3g/3h): a downward arrow panel under C,18 or C,19 indicates that the stopping or parking prohibition prevailing upstream ceases to apply beyond the sign.",
     "sign": [
       "C,18",
-      "S,3d"
-    ],
-    "id": 69
+      "S,3g"
+    ]
   },
   {
+    "id": 70,
     "m": "TC-Signs",
     "t": "Signs",
-    "q": "This panel ('excepté riverains') sits under a C,2 or C,1a prohibition sign. Who is allowed to pass?",
+    "q": "This panel ('excepté riverains') sits under a C,1a or C,3a prohibition sign. Who is exempted from the prohibition?",
     "o": [
-      "Anyone taking a shortcut through the street",
-      "Only local residents living along that road",
-      "Only heavy goods vehicles"
+      "Local residents living along that road (and their suppliers when so stated)",
+      "Only heavy goods vehicles",
+      "No one—prohibitions never have exceptions"
     ],
-    "a": 1,
-    "x": "Model 5 ('excepté') creates an exception; 'riverains' means local residents. Through-traffic remains prohibited.",
-    "sign": "S,5",
-    "id": 70
+    "a": 0,
+    "x": "Art. 107 (Model 5a): 'excepté' exempts the named group (e.g. riverains = local residents, fournisseurs = suppliers). Note that C,2 already exempts residents and suppliers even without a panel.",
+    "sign": "S,5"
   },
   {
     "m": "TC-Signs",
     "t": "Signs",
     "q": "What does this combination (A,8 + Model 8 snowflake panel) specifically warn of?",
     "o": [
+      "Ski resort parking ahead",
       "Compulsory snow chains ahead",
-      "Risk of unexpected black ice, frost or snow patches",
-      "Ski resort parking ahead"
+      "Slippery road specifically due to unexpected black ice (verglas)"
     ],
-    "a": 1,
-    "x": "Model 8 beneath A,8 specifically warns of unexpected black ice or snow patches (e.g. on shaded bridges or bends).",
+    "a": 2,
+    "x": "Art. 107 (Model 8 under A,8): specifically warns of unexpected black ice (verglas) on bridges, shaded bends or exposed stretches.",
     "sign": [
       "A,8",
       "S,8"
@@ -988,10 +988,10 @@
     "q": "You see this priority configuration panel under B,3. What does the thick black bent line represent?",
     "o": [
       "A mandatory left turn for all drivers",
-      "The course of the priority road curving to the left; thin lines are non-priority roads",
-      "A dead-end road on the right"
+      "A dead-end road on the right",
+      "The course of the priority road curving to the left; thin lines are non-priority roads"
     ],
-    "a": 1,
+    "a": 2,
     "x": "The panneau de configuration (S,0) shows the priority road as a thick line and non-priority approaches as thin lines. Signal when following the bend!",
     "sign": [
       "B,3",
@@ -1004,11 +1004,11 @@
     "t": "Priority",
     "q": "At this unsigned crossroads with no officer or lights, who passes first?",
     "o": [
+      "Whichever car arrives faster",
       "Car A, because it drives straight on the wider road",
-      "Car B, because it approaches from Car A's right",
-      "Whichever car arrives faster"
+      "Car B, because it approaches from Car A's right"
     ],
-    "a": 1,
+    "a": 2,
     "x": "Default priority to the right (Art. 136): Car B approaches from Car A's right, so B goes first.",
     "svg": "prio-right",
     "id": 73
@@ -1018,11 +1018,11 @@
     "t": "Priority",
     "q": "Look at the priority road bend (B,3 + configuration panel curving bottom→left; Car B has B,1). What is the correct pass order?",
     "o": [
+      "C → A → B",
       "B → A → C",
-      "A → C → B",
-      "C → A → B"
+      "A → C → B"
     ],
-    "a": 1,
+    "a": 2,
     "x": "Both A and C are on the thick priority road (B has B,1 and goes last). Between A and C, A is on C's right, so A goes first (signalling left!), then C, then B.",
     "svg": "prio-bend",
     "id": 74
@@ -1032,11 +1032,11 @@
     "t": "Priority",
     "q": "Here the priority road curves bottom→right (both A and B are on the priority road). Car A leaves the priority road going straight; Car B follows the bend. Who goes first?",
     "o": [
-      "Car A goes first because it travels straight",
       "Car B goes first because it comes from Car A's right on the priority road",
+      "Car A goes first because it travels straight",
       "They proceed simultaneously"
     ],
-    "a": 1,
+    "a": 0,
     "x": "Both cars start on the priority road (B,3); Car B approaches from Car A's right, so Car B has priority over Car A!",
     "svg": "prio-bend-oppose",
     "id": 75
@@ -1046,39 +1046,39 @@
     "t": "Priority",
     "q": "At this unsigned intersection, Car A turns left while oncoming Car B goes straight ahead. Who has priority?",
     "o": [
-      "Car A, because it signalled first",
       "Car B travelling straight ahead",
-      "Whichever vehicle is larger"
+      "Whichever vehicle is larger",
+      "Car A, because it signalled first"
     ],
-    "a": 1,
+    "a": 0,
     "x": "Art. 136.3: between opposing drivers on equal roads, straight-ahead and right-turning vehicles have priority over a left-turning driver.",
     "svg": "prio-oppose-left",
     "id": 76
   },
   {
+    "id": 77,
     "m": "TC-Priority",
     "t": "Priority",
     "q": "Two opposing cars (A and B) both turn left at the same intersection. How should they pass each other?",
     "o": [
-      "Loop behind each other (right-to-right)",
-      "Pass in front of each other (left-to-left)",
-      "Car A must reverse out of the junction"
+      "Pass in front of each other (right-side to right-side, each passing to the left of the other car)",
+      "Car A must reverse out of the junction",
+      "Loop behind each other (left-side to left-side)"
     ],
-    "a": 1,
-    "x": "Art. 124: when two opposing vehicles both turn left at the same intersection, they must pass left-to-left.",
-    "svg": "prio-both-left",
-    "id": 77
+    "a": 0,
+    "x": "Art. 124 al. 3: when two opposing vehicles both turn left at the same intersection, they must 'se croiser à gauche'—passing in front of each other (right-side to right-side) without looping behind.",
+    "svg": "prio-both-left"
   },
   {
     "m": "TC-Priority",
     "t": "Priority",
     "q": "Look carefully: this roundabout has NO B,1 or B,2a sign at the entry. Car A is circulating; Car B enters from the right. Who has priority?",
     "o": [
+      "Neither—both must reverse",
       "Car A, because circulating cars always have automatic priority everywhere",
-      "Car B entering from the right, because Art. 136 applies right-hand priority to unsigned roundabouts",
-      "Neither—both must reverse"
+      "Car B entering from the right, because Art. 136 applies right-hand priority to unsigned roundabouts"
     ],
-    "a": 1,
+    "a": 2,
     "x": "Classic Luxembourg exam trap! Without B,1/B,2a at the entry, Art. 136 expressly applies priority to the right to roundabouts.",
     "svg": "prio-roundabout-unsigned",
     "id": 78
@@ -1088,11 +1088,11 @@
     "t": "Priority",
     "q": "This roundabout displays B,1 (Give Way) at the entry and D,3 on the central island. Who passes first?",
     "o": [
-      "Car A already circulating on the roundabout",
+      "Whichever car indicates first",
       "Car B entering from the right",
-      "Whichever car indicates first"
+      "Car A already circulating on the roundabout"
     ],
-    "a": 0,
+    "a": 2,
     "x": "With B,1 posted at the entry, entering Car B must yield to circulating Car A.",
     "svg": "prio-roundabout-b1",
     "id": 79
@@ -1102,11 +1102,11 @@
     "t": "Priority",
     "q": "Car B emerges from a private driveway across a continuous footway on Car A's right. Who has priority?",
     "o": [
-      "Car B, because it comes from Car A's right",
       "Car A on the public road—emerging from private property or across a footway always yields",
-      "Car B if it honks first"
+      "Car B if it honks first",
+      "Car B, because it comes from Car A's right"
     ],
-    "a": 1,
+    "a": 0,
     "x": "Art. 136.2(c) & Art. 137: emerging from private property, a car park, dirt track, or across a footway/cycle path cancels right-hand priority.",
     "svg": "prio-driveway",
     "id": 80
@@ -1116,11 +1116,11 @@
     "t": "Priority",
     "q": "At this unregulated intersection, Car A approaches from the right while a Tram approaches from the left on tracks. Who goes first?",
     "o": [
-      "Car A, because it is on the tram's right",
       "The Tram—never cut across an approaching rail vehicle",
-      "Whichever enters the middle first"
+      "Whichever enters the middle first",
+      "Car A, because it is on the tram's right"
     ],
-    "a": 0,
+    "a": 2,
     "x": "Article 136 gives no blanket priority exemption to trams at ordinary unsigned junctions. Car A approaches from the tram’s right and normally has priority; everyone must still avoid obstructing rail tracks and allow for the tram’s longer braking distance.",
     "svg": "prio-tram",
     "id": 81
@@ -1130,11 +1130,11 @@
     "t": "Priority",
     "q": "At this narrow bridge, Car A faces B,5 and oncoming Car B faces B,6. Who must yield?",
     "o": [
+      "Both must stop and flash lights",
       "Car A must yield to oncoming Car B",
-      "Car B must yield to Car A",
-      "Both must stop and flash lights"
+      "Car B must yield to Car A"
     ],
-    "a": 0,
+    "a": 1,
     "x": "B,5 (red circle, red arrow in your direction) requires Car A to yield; B,6 (blue square) gives Car B priority.",
     "svg": "prio-narrow-b5",
     "id": 82
@@ -1144,9 +1144,9 @@
     "t": "Priority",
     "q": "Three cars meet at an unsigned crossroads: A (bottom, straight), B (right, straight), C (top, straight). What is the exact pass order?",
     "o": [
-      "A → B → C",
+      "B → C → A",
       "C → B → A",
-      "B → C → A"
+      "A → B → C"
     ],
     "a": 1,
     "x": "Check who has an empty right-hand side! C has nobody on its right (left side of diagram is empty) → C goes first! Then B's right is clear → B goes second! Finally A goes last: C → B → A.",
@@ -1159,10 +1159,10 @@
     "q": "The main cross-road is empty. Car A has B,2a (STOP) and turns left; opposing Car B has B,1 (Give Way) and goes straight. Who goes first once both respect their signs?",
     "o": [
       "Car A, because STOP comes before Give Way",
-      "Car B going straight—both are on minor approaches, so opposing straight beats left-turn (and A must still make a full stop)",
-      "Car A if it starts moving quickly"
+      "Car A if it starts moving quickly",
+      "Car B going straight—both are on minor approaches, so opposing straight beats left-turn (and A must still make a full stop)"
     ],
-    "a": 1,
+    "a": 2,
     "x": "B,1 and B,2a put both minor approaches on equal non-priority rank relative to each other: A must stop fully AND yield to opposing straight-ahead Car B.",
     "svg": "prio-stop-vs-yield",
     "id": 84
@@ -1185,11 +1185,11 @@
     "t": "Priority",
     "q": "At a junction where the traffic lights have failed and are completely switched off, sign B,1 is mounted on the same post. What applies?",
     "o": [
-      "Default priority to the right ignoring B,1",
       "Sign B,1 (Give Way) immediately takes effect",
-      "Traffic from the left has priority"
+      "Traffic from the left has priority",
+      "Default priority to the right ignoring B,1"
     ],
-    "a": 1,
+    "a": 0,
     "x": "Art. 109.5: when traffic lights are extinguished or out of order, priority signs in place (or default priority if none) apply immediately.",
     "id": 86
   },
@@ -1198,11 +1198,11 @@
     "t": "Priority",
     "q": "You are following a bending priority road marked with B,3 and a configuration panel curving left. Must you use your left indicator?",
     "o": [
-      "No, because you are staying on the priority road",
       "Yes—you must indicate whenever changing direction, including following a bending priority road",
+      "No, because you are staying on the priority road",
       "Only at night"
     ],
-    "a": 1,
+    "a": 0,
     "x": "Changing direction always requires signalling—even when following a curving priority road.",
     "id": 87
   },
@@ -1224,11 +1224,11 @@
     "t": "Priority",
     "q": "Inside a built-up area, a city bus stopped at a marked bus stop switches on its left indicator to pull back into traffic. What must you do?",
     "o": [
-      "Keep speed because pulling-out vehicles always yield",
       "Slow down and, if necessary, stop to let the bus rejoin safely",
-      "Overtake rapidly before it moves"
+      "Overtake rapidly before it moves",
+      "Keep speed because pulling-out vehicles always yield"
     ],
-    "a": 1,
+    "a": 0,
     "x": "Art. 137: inside built-up areas, drivers must slow down and stop if needed so a signalling bus can pull out of a marked stop.",
     "id": 89
   },
@@ -1237,11 +1237,11 @@
     "t": "Priority",
     "q": "A bus is exiting a designated bus station (gare routière) onto a public road with no signs. Who has priority?",
     "o": [
-      "The bus automatically has priority",
       "Traffic already circulating in both directions on the public road—exiting a bus station yields unless signed otherwise",
+      "The bus automatically has priority",
       "Priority to the right only"
     ],
-    "a": 1,
+    "a": 0,
     "x": "Art. 137.1: unless signed otherwise, drivers exiting a gare routière must yield to vehicles travelling in both directions on the road.",
     "id": 90
   },
@@ -1251,10 +1251,10 @@
     "q": "A funeral procession or a guided group of schoolchildren in file is crossing an intersection. May you drive through a gap in the middle of the group?",
     "o": [
       "Yes, if your light is green and there is a 3 m gap",
-      "No—Art. 138 strictly prohibits cutting across marching troops, emergency convoys, guided schoolchildren, funeral processions, authorised parades or cycling races",
-      "Yes, if you sound the horn softly"
+      "Yes, if you sound the horn softly",
+      "No—Art. 138 strictly prohibits cutting across marching troops, emergency convoys, guided schoolchildren, funeral processions, authorised parades or cycling races"
     ],
-    "a": 1,
+    "a": 2,
     "x": "Art. 138 lists six protected formations you must never cut across: troops, Army/Police/CGDIS convoys, guided children/schoolchildren, funeral processions, authorised parades and cycling races.",
     "id": 91
   },
@@ -1263,9 +1263,9 @@
     "t": "Priority",
     "q": "An ambulance approaches with blue flashing lights AND its special siren operating. What must you do?",
     "o": [
-      "Continue at the speed limit until it overtakes",
+      "Speed up to stay ahead of it",
       "Pull aside and stop if necessary to clear passage—and never follow it through a red light",
-      "Speed up to stay ahead of it"
+      "Continue at the speed limit until it overtakes"
     ],
     "a": 1,
     "x": "Art. 137: when both blue flashing lights and the special siren operate, immediately pull aside and stop if needed.",
@@ -1277,10 +1277,10 @@
     "q": "When two lanes merge into one at a roadworks lane closure, what does Luxembourg's zip-merge rule (fermeture éclair) require?",
     "o": [
       "Merge 500 m early and block the closing lane",
-      "Stay in the closing lane until just before the closure, then alternate one-by-one with the open lane",
-      "Vehicles in the open lane never have to let anyone merge"
+      "Vehicles in the open lane never have to let anyone merge",
+      "Stay in the closing lane until just before the closure, then alternate one-by-one with the open lane"
     ],
-    "a": 1,
+    "a": 2,
     "x": "Art. 136.4 mandates the zip merge: use both lanes up to the immediate approach of the closure and alternate one-by-one.",
     "id": 93
   },
@@ -1290,10 +1290,10 @@
     "q": "You are reversing out of a roadside parking space onto the carriageway. Who has priority?",
     "o": [
       "You, if your reversing lights and hazards are on",
-      "All moving road users—reversing or re-entering traffic always requires yielding",
-      "Only vehicles approaching from your right"
+      "Only vehicles approaching from your right",
+      "All moving road users—reversing or re-entering traffic always requires yielding"
     ],
-    "a": 1,
+    "a": 2,
     "x": "Art. 137: restarting from parking, manoeuvring or reversing requires early signalling and yielding to all moving users.",
     "id": 94
   },
@@ -1303,8 +1303,8 @@
     "q": "While turning right into a side street, a pedestrian is starting to cross that side street at an unmarked or marked corner. What must you do?",
     "o": [
       "Let the pedestrian cross before completing your turn",
-      "Pass in front because turning cars have priority",
-      "Honk so the pedestrian waits"
+      "Honk so the pedestrian waits",
+      "Pass in front because turning cars have priority"
     ],
     "a": 0,
     "x": "Turning drivers must yield to pedestrians crossing or intending to cross the road they are turning into.",
@@ -1315,11 +1315,11 @@
     "t": "Priority",
     "q": "A parked van blocks your side of a narrow two-way street while an oncoming car approaches in the opposite lane. Who must wait?",
     "o": [
+      "Both cars squeeze past simultaneously",
       "The oncoming car must stop because you arrived first",
-      "You must slow or stop to let the oncoming car pass, because the obstacle is on your side",
-      "Both cars squeeze past simultaneously"
+      "You must slow or stop to let the oncoming car pass, because the obstacle is on your side"
     ],
-    "a": 1,
+    "a": 2,
     "x": "Art. 124 (croisement): the driver whose side is obstructed by an obstacle must slow or stop to let oncoming traffic pass.",
     "id": 96
   },
@@ -1328,11 +1328,11 @@
     "t": "Priority",
     "q": "At a railway level crossing, red flashing lights start blinking while the barriers are still fully open. What must you do?",
     "o": [
+      "Cross if no train horn is heard",
       "Cross quickly before the barrier moves",
-      "Stop immediately and do not enter the crossing",
-      "Cross if no train horn is heard"
+      "Stop immediately and do not enter the crossing"
     ],
-    "a": 1,
+    "a": 2,
     "x": "Art. 109.3 & Art. 137.2: red flashing lights strictly prohibit entering a level crossing even before barriers begin lowering.",
     "svg": "light-rail-red",
     "id": 97
@@ -1342,11 +1342,11 @@
     "t": "Priority",
     "q": "A tram has stopped in the middle of the street to let passengers alight directly onto the carriageway (no refuge island). May you overtake the tram on the right?",
     "o": [
+      "Yes, if you sound the horn",
       "Yes, at walking pace",
-      "No—never pass on the boarding/alighting side when passengers step onto the carriageway without a refuge island",
-      "Yes, if you sound the horn"
+      "No—never pass on the boarding/alighting side when passengers step onto the carriageway without a refuge island"
     ],
-    "a": 1,
+    "a": 2,
     "x": "Passengers stepping directly from a tram onto the road are highly vulnerable; you must stop and wait until boarding/alighting finishes safely.",
     "id": 98
   },
@@ -1355,9 +1355,9 @@
     "t": "Priority",
     "q": "On a multi-lane one-way road, you are in the right lane and want to turn left across a car travelling in the left lane. Who has priority?",
     "o": [
-      "You, if you indicate 3 seconds earlier",
+      "Whichever car is ahead by half a bumper",
       "The driver already travelling in the left lane—never cut across another same-direction lane",
-      "Whichever car is ahead by half a bumper"
+      "You, if you indicate 3 seconds earlier"
     ],
     "a": 1,
     "x": "Art. 136.4: on multi-lane roads, a driver changing lanes or turning must never cut across the path of drivers in adjacent lanes.",
@@ -1368,11 +1368,11 @@
     "t": "Priority",
     "q": "You leave a pedestrian zone (E,27a) onto an ordinary street. A cyclist approaches from your left on that street. Who goes first?",
     "o": [
+      "Neither—both stop",
       "You, because you are on the cyclist's right",
-      "The cyclist—exiting a pedestrian zone is an exception to priority to the right",
-      "Neither—both stop"
+      "The cyclist—exiting a pedestrian zone is an exception to priority to the right"
     ],
-    "a": 1,
+    "a": 2,
     "x": "Art. 136.2(c): emerging from a pedestrian zone requires yielding to all traffic on the road you enter.",
     "id": 100
   },
@@ -1382,10 +1382,10 @@
     "q": "On a dry, clear motorway outside a tunnel with no lower sign, what is the default maximum speed for a Category B passenger car?",
     "o": [
       "110 km/h",
-      "120 km/h",
-      "130 km/h"
+      "130 km/h",
+      "120 km/h"
     ],
-    "a": 2,
+    "a": 1,
     "x": "Dry motorway default for a normal Category B car is 130 km/h.",
     "id": 101
   },
@@ -1407,11 +1407,11 @@
     "t": "Motorway",
     "q": "You enter a signposted motorway tunnel on a dry sunny day with no different speed sign. What maximum applies?",
     "o": [
+      "110 km/h",
       "130 km/h",
-      "90 km/h",
-      "110 km/h"
+      "90 km/h"
     ],
-    "a": 1,
+    "a": 2,
     "x": "Signposted motorway tunnels have a default maximum of 90 km/h (and require night lighting, no reversing/U-turns).",
     "id": 103
   },
@@ -1420,11 +1420,11 @@
     "t": "Motorway",
     "q": "During an officially declared ozone-alert episode in Luxembourg, what dynamic speed limit can be posted on motorways via C,14?",
     "o": [
-      "110 km/h",
       "90 km/h",
+      "110 km/h",
       "70 km/h"
     ],
-    "a": 1,
+    "a": 0,
     "x": "During triggered ozone alerts, motorway speed can be capped at 90 km/h via C,14 displays.",
     "id": 104
   },
@@ -1433,11 +1433,11 @@
     "t": "Motorway",
     "q": "Traffic stops on a two-lane motorway and an emergency vehicle approaches. How must drivers form the emergency corridor (couloir de secours)?",
     "o": [
-      "Both lanes pull as far right as possible",
       "Left lane moves far left and right lane moves far right, opening a central corridor",
+      "Both lanes pull as far right as possible",
       "Stay centred so emergency services use the hard shoulder"
     ],
-    "a": 1,
+    "a": 0,
     "x": "On two lanes, left lane moves left and right lane moves right (using the shoulder edge if safe) to open a central corridor.",
     "svg": "corridor-2lane",
     "id": 105
@@ -1447,11 +1447,11 @@
     "t": "Motorway",
     "q": "On a three-lane motorway in heavy congestion, between which lanes must the emergency corridor be formed?",
     "o": [
+      "On the hard shoulder only",
       "Between the middle and rightmost lanes",
-      "Between the leftmost lane (Lane 1) and the immediately adjacent lane (Lane 2)",
-      "On the hard shoulder only"
+      "Between the leftmost lane (Lane 1) and the immediately adjacent lane (Lane 2)"
     ],
-    "a": 1,
+    "a": 2,
     "x": "With 3+ lanes: Lane 1 moves far left; Lane 2 and all lanes to its right move right, creating the corridor between Lane 1 and Lane 2.",
     "svg": "corridor-3lane",
     "id": 106
@@ -1461,11 +1461,11 @@
     "t": "Motorway",
     "q": "You accidentally drive past your intended motorway exit. What must you do?",
     "o": [
+      "Make a U-turn through a service gap in the median",
       "Continue safely to the next exit and reroute",
-      "Reverse slowly along the emergency shoulder",
-      "Make a U-turn through a service gap in the median"
+      "Reverse slowly along the emergency shoulder"
     ],
-    "a": 0,
+    "a": 1,
     "x": "Reversing and U-turns on motorways are strictly prohibited. Always continue to the next exit.",
     "id": 107
   },
@@ -1474,11 +1474,11 @@
     "t": "Motorway",
     "q": "What does the motorway rule requiring vehicles to be 'capable of at least 40 km/h on the flat' mean?",
     "o": [
+      "Mopeds capable of 45 km/h may freely use motorways",
       "It is a vehicle construction/access condition, not a universal minimum cruising speed",
-      "You are fined if traffic forces you below 40 km/h",
-      "Mopeds capable of 45 km/h may freely use motorways"
+      "You are fined if traffic forces you below 40 km/h"
     ],
-    "a": 0,
+    "a": 1,
     "x": "Eligible motor vehicles must be capable of ≥ 40 km/h on the flat; mopeds and light quadricycles remain excluded regardless.",
     "id": 108
   },
@@ -1487,9 +1487,9 @@
     "t": "Motorway",
     "q": "You enter a motorway via an acceleration lane. Who has priority?",
     "o": [
-      "Joining traffic has priority over the right lane",
+      "Always stop at the start of the acceleration lane",
       "Motorway traffic has priority—match speed, yield, and stop only if unavoidable",
-      "Always stop at the start of the acceleration lane"
+      "Joining traffic has priority over the right lane"
     ],
     "a": 1,
     "x": "Use the acceleration lane smoothly to find a safe gap and yield to vehicles already on the motorway.",
@@ -1500,11 +1500,11 @@
     "t": "Motorway",
     "q": "Traffic slows to a crawl inside a signposted motorway tunnel. What minimum spacing should you keep behind the vehicle ahead whenever possible?",
     "o": [
+      "50 metres",
       "1 metre",
-      "At least 5 metres",
-      "50 metres"
+      "At least 5 metres"
     ],
-    "a": 1,
+    "a": 2,
     "x": "In degraded/slowed tunnel traffic, keep at least 5 m from the vehicle ahead whenever possible.",
     "id": 110
   },
@@ -1513,12 +1513,12 @@
     "t": "Motorway",
     "q": "You are driving alone in your car on the A3 motorway where a carpool lane (voie de covoiturage, 2+ / 3+) is active. May you use it to overtake?",
     "o": [
-      "Yes, briefly while overtaking",
       "No—carpool lanes are reserved strictly for buses and vehicles carrying at least the shown minimum number of occupants",
+      "Yes, briefly while overtaking",
       "Yes, if traffic is light"
     ],
-    "a": 1,
-    "x": "Carpool lanes (F,20c / 6ac) are reserved for qualifying multi-occupant vehicles and buses; solo car drivers may never enter them.",
+    "a": 0,
+    "x": "Carpool lanes (F,20c or D,10 + 6ac) are reserved for qualifying multi-occupant vehicles (and buses under D,10 + 6ac); solo car drivers may not enter them to drive or overtake (except when encroaching to form an emergency corridor, Art. 156(10)).",
     "id": 111
   },
   {
@@ -1527,10 +1527,10 @@
     "q": "A car ahead slows down as it approaches a marked pedestrian or combined crossing. May you overtake it?",
     "o": [
       "Yes, if no pedestrian is visible",
-      "No—overtaking a vehicle slowing on approach to a crossing is strictly prohibited",
-      "Yes, if you flash your lights"
+      "Yes, if you flash your lights",
+      "No—overtaking a vehicle slowing on approach to a crossing is strictly prohibited"
     ],
-    "a": 1,
+    "a": 2,
     "x": "Art. 126 forbids overtaking when the user ahead slows approaching a pedestrian, cycle, combined or ford crossing.",
     "id": 112
   },
@@ -1553,10 +1553,10 @@
     "q": "When is overtaking on the right permitted on an ordinary two-way road?",
     "o": [
       "Whenever the left lane is slow",
-      "When the driver ahead has indicated left and moved toward the centre axis to turn left",
-      "Whenever overtaking a van"
+      "Whenever overtaking a van",
+      "When the driver ahead has indicated left and moved toward the centre axis to turn left"
     ],
-    "a": 1,
+    "a": 2,
     "x": "Art. 125 makes right-side overtaking mandatory when the vehicle ahead has signalled and positioned for a left turn.",
     "id": 114
   },
@@ -1565,9 +1565,9 @@
     "t": "Speed",
     "q": "Using the study approximation (reaction = (v/10)×3 m, dry braking = (v/10)² m), estimate total stopping distance at 60 km/h on a dry level road.",
     "o": [
-      "About 36 m",
+      "About 90 m",
       "About 54 m (18 m reaction + 36 m braking)",
-      "About 90 m"
+      "About 36 m"
     ],
     "a": 1,
     "x": "At 60 km/h: reaction ≈ 6×3 = 18 m, braking ≈ 6² = 36 m, total ≈ 54 m. Wet roads or worn tyres require far more.",
@@ -1578,11 +1578,11 @@
     "t": "Speed",
     "q": "If you double your speed from 40 km/h to 80 km/h on the same dry surface, how does ideal braking distance change?",
     "o": [
+      "It stays roughly the same with ABS",
       "It doubles (×2)",
-      "It quadruples (×4)",
-      "It stays roughly the same with ABS"
+      "It quadruples (×4)"
     ],
-    "a": 1,
+    "a": 2,
     "x": "Braking energy scales with the square of speed: doubling speed multiplies braking distance by 4!",
     "id": 116
   },
@@ -1591,11 +1591,11 @@
     "t": "Speed",
     "q": "What default maximum speeds apply when your Category B car is towing a trailer (coupled vehicle) outside built-up areas and on motorways?",
     "o": [
-      "90 km/h rural · 130 km/h motorway",
       "75 km/h rural · 90 km/h motorway",
-      "50 km/h rural · 80 km/h motorway"
+      "50 km/h rural · 80 km/h motorway",
+      "90 km/h rural · 130 km/h motorway"
     ],
-    "a": 1,
+    "a": 0,
     "x": "Coupled vehicles (car + trailer) are limited to 75 km/h outside built-up areas and 90 km/h on motorways (unless lower signs apply).",
     "id": 117
   },
@@ -1604,11 +1604,11 @@
     "t": "Lights & weather",
     "q": "In fog reducing visibility below 100 m, which front lights should you use?",
     "o": [
-      "Dipped beam (not main beam); front fog lights may replace or supplement dipped beam",
+      "Position lights only",
       "Main beam alone to pierce the fog",
-      "Position lights only"
+      "Dipped beam (not main beam); front fog lights may replace or supplement dipped beam"
     ],
-    "a": 0,
+    "a": 2,
     "x": "Below 100 m visibility, switch off main beam (glare reflects back) and use dipped headlights and/or front fog lights.",
     "id": 118
   },
@@ -1630,9 +1630,9 @@
     "t": "Lights & weather",
     "q": "You drive into dense daytime fog or a tunnel with only automatic Daytime Running Lights (DRLs) on. What is the hidden danger?",
     "o": [
-      "DRLs drain the battery rapidly",
+      "DRLs are illegal during daytime",
       "On many cars, DRLs leave the rear tail-lights completely OFF",
-      "DRLs are illegal during daytime"
+      "DRLs drain the battery rapidly"
     ],
     "a": 1,
     "x": "DRLs often illuminate only the front lamps; manually switch on dipped headlights in tunnels, rain, fog or dusk so your rear lights turn on.",
@@ -1643,11 +1643,11 @@
     "t": "Lights & weather",
     "q": "You park on an unlit road at night where street lighting is absent or switched off (Art. 145). Which lights must signal your parked car?",
     "o": [
-      "No lights if you are off the main lane",
       "Front position (parking) lights and rear lights",
-      "Main beam headlights"
+      "Main beam headlights",
+      "No lights if you are off the main lane"
     ],
-    "a": 1,
+    "a": 0,
     "x": "Art. 145 requires position/parking lights front and rear when stopped or parked at night without sufficient public lighting (and dipped/fog lights outside town in < 100 m fog).",
     "id": 121
   },
@@ -1657,10 +1657,10 @@
     "q": "Your car hits standing water and starts aquaplaning (steering feels light and unresponsive). What is the safest action?",
     "o": [
       "Brake hard immediately and steer sharply toward the verge",
-      "Ease off the accelerator smoothly, hold the steering wheel straight, and avoid sudden braking or steering until tyres regain grip",
-      "Accelerate to push water out of the tread"
+      "Accelerate to push water out of the tread",
+      "Ease off the accelerator smoothly, hold the steering wheel straight, and avoid sudden braking or steering until tyres regain grip"
     ],
-    "a": 1,
+    "a": 2,
     "x": "Hard braking or sharp steering during aquaplaning causes a spin once grip returns; ease off smoothly and keep the wheels straight.",
     "id": 122
   },
@@ -1669,11 +1669,11 @@
     "t": "Lights & weather",
     "q": "When are winter tyres legally mandatory on all four wheels of an M1 passenger car in Luxembourg?",
     "o": [
+      "Whenever air temperature drops below 7°C on dry asphalt",
       "Between fixed calendar dates (1 November to 31 March)",
-      "Whenever winter road conditions exist: black ice, packed or melting snow, ice patches or frost",
-      "Whenever air temperature drops below 7°C on dry asphalt"
+      "Whenever winter road conditions exist: black ice, packed or melting snow, ice patches or frost"
     ],
-    "a": 1,
+    "a": 2,
     "x": "Luxembourg's winter-tyre obligation is condition-based (compliant M+S or 3PMSF tyres on all four M1 wheels; €74 tariff). Police may also order immobilisation where the statutory conditions apply. Cross-border requirements vary; always check the destination’s rules.",
     "id": 123
   },
@@ -1682,11 +1682,11 @@
     "t": "Vehicle safety",
     "q": "What is the legal minimum tread depth of the principal grooves on an ordinary passenger-car tyre?",
     "o": [
+      "3.0 mm",
       "1.0 mm",
-      "1.6 mm",
-      "3.0 mm"
+      "1.6 mm"
     ],
-    "a": 1,
+    "a": 2,
     "x": "Minimum main-groove tread depth for passenger cars is 1.6 mm (though wet safety degrades earlier).",
     "id": 124
   },
@@ -1695,11 +1695,11 @@
     "t": "Vehicle safety",
     "q": "This red oil-can warning light illuminates while driving. What must you do?",
     "o": [
-      "Drive calmly to the garage tomorrow",
       "Stop safely immediately and switch off the engine—low oil pressure can rapidly destroy the engine",
-      "Top up windscreen washer fluid"
+      "Top up windscreen washer fluid",
+      "Drive calmly to the garage tomorrow"
     ],
-    "a": 1,
+    "a": 0,
     "x": "Red warning lights mean immediate danger: low oil pressure causes severe engine seizure within seconds.",
     "svg": "dash-oil",
     "id": 125
@@ -1709,9 +1709,9 @@
     "t": "Vehicle safety",
     "q": "This red brake warning light remains lit even after you fully release the handbrake. What does it mean?",
     "o": [
-      "ABS is assisting you on wet tarmac",
+      "Eco-mode is active",
       "A critical brake-fluid or braking-circuit fault—stop safely immediately",
-      "Eco-mode is active"
+      "ABS is assisting you on wet tarmac"
     ],
     "a": 1,
     "x": "A persistent red (!) brake warning after releasing the parking brake indicates critical brake-system failure—do not continue driving.",
@@ -1723,11 +1723,11 @@
     "t": "Vehicle safety",
     "q": "This red coolant-temperature light illuminates and steam rises from under the bonnet. What is the safest response?",
     "o": [
+      "Keep driving fast to cool the radiator with airflow",
       "Open the radiator cap immediately to vent steam",
-      "Stop safely, switch off and let the engine cool completely before checking coolant",
-      "Keep driving fast to cool the radiator with airflow"
+      "Stop safely, switch off and let the engine cool completely before checking coolant"
     ],
-    "a": 1,
+    "a": 2,
     "x": "Pressurised boiling coolant causes severe scalds. Stop safely, switch off, and wait until completely cool.",
     "svg": "dash-temp",
     "id": 127
@@ -1738,10 +1738,10 @@
     "q": "This amber ABS warning light stays on while driving. What does it tell you?",
     "o": [
       "Your car has zero braking power left",
-      "Normal service brakes still work, but anti-lock assistance is inactive—increase spacing and have it repaired",
-      "Your rear fog light is on"
+      "Your rear fog light is on",
+      "Normal service brakes still work, but anti-lock assistance is inactive—increase spacing and have it repaired"
     ],
-    "a": 1,
+    "a": 2,
     "x": "Amber ABS fault means conventional braking remains available, but wheels can lock during hard stops.",
     "svg": "dash-abs",
     "id": 128
@@ -1751,9 +1751,9 @@
     "t": "Vehicle safety",
     "q": "This blue dashboard symbol is lit while you drive on a rural road at night as another car approaches. What must you do?",
     "o": [
-      "Keep it on to see the verge clearly",
+      "Switch off all headlights",
       "Dip to dipped headlights immediately so you do not dazzle the oncoming driver",
-      "Switch off all headlights"
+      "Keep it on to see the verge clearly"
     ],
     "a": 1,
     "x": "Blue lamp = main beam (high beam) active. Always dip early for oncoming users, trains/boats or vehicles ahead.",
@@ -1765,11 +1765,11 @@
     "t": "Vehicle safety",
     "q": "In Luxembourg, what is the periodic technical inspection (contrôle technique) schedule for a brand-new M1 passenger car?",
     "o": [
-      "Every 2 years from year 2",
       "First after 4 years, second 2 years later (year 6), then every 1 year (4–2–1 rule)",
+      "Every 2 years from year 2",
       "Only when reselling the vehicle"
     ],
-    "a": 1,
+    "a": 0,
     "x": "Ordinary M1 cars follow the 4–2–1 schedule (first at year 4, next at year 6, then annually). Qualifying goods trailers follow the applicable band rules. Only trailers not intended to carry passengers with MMA ≤ 750 kg are exempt from periodic inspection; passenger trailers follow the annual schedule.",
     "id": 130
   },
@@ -1778,9 +1778,9 @@
     "t": "Vehicle safety",
     "q": "Under Article 9, how far may a load project beyond the FRONT of a passenger car whose overall height is 2 metres or less?",
     "o": [
-      "Up to 1 metre with a red cloth",
+      "Up to 2 metres",
       "Not at all (0 metres front overhang permitted)",
-      "Up to 2 metres"
+      "Up to 1 metre with a red cloth"
     ],
     "a": 1,
     "x": "Art. 9: on vehicles ≤ 2 m tall, zero front overhang is allowed (max 2 m front only if vehicle height > 2 m; max 2 m rear; max 1 m sides within 2.55 m total width; max 4.00 m height).",
@@ -1791,11 +1791,11 @@
     "t": "Vehicle safety",
     "q": "What is the maximum permitted REAR overhang of a load on a road vehicle, and what rule applies to rear bicycle racks?",
     "o": [
+      "Max 0.5 m to the rear",
       "Max 2 m to the rear; a rear bike rack counts as load and must never obscure lights or the number plate",
-      "Max 3 m to the rear; bike racks are exempt from lighting rules",
-      "Max 0.5 m to the rear"
+      "Max 3 m to the rear; bike racks are exempt from lighting rules"
     ],
-    "a": 0,
+    "a": 1,
     "x": "Art. 9 caps rear projection at 2 m (and total width at 2.55 m, height at 4.00 m). Rear bike racks require repeater lights and a visible duplicate plate if they obscure the car's own.",
     "id": 132
   },
@@ -1813,28 +1813,28 @@
     "id": 133
   },
   {
+    "id": 134,
     "m": "PS-Code",
     "t": "Occupant safety",
-    "q": "A 14-year-old passenger is 146 cm tall. Which default restraint rule applies in an ordinary car?",
+    "q": "A 9-year-old passenger is 140 cm tall and weighs 32 kg. Which default restraint rule applies in an ordinary car?",
     "o": [
-      "An approved special child restraint is still required because they are under 18 and below 150 cm",
-      "Standard adult belt alone is automatically enough from age 12",
-      "No restraint is required on rear seats"
+      "No restraint is required on rear seats",
+      "An approved special child restraint is required because they are aged 3–17, under 150 cm and ≤ 36 kg",
+      "A standard adult belt alone is automatically enough from age 8"
     ],
-    "a": 0,
-    "x": "Art. 160bis: children aged 3–17 measuring under 150 cm must use an approved special restraint, subject only to narrow statutory exceptions.",
-    "id": 134
+    "a": 1,
+    "x": "Art. 160bis(5): children aged 3–17 measuring under 150 cm must use an approved special child restraint, unless they weigh > 36 kg (or another narrow statutory exception applies—in which case they must wear an adult belt on a rear seat, never the front seat)."
   },
   {
     "m": "PS-Code",
     "t": "Occupant safety",
     "q": "When is placing a rear-facing child seat on the front passenger seat permitted?",
     "o": [
-      "Whenever the seat is pushed all the way back",
       "Only if the front passenger airbag is manually or automatically deactivated",
+      "Whenever the seat is pushed all the way back",
       "Never under any circumstances"
     ],
-    "a": 1,
+    "a": 0,
     "x": "A deploying frontal airbag can fatally injure a child in a rear-facing restraint; it is strictly banned unless that airbag is deactivated.",
     "id": 135
   },
@@ -1843,12 +1843,12 @@
     "t": "Parking",
     "q": "You stop briefly 4 metres beyond a pedestrian crossing to drop off a passenger with hazards on. Is this permitted?",
     "o": [
-      "Yes, because you are past the crossing",
       "No—stopping and parking are prohibited on the crossing and within 5 m on BOTH sides",
+      "Yes, because you are past the crossing",
       "Yes, if under 30 seconds"
     ],
-    "a": 1,
-    "x": "Art. 166(h): no stopping or parking on crossings or within 5 m before AND after them. Hazard lights never override a ban.",
+    "a": 0,
+    "x": "Art. 164(2)(e) & Art. 166(h): no stopping or parking on crossings or within 5 m before AND after them. Hazard lights never override a ban.",
     "id": 136
   },
   {
@@ -1856,9 +1856,9 @@
     "t": "Parking",
     "q": "How far from the geometric intersection point of two carriageway edges is parking prohibited (unless markings derogate)?",
     "o": [
-      "3 metres",
+      "12 metres",
       "5 metres",
-      "12 metres"
+      "3 metres"
     ],
     "a": 1,
     "x": "Art. 166(f): parking is prohibited within 5 m of the geometric intersection point of the two carriageway edges.",
@@ -1869,12 +1869,12 @@
     "t": "Parking",
     "q": "Within what distance on either side of a signposted bus or tram stop are stopping and parking prohibited for an ordinary private car?",
     "o": [
-      "5 metres",
       "12 metres",
-      "20 metres"
+      "20 metres",
+      "5 metres"
     ],
-    "a": 1,
-    "x": "Art. 166(e): no stopping or parking within 12 m on either side of marked bus or tram stops unless markings/signs specify otherwise.",
+    "a": 0,
+    "x": "Art. 164(2)(d) & Art. 166(e): no stopping or parking within 12 m on either side of marked bus or tram stops unless markings/signs specify otherwise.",
     "id": 138
   },
   {
@@ -1883,10 +1883,10 @@
     "q": "Under the general parking rule, how much free space must remain immediately in front of and behind a parked vehicle?",
     "o": [
       "1 metre total split between both ends",
-      "At least 1 metre in front AND at least 1 metre behind",
-      "At least 3 metres at each end"
+      "At least 3 metres at each end",
+      "At least 1 metre in front AND at least 1 metre behind"
     ],
-    "a": 1,
+    "a": 2,
     "x": "Leave at least 1 m at each end separately—and at least 3 m of free carriageway beside a continuous safety line or reserved lane.",
     "id": 139
   },
@@ -1895,11 +1895,11 @@
     "t": "Parking",
     "q": "You arrive in a blue parking-disc zone at 10:07. How must you set the blue disc (Model 7a)?",
     "o": [
-      "10:00 (round down)",
       "10:30 (the next half-hour following immobilisation)",
-      "11:00"
+      "11:00",
+      "10:00 (round down)"
     ],
-    "a": 1,
+    "a": 0,
     "x": "Art. 167bis: immediately set the arrow to the half-hour following arrival and display clearly behind the windscreen; never turn it forward without moving the car.",
     "id": 140
   },
@@ -1922,10 +1922,10 @@
     "q": "Your car breaks down on an ordinary road and cannot be moved off the carriageway. At what minimum distance should the warning triangle be placed (if safe)?",
     "o": [
       "10 metres",
-      "At least 30 metres",
-      "100 metres"
+      "100 metres",
+      "At least 30 metres"
     ],
-    "a": 1,
+    "a": 2,
     "x": "Ordinary road: at least 30 m. On motorways/grande voirie: 100 m ONLY if hazard lights are absent or fail—never step into live traffic unsafely.",
     "id": 142
   },
@@ -1934,11 +1934,11 @@
     "t": "Emergency",
     "q": "On a motorway, when must you place a warning triangle at least 100 m behind a broken-down car?",
     "o": [
-      "Always, even when hazard lights work properly",
       "Only when hazard lights are absent or fail—and only if it can be done safely while wearing a high-vis vest",
-      "Only at night"
+      "Only at night",
+      "Always, even when hazard lights work properly"
     ],
-    "a": 1,
+    "a": 0,
     "x": "On grande voirie, working hazards suffice; the 100 m remote warning applies only if hazards fail/are absent. Always wear a safety vest and stay behind the barrier.",
     "id": 143
   },
@@ -1960,11 +1960,11 @@
     "t": "Licence & load",
     "q": "Which conditions govern Luxembourg's accompanied driving scheme (conduite accompagnée, Art. 80)?",
     "o": [
-      "From age 17 (after theory + 12 practical hours); supervisor holds B > 6 yrs; banned 23:00–06:00 and abroad; red/white 'L' sign rear-left",
       "From age 16; allowed anywhere in the EU at any hour with any adult",
-      "Replaces all driving-school lessons and the practical test"
+      "Replaces all driving-school lessons and the practical test",
+      "From age 17 (after theory + 12 practical hours); supervisor holds B > 6 yrs; banned 23:00–06:00 and abroad; red/white 'L' sign rear-left"
     ],
-    "a": 0,
+    "a": 2,
     "x": "Art. 80: starts at 17 after theory + 12 practical hours; supervisor > 6 yrs B licence, clean 3 yrs, attends ≥ 2 school lessons, sits in front (0.2 g/L alcohol cap); no driving 23:00–06:00 or outside LU; 20×13 cm 'L' rear-left.",
     "id": 145
   },
@@ -1987,11 +1987,11 @@
     "t": "Signs",
     "q": "What changes as you pass this sign (E,16)?",
     "o": [
-      "Motorway rules end—adapt speed early to the upcoming ordinary road",
       "A motorway tunnel begins",
-      "Paid toll road starts"
+      "Paid toll road starts",
+      "Motorway rules end—adapt speed early to the upcoming ordinary road"
     ],
-    "a": 0,
+    "a": 2,
     "x": "E,16 ends the motorway regime; reduce speed in time for junctions and lower limits ahead.",
     "sign": "E,16",
     "id": 147
@@ -2002,10 +2002,10 @@
     "q": "What does this sign (E,17) mark?",
     "o": [
       "Motorway (130 km/h)",
-      "Road for motor vehicles (expressway—special access & no-reversing rules, but NOT a 130 km/h motorway)",
-      "Car park reserved for cars"
+      "Car park reserved for cars",
+      "Road for motor vehicles (expressway—special access & no-reversing rules, but NOT a 130 km/h motorway)"
     ],
-    "a": 1,
+    "a": 2,
     "x": "E,17 starts a road for motor vehicles (route pour véhicules automoteurs): eligible motor vehicles ≥ 40 km/h capable, no reversing/U-turns, ordinary 90 km/h default unless signed.",
     "sign": "E,17",
     "id": 148
@@ -2015,9 +2015,9 @@
     "t": "Signs",
     "q": "You enter a tunnel marked with this sign (E,28a) on a motorway. Which three rules apply?",
     "o": [
-      "110 km/h max, hazard lights on, reversing allowed if missed exit",
+      "70 km/h max and main beam on",
       "90 km/h default max, night lighting (dipped beam) on, no reversing/U-turns",
-      "70 km/h max and main beam on"
+      "110 km/h max, hazard lights on, reversing allowed if missed exit"
     ],
     "a": 1,
     "x": "Signposted motorway tunnels (E,28a): 90 km/h default, dipped headlights required, no reversing/U-turns, ≥ 5 m gap in slowed traffic.",
@@ -2029,11 +2029,11 @@
     "t": "Signs",
     "q": "What is this bay (E,29) inside a tunnel or beside a motorway strictly reserved for?",
     "o": [
-      "Short rest breaks and phone calls",
       "Genuine emergencies/breakdowns only",
+      "Short rest breaks and phone calls",
       "Overtaking slow trucks"
     ],
-    "a": 1,
+    "a": 0,
     "x": "E,29 marks an emergency stopping bay (place d'arrêt d'urgence)—never use it for ordinary stops or phone calls.",
     "sign": "E,29",
     "id": 150
@@ -2043,11 +2043,11 @@
     "t": "Signs",
     "q": "What does this green sign (E,31b) inside a tunnel show?",
     "o": [
-      "Distance to the next motorway service station",
       "Direction and distance to the nearest emergency exit on foot",
-      "End of the 90 km/h speed limit"
+      "End of the 90 km/h speed limit",
+      "Distance to the next motorway service station"
     ],
-    "a": 1,
+    "a": 0,
     "x": "E,31b guides occupants on foot to the nearest tunnel emergency exit in case of fire or smoke.",
     "sign": "E,31b",
     "id": 151
@@ -2057,11 +2057,11 @@
     "t": "Signs",
     "q": "What does this sign (E,25a) establish?",
     "o": [
+      "Pedestrian-only zone closed to all cars",
       "30 km/h zone",
-      "Residential zone: 20 km/h max, pedestrians may use the full road width, park ONLY in marked spaces",
-      "Pedestrian-only zone closed to all cars"
+      "Residential zone: 20 km/h max, pedestrians may use the full road width, park ONLY in marked spaces"
     ],
-    "a": 1,
+    "a": 2,
     "x": "E,25a (Residential zone): 20 km/h, children/pedestrians may use full width, parking strictly in signed/marked bays.",
     "sign": "E,25a",
     "id": 152
@@ -2071,11 +2071,11 @@
     "t": "Signs",
     "q": "What rules apply after entering a zone marked with this sign (E,26a)?",
     "o": [
-      "50 km/h max; pedestrians must stay on pavements",
       "Meeting/shared zone: 20 km/h max, pedestrians may use full width, park only where authorised",
-      "One-way street for cars only"
+      "One-way street for cars only",
+      "50 km/h max; pedestrians must stay on pavements"
     ],
-    "a": 1,
+    "a": 0,
     "x": "E,26a starts a zone de rencontre (20 km/h, shared space with pedestrians, parking only in designated bays).",
     "sign": "E,26a",
     "id": 153
@@ -2085,11 +2085,11 @@
     "t": "Signs",
     "q": "What does this sign (E,27a) mean for an ordinary private car without a special permit?",
     "o": [
-      "Drive at 20 km/h at any time",
       "Pedestrian zone—entry is prohibited unless authorised by law or a supplementary panel (e.g. delivery hours)",
+      "Drive at 20 km/h at any time",
       "Shared cycle-and-car street"
     ],
-    "a": 1,
+    "a": 0,
     "x": "E,27a starts a pedestrian zone; only authorised vehicles may enter (at ≤ 20 km/h, yielding to pedestrians).",
     "sign": "E,27a",
     "id": 154
@@ -2100,8 +2100,8 @@
     "q": "You enter a street marked with this sign (E,18a). What are your two main obligations as a car driver?",
     "o": [
       "Max 30 km/h and NO overtaking any other vehicle",
-      "Max 20 km/h and honk before passing cyclists",
-      "Cars are completely prohibited"
+      "Cars are completely prohibited",
+      "Max 20 km/h and honk before passing cyclists"
     ],
     "a": 0,
     "x": "E,18a (Rue cyclable / bicycle street): max 30 km/h, cyclists may use full right side, motor vehicles must not overtake.",
@@ -2113,11 +2113,11 @@
     "t": "Signs",
     "q": "What does this sign (F,20c) indicate on a motorway lane (such as Luxembourg's A3)?",
     "o": [
-      "Compulsory lane for all vehicles carrying 3+ people",
       "Advised carpool lane reserved for vehicles carrying at least the shown number of occupants (3+); solo drivers prohibited",
+      "Compulsory lane for all vehicles carrying 3+ people",
       "Minimum speed 30 km/h"
     ],
-    "a": 1,
+    "a": 0,
     "x": "F,20c reserves the lane for qualifying carpool vehicles (at least the shown occupant count); eligible drivers are not forced to use it, but non-qualifying drivers are banned.",
     "sign": "F,20c",
     "id": 156
@@ -2127,9 +2127,9 @@
     "t": "Signs",
     "q": "What does this sign (F,15) authorise?",
     "o": [
-      "Parking on any pavement anywhere in the town",
+      "Loading bay for trucks over 3.5 t",
       "Parking partially/wholly on the footway ONLY as illustrated and ONLY for vehicles up to 3.5 tonnes",
-      "Loading bay for trucks over 3.5 t"
+      "Parking on any pavement anywhere in the town"
     ],
     "a": 1,
     "x": "F,15 authorises footway parking strictly in the arrangement shown and only for vehicles with MMA ≤ 3.5 t.",
@@ -2155,11 +2155,11 @@
     "t": "Signs",
     "q": "What does this sign (F,17) on a steep mountain descent show?",
     "o": [
-      "Rest area ahead",
       "Emergency escape lane (runaway-vehicle gravel bed) in case of brake failure",
+      "Rest area ahead",
       "Diversion to the right"
     ],
-    "a": 1,
+    "a": 0,
     "x": "F,17 identifies an emergency escape lane on steep descents; never park across its entrance.",
     "sign": "F,17",
     "id": 159
@@ -2169,11 +2169,11 @@
     "t": "Signs",
     "q": "What does this blue sign (F,21a, 'Zone de protection Eau potable') require?",
     "o": [
-      "All passenger cars are banned",
       "Drivers carrying water-polluting substances enter a drinking-water protection zone and must drive with heightened care",
-      "Free drinking water at the next lay-by"
+      "Free drinking water at the next lay-by",
+      "All passenger cars are banned"
     ],
-    "a": 1,
+    "a": 0,
     "x": "F,21a marks the start of a drinking-water protection zone (ended by F,21aa) warning drivers transporting water-polluting loads.",
     "sign": "F,21a",
     "id": 160
@@ -2183,11 +2183,11 @@
     "t": "Signs",
     "q": "What does this sign (C,20a) with a single white bar mean?",
     "o": [
-      "No parking on this side from 08:00 on day 1 until day 16 of the month (unless panel specifies another time)",
       "No parking on odd-numbered hours",
-      "Paid parking for 1 hour"
+      "Paid parking for 1 hour",
+      "No parking on this side from 08:00 on day 1 until day 16 of the month (unless panel specifies another time)"
     ],
-    "a": 0,
+    "a": 2,
     "x": "C,20a (I) bans parking on that side during the first half of the month; C,20b (II) during the second half. Default changeover is 08:00 on days 1 and 16.",
     "sign": "C,20a",
     "id": 161
@@ -2197,11 +2197,11 @@
     "t": "Signs",
     "q": "When does the parking prohibition on this side (C,20b, Roman numeral II) normally apply?",
     "o": [
+      "Weekends only",
       "Days 1 to 15 from 08:00",
-      "From 08:00 on day 16 until 08:00 on day 1 of the next month",
-      "Weekends only"
+      "From 08:00 on day 16 until 08:00 on day 1 of the next month"
     ],
-    "a": 1,
+    "a": 2,
     "x": "C,20b applies to the second half of the month (16th to end of month), changing over at 08:00 on days 1 and 16 unless a panel states otherwise.",
     "sign": "C,20b",
     "id": 162
@@ -2211,9 +2211,9 @@
     "t": "Signs",
     "q": "What does this sign (C,5) restrict?",
     "o": [
-      "Maximum vehicle length including trailer",
+      "Minimum distance between cars",
       "Maximum overall vehicle width including mirrors/load",
-      "Minimum distance between cars"
+      "Maximum vehicle length including trailer"
     ],
     "a": 1,
     "x": "C,5 (inward horizontal triangles) limits maximum width; C,6 (vertical triangles) limits height; C,9 limits length.",
@@ -2225,11 +2225,11 @@
     "t": "Signs",
     "q": "What does this sign (C,6) prohibit?",
     "o": [
+      "Vehicles heavier than the shown tonnage",
       "Vehicles higher than the indicated height—including any roof box or load",
-      "Vehicles wider than the shown value",
-      "Vehicles heavier than the shown tonnage"
+      "Vehicles wider than the shown value"
     ],
-    "a": 0,
+    "a": 1,
     "x": "C,6 restricts total height including roof racks, bikes or cargo.",
     "sign": "C,6",
     "id": 164
@@ -2239,9 +2239,9 @@
     "t": "Signs",
     "q": "What does this sign (C,7) measure?",
     "o": [
-      "Maximum authorised mass (MMA) on the registration document only",
+      "Weight per single wheel",
       "Maximum ACTUAL laden weight of the vehicle (vehicle + occupants + load)",
-      "Weight per single wheel"
+      "Maximum authorised mass (MMA) on the registration document only"
     ],
     "a": 1,
     "x": "C,7 restricts actual laden weight (poids en charge effectif); C,8 restricts actual weight per axle.",
@@ -2267,9 +2267,9 @@
     "t": "Signs",
     "q": "What does this sign (D,9) oblige affected motor vehicles to fit?",
     "o": [
-      "Winter tyres only",
+      "Studded tyres on all four wheels",
       "Snow chains on at least two driven wheels",
-      "Studded tyres on all four wheels"
+      "Winter tyres only"
     ],
     "a": 1,
     "x": "D,9 makes snow chains compulsory on at least two driven wheels until ended by D,9a.",
@@ -2282,10 +2282,10 @@
     "q": "What does this sign (E,21c) warn you about when parking on a town street before dusk?",
     "o": [
       "Streetlights stay on all night",
-      "Public street lighting switches off during the night (at the shown hour if inscribed)—remember Art. 145 parking-light rules!",
-      "Low-emission zone starts at night"
+      "Low-emission zone starts at night",
+      "Public street lighting switches off during the night (at the shown hour if inscribed)—remember Art. 145 parking-light rules!"
     ],
-    "a": 1,
+    "a": 2,
     "x": "E,21c warns that public lighting turns off at night, meaning parked cars may need position lights under Art. 145.",
     "sign": "E,21c",
     "id": 168
@@ -2296,10 +2296,10 @@
     "q": "What does this sign (E,14) tell you?",
     "o": [
       "No entry for any vehicle",
-      "No through road (dead end / voie sans issue) for motor vehicles",
-      "Right turn compulsory"
+      "Right turn compulsory",
+      "No through road (dead end / voie sans issue) for motor vehicles"
     ],
-    "a": 1,
+    "a": 2,
     "x": "E,14 warns that the street is a dead end (though pedestrians or cyclists may sometimes have a continuation if shown).",
     "sign": "E,14",
     "id": 169
@@ -2323,9 +2323,9 @@
     "t": "Signs",
     "q": "What does this lane-diagram sign (G,2a) mean?",
     "o": [
-      "The embedded prohibition applies to EVERY lane on the road",
+      "All lanes must exit right",
       "The embedded prohibition applies ONLY to the specific lane(s) carrying that symbol in the arrow diagram",
-      "All lanes must exit right"
+      "The embedded prohibition applies to EVERY lane on the road"
     ],
     "a": 1,
     "x": "G-series lane diagrams apply the embedded danger (G,1), prohibition (G,2), obligation (G,3) or info (G,4) solely to the marked lane(s).",
@@ -2366,8 +2366,8 @@
     "q": "What happens when you pass this sign (H,2)?",
     "o": [
       "The previously entered zone restriction ends (apply general defaults or any new sign)",
-      "A new 30 km/h zone starts",
-      "All speed limits are cancelled nationwide"
+      "All speed limits are cancelled nationwide",
+      "A new 30 km/h zone starts"
     ],
     "a": 0,
     "x": "H,2 ends the zonal restriction introduced by H,1.",
@@ -2379,11 +2379,11 @@
     "t": "Signs",
     "q": "What does this red route-number shield (E,21db) identify in Luxembourg?",
     "o": [
-      "A motorway (autoroute)",
       "A national road (route nationale, e.g. N7)",
+      "A motorway (autoroute)",
       "A European route (E-road)"
     ],
-    "a": 1,
+    "a": 0,
     "x": "Luxembourg route colours: Blue = Motorway (A, E,21d); Green = European route (E, E,21da); Red = National road (N, E,21db); Yellow = Chemin repris (CR, E,21dc).",
     "sign": "E,21db",
     "id": 175
@@ -2393,11 +2393,11 @@
     "t": "Signs",
     "q": "What does this blue parking panel (Model 7a) beneath E,23 or C,18 require?",
     "o": [
+      "Residents only may park here",
       "Buy a paper ticket from a machine",
-      "Display a standard blue parking disc set to the next half-hour after arrival, within the maximum duration shown",
-      "Residents only may park here"
+      "Display a standard blue parking disc set to the next half-hour after arrival, within the maximum duration shown"
     ],
-    "a": 1,
+    "a": 2,
     "x": "Model 7a mandates a blue parking disc (disque de stationnement) set immediately to the next half-hour.",
     "sign": "S,7a",
     "id": 176
@@ -2422,10 +2422,10 @@
     "q": "C,18 (No Parking) is accompanied by this panel ('Lu–Ve 08:00–18:00', Model 4). May you park legally there on Saturday at 11:00 if no other ban applies?",
     "o": [
       "No, the ban applies 7 days a week",
-      "Yes—'Lu–Ve' means Monday to Friday; outside those days/hours the sign's restriction does not apply",
-      "Only with a blue disc"
+      "Only with a blue disc",
+      "Yes—'Lu–Ve' means Monday to Friday; outside those days/hours the sign's restriction does not apply"
     ],
-    "a": 1,
+    "a": 2,
     "x": "Model 4 restricts the main sign strictly to the listed days (Lu–Ve = Mon–Fri) and hours.",
     "sign": [
       "C,18",
@@ -2438,11 +2438,11 @@
     "t": "Signs",
     "q": "A C,18 sign is paired with Model 2 (delivery/loading icon + hours). What is this marked bay reserved for during those hours?",
     "o": [
+      "Taxis waiting for passengers",
       "Long-term resident parking",
-      "Vehicles stopping briefly for loading/unloading deliveries (approvisionnement)",
-      "Taxis waiting for passengers"
+      "Vehicles stopping briefly for loading/unloading deliveries (approvisionnement)"
     ],
-    "a": 1,
+    "a": 2,
     "x": "Model 2 under C,18 reserves marked bays for stopping/deliveries during the indicated days and hours.",
     "sign": [
       "C,18",
@@ -2456,10 +2456,10 @@
     "q": "What does a sign showing a red-bordered circle with a trailer pictogram (C,3fbis) prohibit?",
     "o": [
       "All motor vehicles",
-      "Motor vehicles towing any trailer or semi-trailer (subject to any tonnage limit shown)",
-      "Only caravans over 3.5 t"
+      "Only caravans over 3.5 t",
+      "Motor vehicles towing any trailer or semi-trailer (subject to any tonnage limit shown)"
     ],
-    "a": 1,
+    "a": 2,
     "x": "C,3fbis prohibits motor vehicles towing any trailer or semi-trailer; a tonnage figure can limit the ban by trailer MMA.",
     "sign": "C,3fbis",
     "id": 180
@@ -2469,11 +2469,11 @@
     "t": "Eco-driving",
     "q": "May you coast downhill in neutral or with the engine switched off to save fuel?",
     "o": [
-      "Yes, on gentle motorway descents",
       "No—it is prohibited because it reduces braking, steering and vehicle control",
-      "Yes, if your speed stays below 50 km/h"
+      "Yes, if your speed stays below 50 km/h",
+      "Yes, on gentle motorway descents"
     ],
-    "a": 1,
+    "a": 0,
     "x": "Coasting in neutral or with the engine off is prohibited; keep a gear engaged to use engine braking and fuel cut-off safely.",
     "id": 181
   },
@@ -2482,11 +2482,11 @@
     "t": "Eco-driving",
     "q": "On a cold winter morning, may you leave your parked car idling for 10 minutes to warm the cabin and defrost the windows?",
     "o": [
-      "Yes, whenever the temperature is below 0°C",
       "No—unnecessary idling while stationary or parked is prohibited; clear ice mechanically before driving",
-      "Yes, as long as you stay seated inside the car"
+      "Yes, as long as you stay seated inside the car",
+      "Yes, whenever the temperature is below 0°C"
     ],
-    "a": 1,
+    "a": 0,
     "x": "Unnecessary idling to warm the engine or cabin is prohibited. Clear all windows, mirrors, lights, plates and roof before moving.",
     "id": 182
   },
@@ -2495,11 +2495,11 @@
     "t": "Eco-driving",
     "q": "How should you approach a red traffic light or slow queue ahead to drive both defensively and economically?",
     "o": [
+      "Shift into neutral 200 m before the stop line",
       "Hold steady throttle and brake firmly at the last moment",
-      "Release the accelerator early and let engine braking or regenerative braking slow the car smoothly",
-      "Shift into neutral 200 m before the stop line"
+      "Release the accelerator early and let engine braking or regenerative braking slow the car smoothly"
     ],
-    "a": 1,
+    "a": 2,
     "x": "Early anticipation lets fuel cut-off (or EV regenerative braking) slow the vehicle smoothly while preserving control and brake life.",
     "id": 183
   },
@@ -2509,36 +2509,36 @@
     "q": "Which habit wastes fuel/energy without adding any safety benefit on the motorway?",
     "o": [
       "Maintaining correct cold tyre pressures",
-      "Leaving an empty roof box or unused bicycle rack mounted at motorway speeds",
-      "Checking route traffic before departure"
+      "Checking route traffic before departure",
+      "Leaving an empty roof box or unused bicycle rack mounted at motorway speeds"
     ],
-    "a": 1,
+    "a": 2,
     "x": "Unused roof boxes and racks significantly increase aerodynamic drag and fuel/energy consumption; remove them when not needed.",
     "id": 184
   },
   {
+    "id": 185,
     "m": "TC-Code",
     "t": "Eco-driving",
-    "q": "When an official ozone alert is triggered in Luxembourg, what speed cap may be imposed on motorways via dynamic C,14 signs?",
+    "q": "Which driving habit reduces both fuel consumption and brake wear when approaching a red light or slowing queue?",
     "o": [
-      "110 km/h",
-      "90 km/h",
-      "70 km/h"
+      "Release the accelerator early and let fuel cut-off / engine braking slow the car smoothly in gear",
+      "Keep accelerating until the last moment, then brake hard",
+      "Shift into neutral and coast downhill with the engine off"
     ],
-    "a": 1,
-    "x": "During official ozone alerts, Luxembourg can cap motorway speeds at 90 km/h via dynamic C,14 signs.",
-    "id": 185
+    "a": 0,
+    "x": "Anticipating stops by lifting off the accelerator early in gear cuts fuel injection to zero and reduces brake wear. Coasting in neutral or with the engine off is illegal (Art. 160(1)(c))."
   },
   {
     "m": "PS-Code",
     "t": "Licence & load",
     "q": "With an ordinary Category B licence (without B96 or BE), when may you tow a trailer with an MMA exceeding 750 kg?",
     "o": [
+      "Whenever the combined MMA does not exceed 4,250 kg",
       "Never—ordinary B is strictly limited to 750 kg trailers",
-      "Whenever the combined MMA of car + trailer does not exceed 3,500 kg",
-      "Whenever the combined MMA does not exceed 4,250 kg"
+      "Whenever the combined MMA of car + trailer does not exceed 3,500 kg"
     ],
-    "a": 1,
+    "a": 2,
     "x": "Ordinary B allows any trailer ≤ 750 kg, OR a trailer > 750 kg provided the combined MMA stays ≤ 3,500 kg. Between 3,501 and 4,250 kg requires B96 (7 h course).",
     "id": 186
   },
@@ -2547,11 +2547,11 @@
     "t": "Licence & load",
     "q": "You want to tow a caravan so that the combined MMA of your Category B car and trailer is 4,000 kg (trailer > 750 kg). What is required?",
     "o": [
-      "Nothing extra—ordinary Category B covers up to 4,250 kg for any trailer",
       "Code 96 (B96) via a 7-hour training course (no exam) or Category BE",
+      "Nothing extra—ordinary Category B covers up to 4,250 kg for any trailer",
       "Category C1"
     ],
-    "a": 1,
+    "a": 0,
     "x": "Combined MMA between 3,501 and 4,250 kg with a trailer > 750 kg requires Code 96 (7-hour training course, no exam) or Category BE.",
     "id": 187
   },
@@ -2561,10 +2561,10 @@
     "q": "How does Luxembourg’s 12-point driving-licence system restore lost points?",
     "o": [
       "1 point is restored every 6 months automatically",
-      "A voluntary Colmar-Berg course restores 3 points (once per 3 years), and 3 consecutive clean years restore all 12 points",
-      "Points can never be restored once deducted"
+      "Points can never be restored once deducted",
+      "A voluntary Colmar-Berg course restores 3 points (once per 3 years), and 3 consecutive clean years restore all 12 points"
     ],
-    "a": 1,
+    "a": 2,
     "x": "Licences start at 12 points. A voluntary Colmar-Berg course restores 3 points (max once every 3 years), and 3 consecutive offence-free years restore the full 12 points.",
     "id": 188
   },
@@ -2573,11 +2573,11 @@
     "t": "Licence & load",
     "q": "How long is the probationary period (période de stage) for a new Category B driver, and what mandatory course must be completed?",
     "o": [
-      "12 months, with no mandatory course",
       "24 months with carnet de stage, plus a mandatory 1-day training course at Colmar-Berg (from month 3)",
+      "12 months, with no mandatory course",
       "36 months, with a second theory exam"
     ],
-    "a": 1,
+    "a": 0,
     "x": "Probationary licences last 24 months; you must carry your carnet de stage and complete the mandatory 1-day Colmar-Berg course (from month 3) to obtain the 10-year licence.",
     "id": 189
   },
@@ -2587,10 +2587,10 @@
     "q": "A load projects 1.4 m behind the rear of your car in normal daytime visibility. How must it be signalled (Art. 9(3))?",
     "o": [
       "No marking is needed below 2 m",
-      "By a rigid retro-reflective panel (≥ 40×40 cm, red or red/white oblique stripes) or a ≥ 40×40 cm red flag",
-      "By switching on your hazard lights continuously"
+      "By switching on your hazard lights continuously",
+      "By a rigid retro-reflective panel (≥ 40×40 cm, red or red/white oblique stripes) or a ≥ 40×40 cm red flag"
     ],
-    "a": 1,
+    "a": 2,
     "x": "Under Art. 9(3), any front or rear overhang exceeding 1 m must be marked in daytime by a rigid retro-reflective ≥ 40×40 cm red or red/white striped panel or a ≥ 40×40 cm red flag.",
     "id": 190
   },
@@ -2599,11 +2599,11 @@
     "t": "Licence & load",
     "q": "At night or in poor visibility, how must a rear load overhanging by more than 1 m be marked (Art. 9(3))?",
     "o": [
-      "With a white light and white reflector",
       "With one or two red lights plus a red reflector or retro-reflective ≥ 40×40 cm red/striped panel",
+      "With a white light and white reflector",
       "A red cloth alone is sufficient at night"
     ],
-    "a": 1,
+    "a": 0,
     "x": "At night/poor visibility, a rear overhang > 1 m requires red light(s) plus a red reflector or retro-reflective panel (front overhang > 1 m on vehicles > 2 m tall uses white light/reflector).",
     "id": 191
   },
@@ -2623,28 +2623,28 @@
   {
     "m": "PS-Code",
     "t": "Licence & load",
-    "q": "When must a Category B trailer be fitted with service brakes (Art. 14)?",
+    "q": "When must a Category B trailer be fitted with service brakes (Art. 29 / Art. 30bis)?",
     "o": [
-      "Only when its MMA exceeds 1,500 kg",
       "When its MMA exceeds 750 kg, or its loaded weight exceeds half the towing car’s unladen weight",
-      "Only when towed on motorways"
+      "Only when towed on motorways",
+      "Only when its MMA exceeds 1,500 kg"
     ],
-    "a": 1,
-    "x": "Art. 14 requires service brakes on trailers with MMA > 750 kg or loaded weight > half the towing vehicle’s unladen weight. Max 1 trailer may be towed.",
+    "a": 0,
+    "x": "Art. 29 and Art. 30bis D.1 require service brakes on trailers with MMA > 750 kg or loaded weight > half the towing vehicle's unladen weight (single-axle ≤ 750 kg trailers below that threshold are exempt). Under Art. 14, max 1 trailer may be towed.",
     "id": 193
   },
   {
+    "id": 194,
     "m": "PS-Code",
     "t": "Overtaking",
-    "q": "Two same-direction lanes merge into one because of a lane closure ahead in heavy traffic. How does the zip merge (fermeture éclair, Art. 136.4) work?",
+    "q": "Under Art. 126(1), when is overtaking a cyclist permitted on a blind bend, hillcrest or bridge narrower than 6 m?",
     "o": [
-      "Drivers in the closing lane must merge 500 m early and stop if needed",
-      "Stay in your lane until just before the closure and alternate one-by-one into the open lane",
-      "Drivers in the continuing lane never have to let anyone merge"
+      "Never under any circumstances",
+      "Only if you can overtake safely with ≥ 1.5 m clearance WITHOUT crossing a continuous safety line or entering the left half of the carriageway",
+      "Whenever you sound the horn first"
     ],
     "a": 1,
-    "x": "Under Art. 136.4 (fermeture éclair), drivers use the closing lane up to the bottleneck and alternate one-by-one into the open lane.",
-    "id": 194
+    "x": "Art. 126(1) final subparagraph permits overtaking in cases (f)–(k) (bends, crests, level crossings, bridges < 6 m, safety lines, single-lane tunnels) only if it can be done without crossing the safety line or entering the left half of the carriageway (and still leaving ≥ 1.5 m for cycles, Art. 125)."
   },
   {
     "m": "PS-Code",
@@ -2652,8 +2652,8 @@
     "q": "Another vehicle has begun overtaking you on a two-way rural road. What must you do?",
     "o": [
       "Keep to the right and do not accelerate",
-      "Accelerate slightly so they finish behind you",
-      "Brake hard immediately"
+      "Brake hard immediately",
+      "Accelerate slightly so they finish behind you"
     ],
     "a": 0,
     "x": "When being overtaken, keep as far right as safely possible and never accelerate; slow down if needed to prevent a dangerous situation.",
@@ -2664,11 +2664,11 @@
     "t": "Overtaking",
     "q": "On a signed bicycle street (E,18a), a cyclist rides at 18 km/h ahead of your car. May you overtake them if the road is wide and clear?",
     "o": [
-      "Yes, leaving at least 1.5 m clearance",
       "No—motor vehicles are strictly prohibited from overtaking any vehicle on a bicycle street",
-      "Yes, up to 30 km/h"
+      "Yes, up to 30 km/h",
+      "Yes, leaving at least 1.5 m clearance"
     ],
-    "a": 1,
+    "a": 0,
     "x": "On a bicycle street (E,18a), max speed is 30 km/h and motor vehicles may not overtake any vehicle.",
     "id": 196
   },
@@ -2690,11 +2690,11 @@
     "t": "Driver fitness",
     "q": "What is the statutory penalty in Luxembourg for holding or manipulating a phone/screen while driving (including while stopped at a red light)?",
     "o": [
-      "€74 fine and 0 points",
+      "€250 fine and 4 points",
       "€145 fine and 2 points",
-      "€250 fine and 4 points"
+      "€74 fine and 0 points"
     ],
-    "a": 2,
+    "a": 0,
     "x": "Under the 2024–2025 distraction law, holding or manipulating a mobile electronic device with a screen (unless genuinely parked) carries a €250 fine and 4 penalty points.",
     "id": 198
   },
@@ -2716,11 +2716,11 @@
     "t": "Driver fitness",
     "q": "You feel heavy eyelids and lane drift on a long motorway drive. Which action genuinely eliminates microsleep risk?",
     "o": [
+      "Pulling off at a safe rest area to stop and sleep/rest",
       "Opening the window and turning up loud music",
-      "Drinking strong coffee and continuing immediately",
-      "Pulling off at a safe rest area to stop and sleep/rest"
+      "Drinking strong coffee and continuing immediately"
     ],
-    "a": 2,
+    "a": 0,
     "x": "Neither loud music, cold air, nor caffeine can reliably prevent a microsleep—only stopping in a safe place to rest restores alertness.",
     "id": 200
   },
@@ -2729,25 +2729,25 @@
     "t": "Driver fitness",
     "q": "An experienced driver has a blood-alcohol reading of 0.40 g/L but shows clear signs of unsteadiness and impaired control. Are they safe from prosecution?",
     "o": [
-      "Yes, because 0.40 g/L is below 0.50 g/L",
       "No—manifest alcohol impairment is punishable even below numerical thresholds",
+      "Yes, because 0.40 g/L is below 0.50 g/L",
       "Yes, unless an accident occurs"
     ],
-    "a": 1,
+    "a": 0,
     "x": "0.5 g/L (and 0.2 g/L for lower-limit groups) are legal thresholds, not safe targets. Manifest impairment is punishable even below those numbers, and only time eliminates alcohol.",
     "id": 201
   },
   {
     "m": "PS-Code",
     "t": "Occupant safety",
-    "q": "What is the standard penalty for failing to wear a fitted seat belt or failing to properly restrain a child in a Category B car?",
+    "q": "What is the standard penalty for a driver failing to wear a fitted seat belt or failing to properly restrain a minor in a Category B car?",
     "o": [
-      "€74 fine and 0 points",
       "€145 fine and 2 points",
-      "€250 fine and 4 points"
+      "€250 fine and 4 points",
+      "€74 fine and 0 points"
     ],
-    "a": 1,
-    "x": "Non-use of a fitted seat belt or required child restraint carries a €145 fine and 2 penalty points.",
+    "a": 0,
+    "x": "Loi 1955 Art. 2bis(26) & RGD 1993: €145 fine and 2 penalty points for the driver's own non-use or transporting an unrestrained minor (an unrestrained adult passenger receives €145 and 0 points).",
     "id": 202
   },
   {
@@ -2755,11 +2755,11 @@
     "t": "Occupant safety",
     "q": "How should you adjust your seat’s head restraint before setting off?",
     "o": [
-      "Low behind the neck for comfort",
       "So its top edge aligns roughly with the top of your head (supporting the head’s centre)",
-      "Tilted as far back as possible"
+      "Tilted as far back as possible",
+      "Low behind the neck for comfort"
     ],
-    "a": 1,
+    "a": 0,
     "x": "Align the top of the head restraint with the top of your head so it cushions the head’s centre and prevents whiplash in a rear impact.",
     "id": 203
   },
@@ -2768,9 +2768,9 @@
     "t": "Occupant safety",
     "q": "Who is legally responsible for ensuring minor passengers are properly restrained in an ordinary Category B car?",
     "o": [
-      "Only the child’s parents, even if they are not in the car",
+      "The front passenger only",
       "The driver of the Category B vehicle",
-      "The front passenger only"
+      "Only the child’s parents, even if they are not in the car"
     ],
     "a": 1,
     "x": "In a Category B car, the driver is legally responsible for ensuring minors travel in an approved, properly fitted restraint.",
@@ -2782,10 +2782,10 @@
     "q": "You scrape a parked car in a street and the owner is not present. What does Luxembourg law require?",
     "o": [
       "Leave immediately if the scratch looks minor",
-      "Leave your name and address and report the incident promptly directly or via Police (leaving knowingly is hit-and-run)",
-      "Wait 5 minutes and then drive off"
+      "Wait 5 minutes and then drive off",
+      "Leave your name and address and report the incident promptly directly or via Police (leaving knowingly is hit-and-run)"
     ],
-    "a": 1,
+    "a": 2,
     "x": "Knowingly leaving the scene of an accident is hit-and-run (délit de fuite, Art. 9 Loi 1955: up to 3 years prison / €10,000 fine + 4 pts). If the owner is absent, leave details and report promptly.",
     "id": 205
   },
@@ -2794,11 +2794,11 @@
     "t": "Emergency",
     "q": "When is wearing a high-visibility safety vest legally mandatory in Luxembourg?",
     "o": [
-      "Only inside built-up areas",
       "For anyone stepping onto a motorway carriageway/shoulder, and outside built-up areas at night or in poor visibility",
-      "Only for professional truck drivers"
+      "Only for professional truck drivers",
+      "Only inside built-up areas"
     ],
-    "a": 1,
+    "a": 0,
     "x": "You must carry a compliant warning triangle and at least one high-vis vest, and wear the vest on motorway carriageways/shoulders and outside built-up areas at night or in poor visibility.",
     "id": 206
   },
@@ -2807,11 +2807,11 @@
     "t": "Emergency",
     "q": "Smoke and hissing come from underneath an electric vehicle after a collision. What should you do?",
     "o": [
-      "Spray water from a small bottle under the battery pack",
       "Move people upwind and clear of the vehicle, call 112, and explicitly tell responders it is an electric vehicle",
-      "Open the bonnet to disconnect the orange high-voltage cables"
+      "Open the bonnet to disconnect the orange high-voltage cables",
+      "Spray water from a small bottle under the battery pack"
     ],
-    "a": 1,
+    "a": 0,
     "x": "Never attempt to extinguish a high-voltage EV battery fire or touch orange HV cables. Move people upwind/clear, call 112, and alert CGDIS that it is an EV.",
     "id": 207
   },
@@ -2820,11 +2820,11 @@
     "t": "Emergency",
     "q": "At a crash scene, a motorcyclist is conscious and breathing normally, with no immediate fire or traffic danger. Should you remove their helmet?",
     "o": [
-      "Yes, always remove it immediately",
       "No—do not remove a motorcyclist’s helmet unless a compelling airway emergency and competence require it",
-      "Yes, so you can give them water"
+      "Yes, so you can give them water",
+      "Yes, always remove it immediately"
     ],
-    "a": 1,
+    "a": 0,
     "x": "Do not move a seriously injured casualty or remove a helmet unless immediate danger or a critical airway need forces it, and never give food or drink.",
     "id": 208
   },
@@ -2834,10 +2834,10 @@
     "q": "You see this sign (F,22) when crossing the border into Luxembourg. What does it remind you of?",
     "o": [
       "Minimum speeds on Luxembourg roads",
-      "General national maximum speed limits (50 built-up, 90 rural, 130 motorway dry / 110 in rain)",
-      "Advisory speeds only"
+      "Advisory speeds only",
+      "General national maximum speed limits (50 built-up, 90 rural, 130 motorway dry / 110 in rain)"
     ],
-    "a": 1,
+    "a": 2,
     "x": "F,22 (renumbered from F,19 in 2024) summarises Luxembourg’s general default maximum speed limits for ordinary cars: 50 / 90 / 130 (110 in rain or other precipitation).",
     "sign": "F,22",
     "id": 209
@@ -2847,25 +2847,25 @@
     "t": "Signs",
     "q": "What does border sign F,23 communicate?",
     "o": [
+      "Toll rates on Luxembourg motorways",
       "General maximum speeds for ordinary passenger cars",
-      "General maximum speed limits (75 rural, 90 motorway) for heavy vehicles > 7.5 t and applicable heavy/coupled classes",
-      "Toll rates on Luxembourg motorways"
+      "General maximum speed limits (75 rural, 90 motorway) for heavy vehicles > 7.5 t and applicable heavy/coupled classes"
     ],
-    "a": 1,
+    "a": 2,
     "x": "F,23 summarises national maximum speed limits outside built-up areas (75 km/h) and on motorways (90 km/h) for heavy/coupled vehicle categories.",
     "sign": "F,23",
     "id": 210
   },
   {
-    "m": "PS-Signs",
+    "m": "TC-Signs",
     "t": "Signs",
     "q": "To which drivers does this mandatory direction sign (D,12) apply?",
     "o": [
-      "All goods vehicles over 3.5 t",
       "Vehicles carrying placarded dangerous goods",
+      "All goods vehicles over 3.5 t",
       "All motor vehicles towing a trailer"
     ],
-    "a": 1,
+    "a": 0,
     "x": "D,12 imposes a compulsory direction specifically on vehicles transporting placarded dangerous goods.",
     "sign": "D,12",
     "id": 211
@@ -2875,11 +2875,11 @@
     "t": "Signs",
     "q": "This supplementary panel (Model 6a) is mounted beneath a bus-lane sign (D,10) or pedestrian-zone sign (E,27a). What does it permit?",
     "o": [
-      "Motorcycles to enter the bus lane",
       "Cyclists to ride on the reserved public-transport lane or inside the pedestrian zone",
-      "Electric cars to use the bus lane"
+      "Electric cars to use the bus lane",
+      "Motorcycles to enter the bus lane"
     ],
-    "a": 1,
+    "a": 0,
     "x": "Model 6a beneath D,10 or E,27a authorises cyclists to use that reserved public-transport lane or pedestrian zone.",
     "sign": "S,6a",
     "id": 212
@@ -2890,11 +2890,11 @@
     "q": "When Model 6aa sits beneath a reserved bus-lane sign (D,10), which additional vehicles are authorised to use the lane?",
     "o": [
       "Any car with 2 or more occupants",
-      "Taxis, ambulances, doctors on duty and driving-school buses/coaches",
-      "All electric vehicles"
+      "All electric vehicles",
+      "Taxis, ambulances, doctors on duty and driving-school buses/coaches"
     ],
-    "a": 1,
-    "x": "Model 6aa under D,10 authorises taxis, ambulances, doctors on duty and driving-school buses/coaches (carpooling uses Model 6ac).",
+    "a": 2,
+    "x": "Art. 107 (Model 6aa under D,10): authorises taxis, ambulances, doctors on duty, armoured cash-in-transit vans and their escorts, and driving-school/CPC buses to use the bus lane.",
     "sign": "S,6aa",
     "id": 213
   },
@@ -2903,27 +2903,27 @@
     "t": "Signs",
     "q": "You see Model 7b beneath a parking sign (E,23). What must you do to park lawfully?",
     "o": [
-      "Display a blue parking disc set to the next half-hour",
       "Pay the parking fee via the ticket dispenser or authorised payment app",
-      "Park only if you are a local resident"
+      "Park only if you are a local resident",
+      "Display a blue parking disc set to the next half-hour"
     ],
-    "a": 1,
+    "a": 0,
     "x": "Model 7b indicates paid parking (ticket machine / app). Blue parking disc is Model 7a.",
     "sign": "S,7b",
     "id": 214
   },
   {
+    "id": 215,
     "m": "TC-Signs",
     "t": "Signs",
-    "q": "At a roadworks site, a permanent speed-limit sign is covered by two red retro-reflective bands taped in an X (St Andrew’s Cross). What does this mean (Art. 107)?",
+    "q": "At a roadworks site, a permanent direction sign, lane-diagram sign (G), or supplementary panel is covered by two red retro-reflective bands taped in an X (St Andrew's Cross). What does this mean (Art. 102)?",
     "o": [
-      "The limit is doubled for roadworks",
-      "The sign’s effect is temporarily suspended",
-      "The sign applies only at night"
+      "The effect of that sign or panel is temporarily suspended",
+      "The road is permanently closed to all vehicles",
+      "The sign is doubled in priority"
     ],
-    "a": 1,
-    "x": "Under Art. 107, two red retro-reflective bands (≥ 5 cm wide) taped in an X across a road sign or panel temporarily suspend its validity.",
-    "id": 215
+    "a": 0,
+    "x": "Art. 102(2)(h): two red retro-reflective bands (≥ 5 cm wide) taped in a St Andrew's Cross (X) temporarily suspend the effect of indication signs (E,1a–E,10a, E,21d–E,22ca), lane signs (G,1a–G,5b), or supplementary panels."
   },
   {
     "m": "TC-Code",
@@ -2931,11 +2931,598 @@
     "q": "A Customs officer in uniform waves a “Halte Douane” disc toward you at a roadside check. Must you stop (Art. 115)?",
     "o": [
       "No—only Police Grand-Ducale can order a stop",
-      "Yes—drivers must obey stop injunctions (a), (f) and (g) from Customs officers acting within their statutory powers",
-      "Only if driving a commercial truck"
+      "Only if driving a commercial truck",
+      "Yes—drivers must obey stop injunctions (a), (f) and (g) from Customs officers acting within their statutory powers"
     ],
-    "a": 1,
+    "a": 2,
     "x": "Under Art. 115(2), road users must obey injunctions (a) vertical arm, (f) repeated whistle blasts, and (g) red light / “Halte Douane” disc from Customs officers acting within their powers.",
     "id": 216
+  },
+  {
+    "m": "TC-Code",
+    "t": "Speed",
+    "q": "You are driving inside a built-up area behind a tanker displaying orange dangerous-goods (ADR) plates. What minimum following distance must you keep (Art. 141)?",
+    "o": [
+      "50 metres",
+      "20 metres",
+      "100 metres"
+    ],
+    "a": 0,
+    "x": "Art. 141(1): maintain at least 50 m inside built-up areas and 100 m outside built-up areas behind vehicles displaying orange ADR plates (unless overtaking).",
+    "id": 217
+  },
+  {
+    "m": "PS-Code",
+    "t": "Speed",
+    "q": "Outside a built-up area (not overtaking), what minimum distance must you keep behind a truck displaying orange ADR dangerous-goods plates?",
+    "o": [
+      "50 metres",
+      "100 metres",
+      "200 metres"
+    ],
+    "a": 1,
+    "x": "Art. 141(1) requires at least 100 m outside built-up areas (and 50 m inside built-up areas) behind ADR orange-plate vehicles.",
+    "id": 218
+  },
+  {
+    "m": "TC-Code",
+    "t": "Overtaking",
+    "q": "You want to turn left from a one-way street into a cross street. Where should you position your car before turning (Art. 122)?",
+    "o": [
+      "Stay on the right kerb and turn tightly",
+      "Stop in the middle of the intersection before signalling",
+      "Move as close as possible to the left edge of the one-way street, then turn wide into the right side of the cross street"
+    ],
+    "a": 2,
+    "x": "Art. 122: to turn left from a one-way street, position as close as possible to the far-left edge (on a two-way road, near the centre axis without crossing it) and enter the new road on its right side.",
+    "svg": "turn-position",
+    "id": 219
+  },
+  {
+    "m": "TC-Code",
+    "t": "Overtaking",
+    "q": "How should you position your car when turning right at an ordinary intersection (Art. 122)?",
+    "o": [
+      "Move to the centre line before turning right",
+      "Swing wide to the left first like a truck",
+      "Hug the right edge as closely as possible and turn as tightly as possible"
+    ],
+    "a": 2,
+    "x": "Art. 122: to turn right, hug the right edge as closely as possible and turn as tightly as possible, checking mirrors and blind spots for cyclists/pedestrians.",
+    "svg": "turn-position",
+    "id": 220
+  },
+  {
+    "m": "PS-Code",
+    "t": "Overtaking",
+    "q": "On a two-way carriageway marked with three traffic lanes, when are you allowed to use the middle lane (Art. 119)?",
+    "o": [
+      "Only to overtake, bypass an obstacle, or prepare a left turn",
+      "Never—the middle lane is reserved for emergency vehicles",
+      "Whenever you want to cruise faster"
+    ],
+    "a": 0,
+    "x": "Art. 119: on a 3-lane two-way road, the middle lane may only be used for overtaking, bypassing an obstacle, or turning left.",
+    "id": 221
+  },
+  {
+    "m": "PS-Code",
+    "t": "Licence & load",
+    "q": "Under Art. 8 (cargo securing / arrimage), who bears responsibility if an unsecured load falls onto the road?",
+    "o": [
+      "Only the person who loaded the vehicle",
+      "No one if the trip is under 5 km",
+      "The driver, the owner, and the loader share responsibility—loads must be lashed so they cannot fall, drag, or impair stability/visibility"
+    ],
+    "a": 2,
+    "x": "Art. 8(1)–(5): loads must be arranged and secured (straps, chains, wedges, anti-slip) so they cannot endanger anyone, fall, drag, or obscure visibility; dusty/volatile loads must be covered.",
+    "id": 222
+  },
+  {
+    "m": "PS-Code",
+    "t": "Licence & load",
+    "q": "A load projects 0.30 m laterally beyond the side of a vehicle (within the 2.55 m max total width) at night. How must this lateral overhang be marked (Art. 9(3)(4°))?",
+    "o": [
+      "With a green flashing beacon",
+      "No marking is needed under 1 metre",
+      "With a white reflector facing forward and a red reflector facing rearward"
+    ],
+    "a": 2,
+    "x": "Art. 9(3)(4°): any lateral overhang exceeding 0.20 m must be marked at night or in poor visibility with a white reflector to the front and a red reflector to the rear.",
+    "id": 223
+  },
+  {
+    "m": "PS-Code",
+    "t": "Licence & load",
+    "q": "What rules apply to a rear towbar-mounted bicycle rack on a Category B car (Art. 49 E)?",
+    "o": [
+      "It may project up to 2 m behind the car and may cover the rear lights",
+      "It is illegal on motorways",
+      "Max 1 m behind the rear, must stay within vehicle width and towball vertical load limit, and must use repeater lights + duplicate number plate if original ones are obscured"
+    ],
+    "a": 2,
+    "x": "Art. 49 E: a towbar rack counts as load, may project at most 1 m beyond the rear, must stay within vehicle width and towball load limit, and must never obscure lights or the number plate.",
+    "id": 224
+  },
+  {
+    "m": "PS-Code",
+    "t": "Licence & load",
+    "q": "How does a heavy roof box or roof load affect your car's handling, and what weight limits apply (Art. 12)?",
+    "o": [
+      "Weight limits only apply to commercial trucks",
+      "It lowers the centre of gravity and improves cornering",
+      "It raises the centre of gravity, increases side-wind sensitivity and braking distance; you must never exceed the manufacturer's roof-load limit or the car's MMA/axle limits"
+    ],
+    "a": 2,
+    "x": "Roof loads raise the centre of gravity and increase sway/side-wind sensitivity and stopping distance. Art. 12(1) strictly forbids exceeding vehicle MMA, axle loads, or towing limits.",
+    "id": 225
+  },
+  {
+    "m": "PS-Code",
+    "t": "Occupant safety",
+    "q": "May you carry an adult passenger in the boot/cargo area of a van or estate car for a short trip in town (Art. 51)?",
+    "o": [
+      "Yes, below 30 km/h",
+      "Yes, if they sit on the floor",
+      "No—passengers may only be carried on seats listed on the registration certificate, never in the loading/cargo area"
+    ],
+    "a": 2,
+    "x": "Art. 51(2): passengers may only travel on seats specified in the registration certificate; carrying persons on the loading surface or cargo area is prohibited.",
+    "id": 226
+  },
+  {
+    "m": "PS-Code",
+    "t": "Occupant safety",
+    "q": "A 10-year-old child is 145 cm tall and weighs 39 kg. Under Art. 160bis(5), how may they travel if no child booster seat is used?",
+    "o": [
+      "In a rear seat wearing the standard adult seat belt (never in the front seat)",
+      "In the front passenger seat wearing the adult seat belt",
+      "Without any seat belt on short trips"
+    ],
+    "a": 0,
+    "x": "Art. 160bis(5): a child aged 3–17 under 150 cm who weighs > 36 kg may use a standard adult belt, but ONLY on a rear seat (never the front seat).",
+    "id": 227
+  },
+  {
+    "m": "TC-Code",
+    "t": "Vulnerable users",
+    "q": "Is it legal for two people to ride together on a single electric scooter (micro-véhicule électrique, Art. 53(4))?",
+    "o": [
+      "No—carrying passengers on electric micro-vehicles is strictly prohibited",
+      "Yes, on bicycle streets only",
+      "Yes, if both wear helmets"
+    ],
+    "a": 0,
+    "x": "Art. 53(4) explicitly prohibits carrying passengers on electric micro-vehicles (e-scooters).",
+    "id": 228
+  },
+  {
+    "m": "PS-Code",
+    "t": "Motorway",
+    "q": "You enter a road marked with sign E,17 (Road for motor vehicles / route pour véhicules automoteurs) with no speed-limit sign. What is the default maximum speed for a Category B car?",
+    "o": [
+      "130 km/h",
+      "110 km/h",
+      "90 km/h (75 km/h with a trailer)"
+    ],
+    "a": 2,
+    "x": "Art. 139(2)(c)–(d): 130/110 km/h applies ONLY on motorways (E,15). Roads for motor vehicles (E,17) have the ordinary rural default of 90 km/h (75 km/h with a trailer) unless signed otherwise.",
+    "sign": "E,17",
+    "id": 229
+  },
+  {
+    "m": "PS-Code",
+    "t": "Motorway",
+    "q": "Which rule is shared by BOTH a motorway (E,15) and a road for motor vehicles (E,17)?",
+    "o": [
+      "Access limited to motor vehicles capable of ≥ 40 km/h, no reversing/U-turns, and no towing a broken-down vehicle onto the road",
+      "130 km/h dry default speed limit",
+      "Mopeds up to 45 km/h are allowed on the right lane"
+    ],
+    "a": 0,
+    "x": "Art. 156 & Art. 156ter: both E,15 and E,17 require ≥ 40 km/h capability, forbid mopeds/cycles/pedestrians, ban reversing/U-turns, and prohibit towing a broken-down vehicle onto them.",
+    "id": 230
+  },
+  {
+    "m": "PS-Code",
+    "t": "Motorway",
+    "q": "Your friend's car breaks down on a rural road. May you tow it onto a motorway (E,15) with a tow rope to reach a garage faster?",
+    "o": [
+      "Yes, if the rope is under 3 metres",
+      "No—towing a broken-down vehicle onto a motorway or road for motor vehicles is prohibited (if it breaks down on one, you must exit at the nearest exit)",
+      "Yes, with hazard lights on at 60 km/h"
+    ],
+    "a": 1,
+    "x": "Art. 156(1) & Art. 156ter(1): you may never tow a broken-down vehicle onto a motorway or expressway; if a breakdown occurs there, leave at the nearest exit.",
+    "id": 231
+  },
+  {
+    "m": "PS-Code",
+    "t": "Emergency",
+    "q": "When towing a broken-down car with a makeshift rope in force majeure (Art. 16–17), what is the maximum permitted length between the two vehicles?",
+    "o": [
+      "5 metres",
+      "8 metres",
+      "3 metres"
+    ],
+    "a": 0,
+    "x": "Art. 16–17: makeshift tow attachments are permitted only in force majeure, and the distance between the rear of the towing vehicle and front of the towed vehicle must not exceed 5 metres.",
+    "id": 232
+  },
+  {
+    "m": "PS-Code",
+    "t": "Emergency",
+    "q": "You are towing a broken-down car with a rope that is 3.5 metres long (Art. 17). What extra precaution is legally required?",
+    "o": [
+      "None, as long as it is under 5 metres",
+      "Drive with main-beam headlights on",
+      "Mark the middle of the tow rope with a clearly visible flag (fanion), since it exceeds 2.50 metres"
+    ],
+    "a": 2,
+    "x": "Art. 17: if a flexible tow attachment exceeds 2.50 m (up to the 5 m max), it must be marked in the middle by a clearly visible flag (not required for a rigid tow bar).",
+    "id": 233
+  },
+  {
+    "m": "PS-Code",
+    "t": "Vehicle safety",
+    "q": "Why must brake fluid be checked and replaced at the manufacturer's intervals?",
+    "o": [
+      "It is hygroscopic (absorbs moisture over time), lowering its boiling point and risking vapour lock / brake loss on long descents",
+      "It lubricates the engine pistons",
+      "It evaporates completely every winter"
+    ],
+    "a": 0,
+    "x": "Brake fluid absorbs water over time; under heavy or prolonged braking (e.g. mountain descents), absorbed water can boil into vapour bubbles, causing a spongy pedal or sudden loss of braking.",
+    "id": 234
+  },
+  {
+    "m": "PS-Code",
+    "t": "Vehicle safety",
+    "q": "Which symptoms point to worn suspension dampers (shock absorbers) or steering defects?",
+    "o": [
+      "The car bounces repeatedly after bumps, tyres wear unevenly, or the steering has excessive play / pulls to one side",
+      "The radio loses signal on rural roads",
+      "The windscreen washer fluid runs out quickly"
+    ],
+    "a": 0,
+    "x": "RGD 17 May 2004 Art. 2(b): bouncing after bumps, uneven tyre wear, knocking, steering play, or pulling indicate suspension/steering defects that lengthen braking distance and impair road holding.",
+    "id": 235
+  },
+  {
+    "m": "PS-Code",
+    "t": "Vehicle safety",
+    "q": "What should you do if you notice loud exhaust noise, dark/blue smoke, or exhaust fumes inside the cabin?",
+    "o": [
+      "Open a window slightly and ignore it until the next contrôle technique",
+      "Have the exhaust system inspected and repaired promptly—leaking fumes carry a carbon monoxide (CO) poisoning risk and cause excess noise/pollution",
+      "Add extra engine coolant"
+    ],
+    "a": 1,
+    "x": "Exhaust leaks can let odourless, toxic carbon monoxide into the cabin and violate noise/emissions rules (Art. 160).",
+    "id": 236
+  },
+  {
+    "m": "PS-Code",
+    "t": "Vehicle safety",
+    "q": "Under Art. 21–23, what rule applies to mixing tyre types or fitting M+S winter tyres with a lower speed rating than the car's top speed?",
+    "o": [
+      "Only the front two wheels need matching tyres",
+      "All 4 wheels of an M1 car must have the same tyre type (standard vs M+S) and structure (radial/diagonal); if M+S tyres have a lower speed rating, a speed-limit sticker must be placed in the driver's view",
+      "You may mix radial and diagonal tyres on the same car freely"
+    ],
+    "a": 1,
+    "x": "Art. 21 & Art. 23: M1/N1 vehicles must use the same tyre type and structure on all 4 wheels (spare wheel only to reach repair), and lower-rated M+S tyres require a visible speed sticker in the cabin.",
+    "id": 237
+  },
+  {
+    "m": "PS-Code",
+    "t": "Vehicle safety",
+    "q": "If a car is fitted with studded tyres (pneus à crampons, Art. 22 & 139(4)(d)) during Dec–Feb, what maximum speeds apply in Luxembourg?",
+    "o": [
+      "90 km/h on ordinary roads and 110 km/h on motorways",
+      "70 km/h on ordinary roads and 90 km/h on motorways (with a '70' disc and all 4 wheels studded)",
+      "50 km/h everywhere"
+    ],
+    "a": 1,
+    "x": "Art. 22 & Art. 139(4)(d): studded tyres (Dec–Feb or snow/ice, all 4 wheels, rear '70' disc) are limited to 70 km/h on ordinary roads and 90 km/h on motorways.",
+    "id": 238
+  },
+  {
+    "m": "TC-Code",
+    "t": "Overtaking",
+    "q": "Under Art. 134(1), which of these manoeuvres requires using your direction indicator?",
+    "o": [
+      "Only when another car is directly behind you",
+      "Changing direction, changing lane, overtaking AND returning right, bypassing an obstacle, and setting off from a stop",
+      "Only turning left or right at a crossroads"
+    ],
+    "a": 1,
+    "x": "Art. 134(1) mandates signalling clearly, in time, throughout, and cancelling immediately for all 5 cases: turning, lane changes, overtaking and pulling back in, bypassing obstacles, and setting off.",
+    "id": 239
+  },
+  {
+    "m": "TC-Code",
+    "t": "Vulnerable users",
+    "q": "A car ahead of you has stopped in front of a pedestrian or cycle crossing. May you pull out and bypass it (Art. 127(2))?",
+    "o": [
+      "Yes, if you flash your headlights",
+      "Yes, slowly if you don't see anyone",
+      "No—bypassing a vehicle stopped before a pedestrian, cycle, combined or gué crossing is prohibited"
+    ],
+    "a": 2,
+    "x": "Art. 127(2) prohibits bypassing a vehicle stopped before any pedestrian, cycle, combined or gué crossing because it hides crossing users from view.",
+    "id": 240
+  },
+  {
+    "m": "TC-Code",
+    "t": "Lights & weather",
+    "q": "Where is strong side wind (vent latéral, A,18) most dangerous, and how should you react?",
+    "o": [
+      "Keep one hand on the wheel so it can self-centre",
+      "On bridges, viaducts, tunnel exits, forest clearings and when passing high-sided trucks—slow down, grip the wheel firmly with both hands, and leave extra lateral space",
+      "Only in underground tunnels—accelerate to pass faster"
+    ],
+    "a": 1,
+    "x": "Sudden gusts on exposed bridges, forest gaps, tunnel exits and past trucks can push your car sideways (especially with roof boxes/trailers). Slow down, hold firmly with both hands, and leave extra space.",
+    "sign": "A,18",
+    "id": 241
+  },
+  {
+    "m": "TC-Code",
+    "t": "Lights & weather",
+    "q": "At night, an oncoming driver forgets to dip their main-beam headlights and dazzles you. What is the safest reaction?",
+    "o": [
+      "Close your eyes briefly until they pass",
+      "Switch on your own main beam to force them to dip",
+      "Avoid staring at the headlights, look toward the right edge of the road, and reduce speed"
+    ],
+    "a": 2,
+    "x": "Never retaliate with main beam (which blinds both drivers). Look toward the right road edge, slow down so you can stop within your visible distance, and keep your windscreen clean.",
+    "id": 242
+  },
+  {
+    "m": "PS-Signs",
+    "t": "Signs",
+    "q": "What does this advance sign (E,2c) tell you about the side street branching off ahead?",
+    "o": [
+      "It is a one-way street for cars",
+      "It is a dead end for motor vehicles, but cyclists can pass through",
+      "Cyclists are prohibited from entering"
+    ],
+    "a": 1,
+    "x": "Art. 107 (E,2c): advance warning of a no-through road (voie sans issue) for motor vehicles that remains open to cyclists.",
+    "sign": "E,2c",
+    "id": 243
+  },
+  {
+    "m": "PS-Signs",
+    "t": "Signs",
+    "q": "What does this blue-and-white/black-arrow sign (E,3) show?",
+    "o": [
+      "The indirect block-loop route to turn left when a direct left turn is prohibited at the next junction",
+      "A mandatory U-turn zone",
+      "A roundabout ahead"
+    ],
+    "a": 0,
+    "x": "Art. 107 (E,3): indicates the indirect route around the block to take when turning left is forbidden at the upcoming intersection.",
+    "sign": "E,3",
+    "id": 244
+  },
+  {
+    "m": "PS-Signs",
+    "t": "Signs",
+    "q": "What does supplementary panel Model 3j beneath a C,18 or C,19 sign mean?",
+    "o": [
+      "Parking is allowed on the grass verge",
+      "The stopping or parking prohibition ALSO applies on the roadside shoulder (accotement)",
+      "The ban applies only to trailers"
+    ],
+    "a": 1,
+    "x": "Art. 107 (Model 3j): extends the C,18 or C,19 prohibition onto the shoulder (accotement).",
+    "sign": [
+      "C,18",
+      "S,3j"
+    ],
+    "id": 245
+  },
+  {
+    "m": "TC-Signs",
+    "t": "Signs",
+    "q": "You enter a one-way street where E,13a/b (or C,1a at the other end) has this panel (Model 6c/6d). What must you expect?",
+    "o": [
+      "Only electric cars may enter",
+      "Cyclists are authorised to ride in both directions (contraflow)—watch carefully for oncoming bikes!",
+      "No bicycles are allowed in the street"
+    ],
+    "a": 1,
+    "x": "Art. 107 (Models 6c/6d): authorises contraflow cycling in a one-way street. Expect oncoming cyclists and leave generous space.",
+    "sign": "S,6c",
+    "id": 246
+  },
+  {
+    "m": "TC-Signs",
+    "t": "Signs",
+    "q": "What does this panel (Model 9) beneath a bus-stop sign (E,19) indicate, and what should you watch for on the bus itself (Art. 49 B)?",
+    "o": [
+      "Night-bus stop only",
+      "School-transport bus stop (ramassage scolaire); watch for buses carrying the orange reflective children sign and flashing hazards, and slow down ready to stop",
+      "Express airport shuttle—no speed reduction needed"
+    ],
+    "a": 1,
+    "x": "Art. 107 (Model 9) marks a school-transport stop; school buses display the orange reflective children sign (Art. 49 B) and hazard lights while children board/alight—slow down and expect sudden crossing.",
+    "sign": [
+      "E,19",
+      "S,9"
+    ],
+    "id": 247
+  },
+  {
+    "m": "PS-Code",
+    "t": "Vehicle safety",
+    "q": "What does mandatory third-party motor insurance (RC Autos) cover, and when can the insurer reclaim up to €3,000 from the driver?",
+    "o": [
+      "It covers damage to your own car in every crash, with no exceptions",
+      "It is optional for cars under 1,000 kg",
+      "It covers third-party bodily injury and property damage; the insurer has a right of recourse (up to €3,000) for drink/drug driving, refusing tests, or hit-and-run"
+    ],
+    "a": 2,
+    "x": "Loi 16 avril 2003 / RGD 11 nov. 2003: RC Autos covers third-party injury/damage; recourse up to €3,000 applies for alcohol/drugs, test refusal, or hit-and-run. A detached trailer also needs its own insurance certificate (Art. 70(5°)).",
+    "id": 248
+  },
+  {
+    "m": "PS-Code",
+    "t": "Vehicle safety",
+    "q": "Which documents must the driver of a foreign-registered car carry when driving in Luxembourg (Art. 172–173bis)?",
+    "o": [
+      "Only a Luxembourg vignette fiscale",
+      "Only a passport",
+      "Valid driving licence, registration certificate, proof of insurance, and valid home-country roadworthiness certificate (if required by that country)"
+    ],
+    "a": 2,
+    "x": "Art. 172–173bis: drivers of foreign-registered vehicles must present a valid licence, registration certificate, insurance proof, and valid roadworthiness certificate where applicable.",
+    "id": 249
+  },
+  {
+    "m": "TC-Code",
+    "t": "Vulnerable users",
+    "q": "You approach a slow agricultural tractor (≤ 40 km/h) on a rural road. What warning light must it display (Art. 131bis), and what hazards should you expect?",
+    "o": [
+      "Blue flashing lights—treat it as an emergency vehicle",
+      "Flashing yellow beacon(s); expect slow speed, wide turning swings, obscured mirrors, and mud on the road",
+      "No lights are required in daylight"
+    ],
+    "a": 1,
+    "x": "Art. 131bis(2): flashing yellow beacons are mandatory on tractors/machines ≤ 40 km/h on public roads (and tow/works/refuse vehicles). Slow down and pass only when safe.",
+    "id": 250
+  },
+  {
+    "m": "TC-Code",
+    "t": "Vulnerable users",
+    "q": "You come up behind riders on horseback or a herd of animals on a rural road (Art. 140 & 161). How should you behave?",
+    "o": [
+      "Pass at normal speed on the right shoulder",
+      "Slow down, give a wide berth, avoid revving or using the horn, and stop if the animals show signs of fright",
+      "Sound the horn to clear the road and pass closely"
+    ],
+    "a": 1,
+    "x": "Art. 140 & Art. 161: slow down, move aside or stop whenever animals show fright; avoid loud noises that could startle them.",
+    "id": 251
+  },
+  {
+    "m": "TC-Code",
+    "t": "Vulnerable users",
+    "q": "Why are motorcycles especially easy to misjudge or miss at intersections and bends?",
+    "o": [
+      "They always travel below 50 km/h",
+      "Their narrow silhouette makes speed/distance hard to judge, they hide easily behind A-pillars/blind spots, and they lean toward the centre line in bends",
+      "They have shorter stopping distances than cars in wet paint"
+    ],
+    "a": 1,
+    "x": "Look twice at junctions and check mirrors/blind spots carefully—motorcycles' narrow profile makes them easy to miss, and riders lean into bends and are vulnerable to wet paint, gravel and side wind.",
+    "id": 252
+  },
+  {
+    "m": "TC-Code",
+    "t": "Emergency",
+    "q": "At a crash scene, a casualty is unconscious (unresponsive) but breathing normally, with no immediate fire danger. What is the correct first-aid action?",
+    "o": [
+      "Place them gently in the recovery position (if safe), keep them warm, monitor breathing, and alert 112",
+      "Give them water to wake them up",
+      "Start chest compressions immediately"
+    ],
+    "a": 0,
+    "x": "Unresponsive + breathing normally → recovery position to keep the airway clear, keep warm, monitor continuously, and call 112. Never give food or drink.",
+    "id": 253
+  },
+  {
+    "m": "TC-Code",
+    "t": "Emergency",
+    "q": "A crash victim has severe bleeding from a limb. While waiting for 112 (CGDIS), what should you do first?",
+    "o": [
+      "Move the casualty into your car and drive away",
+      "Apply firm direct pressure to the wound (using a clean cloth/dressing if available) while keeping yourself safe",
+      "Wash the wound with cold water and leave it open"
+    ],
+    "a": 1,
+    "x": "Control severe bleeding immediately with firm direct pressure, keep the casualty warm and reassured, and wait for 112 without hanging up first on the emergency call.",
+    "id": 254
+  },
+  {
+    "m": "PS-Code",
+    "t": "Emergency",
+    "q": "Which safety equipment is LEGALLY MANDATORY on board an ordinary Category B (M1) passenger car in Luxembourg (Art. 49 K–N)?",
+    "o": [
+      "Warning triangle, high-visibility vest, fire extinguisher, and first-aid kit",
+      "A compliant warning triangle and at least one high-visibility vest (a fire extinguisher and first-aid kit are recommended, not legally mandatory for M1 cars)",
+      "Only a first-aid kit"
+    ],
+    "a": 1,
+    "x": "Art. 49 K–N: in Luxembourg, a warning triangle and at least one high-vis vest are mandatory for M1 cars; fire extinguishers and first-aid kits are mandatory for heavier/commercial classes (N/special > 3.5 t), not M1 passenger cars.",
+    "id": 255
+  },
+  {
+    "m": "PS-Code",
+    "t": "Vehicle safety",
+    "q": "Your car has adaptive cruise control (ACC) and lane-keeping assist. How should you use them in heavy rain, snow, or dense traffic?",
+    "o": [
+      "Do not use cruise control in rain/snow/ice or dense traffic; ADAS sensors degrade in poor weather and the driver always remains legally responsible (Art. 140, 160)",
+      "Rely on them fully—they replace driver responsibility",
+      "Turn off ABS when using cruise control"
+    ],
+    "a": 0,
+    "x": "ADAS assists but never replaces active driver control or legal responsibility; cameras/radars degrade in rain, snow, fog, dirt, or faded markings.",
+    "id": 256
+  },
+  {
+    "m": "TC-Code",
+    "t": "Driver fitness",
+    "q": "How does increasing your driving speed affect your visual perception (hazard perception)?",
+    "o": [
+      "It has no effect on vision",
+      "It narrows your effective field of vision (tunnel vision), leaving less time to perceive, evaluate and react to side hazards",
+      "It widens your peripheral vision"
+    ],
+    "a": 1,
+    "x": "Higher speed causes tunnel vision and shrinks the time window for perception → evaluation → decision → action.",
+    "id": 257
+  },
+  {
+    "m": "PS-Code",
+    "t": "Licence & load",
+    "q": "When loading a single-axle trailer behind a Category B car (Art. 18 A), what downward nose weight should rest on the towball?",
+    "o": [
+      "Negative (upward) force so the rear of the car stays light",
+      "At least 50% of the trailer's weight",
+      "Between 2% and 10% of the trailer's MMA downward (within the car's towball limit), with heavy items centred low over the axle"
+    ],
+    "a": 2,
+    "x": "Art. 18 A: single-axle trailer nose weight must be downward between 2% and 10% of trailer MMA (within the towball maximum) to prevent dangerous trailer snaking.",
+    "id": 258
+  },
+  {
+    "m": "TC-Code",
+    "t": "Emergency",
+    "q": "Your car stalls on a railway level crossing and will not restart, or you are trapped as half-barriers begin to lower. What must you do?",
+    "o": [
+      "If stalled: get everyone out immediately, move away from the track (toward an approaching train) and call 112/CFL. If still drivable and trapped by lowering half-barriers: drive through the barrier rather than staying on the rails",
+      "Stay inside the car with hazard lights on and wait for the train to stop",
+      "Try to push the car solo while passengers stay buckled inside"
+    ],
+    "a": 0,
+    "x": "Trains need hundreds of metres to stop. Never stay on the tracks: evacuate immediately if stalled, or drive through a lowering barrier if the vehicle can still move.",
+    "id": 259
+  },
+  {
+    "m": "TC-Code",
+    "t": "Eco-driving",
+    "q": "Under Art. 160(1)(m), what safety rules apply while refuelling your vehicle at a petrol station?",
+    "o": [
+      "Switch off the engine and do not smoke",
+      "Leave the engine idling in winter to keep the cabin warm",
+      "Keep hazard lights flashing throughout"
+    ],
+    "a": 0,
+    "x": "Art. 160(1)(m) explicitly prohibits refuelling with the engine running or while smoking.",
+    "id": 260
   }
 ]

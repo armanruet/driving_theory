@@ -392,18 +392,37 @@ $$('.mode-card').forEach(btn=>btn.addEventListener('click',()=>{
 
 function shuffle(arr){for(let i=arr.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[arr[i],arr[j]]=[arr[j],arr[i]]}return arr}
 
+const TOURIST_SIGNS=new Set(['F,5','F,6','F,7','F,8','F,9','F,10','F,11','F,12','F,13']);
+
+function shuffleQuestionOptions(q){
+  const order=shuffle(q.o.map((_,i)=>i));
+  return {...q,o:order.map(i=>q.o[i]),a:order.indexOf(q.a)};
+}
+
 function buildSignFlashcards(count=20, onlySaved=false){
   const allSigns=Object.values(signIndex);
   const byFamily={};
   allSigns.forEach(s=>{(byFamily[s.family]||(byFamily[s.family]=[])).push(s)});
-  const source=onlySaved?allSigns.filter(s=>savedSigns.has(canon(s.code))):allSigns;
-  const chosen=shuffle([...source]).slice(0,Math.min(count,source.length));
+  let source=onlySaved?allSigns.filter(s=>savedSigns.has(canon(s.code))):allSigns;
+  let chosen;
+  if(!onlySaved){
+    const core=shuffle(source.filter(s=>!TOURIST_SIGNS.has(s.code)));
+    const tourist=shuffle(source.filter(s=>TOURIST_SIGNS.has(s.code)));
+    chosen=shuffle([...core.slice(0,Math.min(count,core.length)),...tourist.slice(0,Math.max(0,count-core.length))]).slice(0,count);
+  }else{
+    chosen=shuffle([...source]).slice(0,Math.min(count,source.length));
+  }
   return chosen.map((s,idx)=>{
-    const pool=shuffle((byFamily[s.family]||allSigns).filter(x=>x.code!==s.code));
-    const distractors=pool.slice(0,2);
-    while(distractors.length<2){
-      const extra=allSigns[Math.floor(Math.random()*allSigns.length)];
-      if(extra.code!==s.code && !distractors.includes(extra)) distractors.push(extra);
+    const pool=shuffle((byFamily[s.family]||allSigns).filter(x=>x.code!==s.code && x.title!==s.title));
+    const distractors=[];
+    const usedTitles=new Set([s.title]);
+    for(const cand of pool){
+      if(distractors.length>=2)break;
+      if(!usedTitles.has(cand.title)){distractors.push(cand);usedTitles.add(cand.title)}
+    }
+    for(const extra of shuffle([...allSigns])){
+      if(distractors.length>=2)break;
+      if(extra.code!==s.code && !usedTitles.has(extra.title)){distractors.push(extra);usedTitles.add(extra.title)}
     }
     const opts=shuffle([s,...distractors]);
     const correctIdx=opts.indexOf(s);
@@ -427,15 +446,15 @@ function buildSessionQuestions(){
     const out=[];
     MODULE_ORDER.forEach(mod=>{
       const pool=shuffle(allQuestions.filter(q=>q.m===mod));
-      out.push(...pool.slice(0,MODULE_META[mod].target));
+      out.push(...pool.slice(0,MODULE_META[mod].target).map(shuffleQuestionOptions));
     });
     return {questions:out,time:1800,label:'54-Q Timed Training Exam'};
   }
   if(selectedMode==='quick'){
-    return {questions:shuffle([...allQuestions]).slice(0,20),time:1200,label:'Quick Mixed Practice'};
+    return {questions:shuffle([...allQuestions]).slice(0,20).map(shuffleQuestionOptions),time:1200,label:'Quick Mixed Practice'};
   }
   if(selectedMode==='priority'){
-    return {questions:shuffle(allQuestions.filter(q=>q.m==='TC-Priority')),time:0,label:'Priority Visual Drill'};
+    return {questions:shuffle(allQuestions.filter(q=>q.m==='TC-Priority')).map(shuffleQuestionOptions),time:0,label:'Priority Visual Drill'};
   }
   if(selectedMode==='signs'){
     return {questions:buildSignFlashcards(20,false),time:0,label:'Sign Flashcard Quiz'};
@@ -445,11 +464,11 @@ function buildSessionQuestions(){
   }
   if(selectedMode==='mistakes'){
     const ids=new Set(Object.keys(getMistakes()).map(Number));
-    const pool=shuffle(allQuestions.filter(q=>ids.has(q.id)));
+    const pool=shuffle(allQuestions.filter(q=>ids.has(q.id))).map(shuffleQuestionOptions);
     return {questions:pool,time:0,label:'Mistake Bank Review'};
   }
   const chosenTopic=$('#quiz-topic').value;
-  return {questions:shuffle(allQuestions.filter(q=>q.t===chosenTopic)),time:0,label:`Topic · ${chosenTopic}`};
+  return {questions:shuffle(allQuestions.filter(q=>q.t===chosenTopic)).map(shuffleQuestionOptions),time:0,label:`Topic · ${chosenTopic}`};
 }
 
 function renderVisualHtml(q){
@@ -548,7 +567,8 @@ $('#discard-saved-quiz')?.addEventListener('click',clearActiveSession);
 
 function startTimer(){
   clearInterval(tick);updateTimer();
-  if(!session.remaining){$('#quiz-timer').textContent='Untimed';$('#quiz-timer').classList.remove('urgent');return}
+  if(!session.totalTime){$('#quiz-timer').textContent='Untimed';$('#quiz-timer').classList.remove('urgent');return}
+  if(session.remaining<=0){completeQuiz(true);return}
   saveTick=0;
   tick=setInterval(()=>{
     if(session.finished)return;
@@ -624,12 +644,27 @@ function showQuestion(){
   updateDots();
 }
 
+function recordMistakeResult(mistakes, q, right){
+  if(q.ephemeral)return;
+  const key=String(q.id);
+  if(!right){
+    mistakes[key]=0;
+  }else if(key in mistakes){
+    mistakes[key]=(mistakes[key]||0)+1;
+    if(mistakes[key]>=2) delete mistakes[key];
+  }
+}
+
 function selectAnswer(choice){
   if(!session||session.finished)return;
   const ans=session.answers[session.index];
   if(session.style==='study'){
     if(ans.checked)return;
-    ans.selected=choice;ans.checked=true;
+    ans.selected=choice;ans.checked=true;ans.recorded=true;
+    const q=session.questions[session.index];
+    const mistakes=getMistakes();
+    recordMistakeResult(mistakes,q,choice===q.a);
+    saveMistakes(mistakes);
     markOptionsStudy();
   }else{
     ans.selected=choice;
@@ -714,14 +749,9 @@ function completeQuiz(auto){
     const right=a.selected===q.a;
     if(right) correct++;
     if(modStats[q.m]){modStats[q.m].total++;if(right)modStats[q.m].correct++;else modStats[q.m].wrong++}
-    if(!q.ephemeral){
-      const key=String(q.id);
-      if(!right){
-        mistakes[key]=0;
-      }else if(key in mistakes){
-        mistakes[key]=(mistakes[key]||0)+1;
-        if(mistakes[key]>=2) delete mistakes[key];
-      }
+    if(!a.recorded){
+      recordMistakeResult(mistakes,q,right);
+      a.recorded=true;
     }
   });
   saveMistakes(mistakes);

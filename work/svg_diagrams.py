@@ -86,8 +86,8 @@ def build_svg_library():
         + '<path d="M124 58 L138 22" stroke="#0c2d48" stroke-width="9" stroke-linecap="round"/>'
         + '<circle cx="140" cy="18" r="5" fill="#f3c6a5"/>'
         + '<path d="M96 58 L88 86" stroke="#0c2d48" stroke-width="9" stroke-linecap="round"/>'
-        + '<rect x="150" y="16" width="58" height="24" rx="6" fill="#d94841"/>'
-        + '<text x="179" y="32" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="11" fill="#fff">STOP ALL</text>',
+        + '<g class="svg-quiz-hide"><rect x="150" y="16" width="58" height="24" rx="6" fill="#d94841"/>'
+        + '<text x="179" y="32" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="11" fill="#fff">STOP ALL</text></g>',
         220, 140
     )
 
@@ -96,8 +96,8 @@ def build_svg_library():
         + '<path d="M95 58 L46 58" stroke="#0c2d48" stroke-width="9" stroke-linecap="round"/>'
         + '<path d="M125 58 L174 58" stroke="#0c2d48" stroke-width="9" stroke-linecap="round"/>'
         + '<circle cx="43" cy="58" r="5" fill="#f3c6a5"/><circle cx="177" cy="58" r="5" fill="#f3c6a5"/>'
-        + '<rect x="14" y="102" width="192" height="26" rx="6" fill="#092c3c"/>'
-        + '<text x="110" y="119" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="10.5" fill="#fff">Front/Back STOP · Sides FLOW</text>',
+        + '<g class="svg-quiz-hide"><rect x="14" y="102" width="192" height="26" rx="6" fill="#092c3c"/>'
+        + '<text x="110" y="119" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="10.5" fill="#fff">Front/Back STOP · Sides FLOW</text></g>',
         220, 140
     )
 
@@ -108,8 +108,8 @@ def build_svg_library():
         + '<circle cx="180" cy="58" r="5" fill="#f3c6a5"/>'
         + '<path d="M95 58 L64 58 L64 28" fill="none" stroke="#0c2d48" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>'
         + '<circle cx="64" cy="24" r="5" fill="#f3c6a5"/>'
-        + '<rect x="14" y="102" width="192" height="26" rx="6" fill="#008f7b"/>'
-        + '<text x="110" y="119" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="10.5" fill="#fff">PROCEED (open direction)</text>',
+        + '<g class="svg-quiz-hide"><rect x="14" y="102" width="192" height="26" rx="6" fill="#008f7b"/>'
+        + '<text x="110" y="119" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="10.5" fill="#fff">PROCEED (open direction)</text></g>',
         220, 140
     )
 
@@ -119,8 +119,8 @@ def build_svg_library():
         + '<path d="M158 42 Q178 58 158 74" fill="none" stroke="#008f7b" stroke-width="3" stroke-dasharray="4 3"/>'
         + '<path d="M95 58 L54 70" stroke="#0c2d48" stroke-width="9" stroke-linecap="round"/>'
         + '<path d="M44 50 V86 M39 56 L44 48 L49 56 M39 80 L44 88 L49 80" fill="none" stroke="#d89a26" stroke-width="3" stroke-linecap="round"/>'
-        + '<text x="34" y="116" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="10" fill="#a87010">SLOW</text>'
-        + '<text x="176" y="116" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="10" fill="#008f7b">SPEED UP</text>',
+        + '<g class="svg-quiz-hide"><text x="34" y="116" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="10" fill="#a87010">SLOW</text>'
+        + '<text x="176" y="116" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="10" fill="#008f7b">SPEED UP</text></g>',
         220, 140
     )
 
@@ -129,8 +129,8 @@ def build_svg_library():
         '<path d="M55 72 a22 22 0 1 0 38 -15 h28 v-14 h-44 a22 22 0 0 0 -22 29 z" fill="#0c2d48"/>'
         '<circle cx="77" cy="74" r="9" fill="#eef4f2"/>'
         '<path d="M132 45 q14 14 0 28 M146 37 q20 22 0 44 M160 30 q26 29 0 58" fill="none" stroke="#d94841" stroke-width="4" stroke-linecap="round"/>'
-        '<rect x="20" y="106" width="180" height="24" rx="6" fill="#d94841"/>'
-        '<text x="110" y="122" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="10.5" fill="#fff">Repeated blasts = STOP</text>',
+        '<g class="svg-quiz-hide"><rect x="20" y="106" width="180" height="24" rx="6" fill="#d94841"/>'
+        '<text x="110" y="122" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="10.5" fill="#fff">Repeated blasts = STOP</text></g>',
         220, 140
     )
 
@@ -143,8 +143,8 @@ def build_svg_library():
         '<path d="M132 76 L170 42" stroke="#1f2937" stroke-width="8" stroke-linecap="round"/>'
         '<circle cx="174" cy="38" r="14" fill="#d94841" opacity=".25"/><circle cx="174" cy="38" r="8" fill="#d94841"/>'
         '<path d="M148 26 Q174 16 196 32" fill="none" stroke="#d94841" stroke-width="3" stroke-dasharray="4 3"/>'
-        '<text x="162" y="102" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="10" fill="#102d38">Swinging red light</text>'
-        '<text x="162" y="116" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="10.5" fill="#d94841">= COMPULSORY STOP</text>',
+        '<g class="svg-quiz-hide"><text x="162" y="102" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="10" fill="#102d38">Swinging red light</text>'
+        '<text x="162" y="116" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="10.5" fill="#d94841">= COMPULSORY STOP</text></g>',
         220, 140
     )
 
@@ -157,8 +157,8 @@ def build_svg_library():
         '<circle cx="74" cy="104" r="12" fill="#1dd1a1"/>'
         '<rect x="102" y="18" width="40" height="36" rx="8" fill="#182228"/>'
         '<path d="M111 36 H131 M123 28 L132 36 L123 44" fill="none" stroke="#ff5252" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>'
-        '<text x="158" y="84" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="11" fill="#008f7b">Straight OK</text>'
-        '<text x="158" y="102" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="11" fill="#d94841">NO right turn</text>',
+        '<g class="svg-quiz-hide"><text x="158" y="84" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="11" fill="#008f7b">Straight OK</text>'
+        '<text x="158" y="102" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="11" fill="#d94841">NO right turn</text></g>',
         220, 140
     )
 
@@ -170,8 +170,8 @@ def build_svg_library():
         '<circle cx="74" cy="104" r="12" fill="#193b32"/>'
         '<rect x="102" y="86" width="40" height="36" rx="8" fill="#182228"/>'
         '<path d="M111 104 H131 M123 96 L132 104 L123 112" fill="none" stroke="#1dd1a1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>'
-        '<text x="158" y="48" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="11" fill="#d94841">Straight STOP</text>'
-        '<text x="158" y="66" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="11" fill="#008f7b">Right turn OK</text>',
+        '<g class="svg-quiz-hide"><text x="158" y="48" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="11" fill="#d94841">Straight STOP</text>'
+        '<text x="158" y="66" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="11" fill="#008f7b">Right turn OK</text></g>',
         220, 140
     )
 
@@ -187,9 +187,9 @@ def build_svg_library():
         # Green down arrow
         '<rect x="148" y="34" width="52" height="52" rx="7" fill="#182228"/>'
         '<path d="M174 44 V74 M163 63 L174 75 L185 63" fill="none" stroke="#1dd1a1" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>'
-        '<text x="46" y="106" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="10" fill="#d94841">Closed</text>'
+        '<g class="svg-quiz-hide"><text x="46" y="106" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="10" fill="#d94841">Closed</text>'
         '<text x="110" y="106" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="10" fill="#b47b11">Vacate lane</text>'
-        '<text x="174" y="106" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="10" fill="#008f7b">Open</text>',
+        '<text x="174" y="106" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="10" fill="#008f7b">Open</text></g>',
         220, 140
     )
 
@@ -205,9 +205,9 @@ def build_svg_library():
         '<circle cx="137" cy="74" r="7" fill="none" stroke="#ffa502" stroke-width="2.5"/>'
         '<path d="M111 74 L122 61 L133 74 M122 61 H134" fill="none" stroke="#ffa502" stroke-width="2.5"/>'
         '<path d="M114 91 H136 M129 85 L137 91 L129 97" fill="none" stroke="#ffa502" stroke-width="3" stroke-linecap="round"/>'
-        '<text x="184" y="64" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="10" fill="#b47b11">Cyclists</text>'
+        '<g class="svg-quiz-hide"><text x="184" y="64" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="10" fill="#b47b11">Cyclists</text>'
         '<text x="184" y="78" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="10" fill="#b47b11">may turn</text>'
-        '<text x="184" y="92" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="9.5" fill="#102d38">(yielding)</text>',
+        '<text x="184" y="92" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="9.5" fill="#102d38">(yielding)</text></g>',
         220, 140
     )
 
@@ -218,7 +218,7 @@ def build_svg_library():
         '<circle cx="130" cy="40" r="13" fill="#ff5252" opacity=".45"/>'
         '<path d="M84 74 L136 116 M136 74 L84 116" stroke="#d94841" stroke-width="11" stroke-linecap="round"/>'
         '<path d="M84 74 L136 116 M136 74 L84 116" stroke="#fff" stroke-width="5" stroke-dasharray="10 10"/>'
-        '<text x="110" y="133" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="10.5" fill="#d94841">Flashing red = DO NOT ENTER</text>',
+        '<text class="svg-quiz-hide" x="110" y="133" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="10.5" fill="#d94841">Flashing red = DO NOT ENTER</text>',
         220, 140
     )
 
@@ -227,21 +227,21 @@ def build_svg_library():
         # 4 boxes: Stop bar, Disc, Vertical/Oblique Go, Triangle Yield
         '<rect x="12" y="18" width="44" height="44" rx="7" fill="#182228"/>'
         '<line x1="22" y1="40" x2="46" y2="40" stroke="#fff" stroke-width="6" stroke-linecap="round"/>'
-        '<text x="34" y="78" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="10" fill="#d94841">STOP</text>'
+        '<text class="svg-quiz-hide" x="34" y="78" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="10" fill="#d94841">STOP</text>'
 
         '<rect x="64" y="18" width="44" height="44" rx="7" fill="#182228"/>'
         '<circle cx="86" cy="40" r="9" fill="#fff"/>'
-        '<text x="86" y="78" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="10" fill="#b47b11">AMBER</text>'
+        '<text class="svg-quiz-hide" x="86" y="78" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="10" fill="#b47b11">AMBER</text>'
 
         '<rect x="116" y="18" width="44" height="44" rx="7" fill="#182228"/>'
         '<line x1="138" y1="27" x2="138" y2="53" stroke="#fff" stroke-width="6" stroke-linecap="round"/>'
-        '<text x="138" y="78" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="10" fill="#008f7b">GO</text>'
+        '<text class="svg-quiz-hide" x="138" y="78" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="10" fill="#008f7b">GO</text>'
 
         '<rect x="168" y="18" width="44" height="44" rx="7" fill="#182228"/>'
         '<polygon points="179,31 201,31 190,51" fill="none" stroke="#fff" stroke-width="4"/>'
-        '<text x="190" y="78" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="10" fill="#1784b5">YIELD</text>'
-        '<text x="110" y="112" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="10" fill="#102d38">Bus &amp; Tram white/yellow signals</text>'
-        '<text x="110" y="126" text-anchor="middle" font-family="Arial,sans-serif" font-size="9.5" fill="#607580">Oblique bar = go left or right</text>',
+        '<text class="svg-quiz-hide" x="190" y="78" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="10" fill="#1784b5">YIELD</text>'
+        '<g class="svg-quiz-hide"><text x="110" y="112" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="10" fill="#102d38">Bus &amp; Tram white/yellow signals</text>'
+        '<text x="110" y="126" text-anchor="middle" font-family="Arial,sans-serif" font-size="9.5" fill="#607580">Oblique bar = go left or right</text></g>',
         220, 140
     )
 
@@ -250,17 +250,17 @@ def build_svg_library():
         '<rect width="260" height="140" rx="10" fill="#45555e"/>'
         # 4 horizontal strips
         '<line x1="16" y1="24" x2="145" y2="24" stroke="#fff" stroke-width="4.5"/>'
-        '<text x="155" y="28" font-family="Arial,sans-serif" font-weight="700" font-size="10.5" fill="#fff">Continuous: DO NOT cross</text>'
+        '<text class="svg-quiz-hide" x="155" y="28" font-family="Arial,sans-serif" font-weight="700" font-size="10.5" fill="#fff">Continuous: DO NOT cross</text>'
 
         '<line x1="16" y1="54" x2="145" y2="54" stroke="#fff" stroke-width="4" stroke-dasharray="14 10"/>'
-        '<text x="155" y="58" font-family="Arial,sans-serif" font-weight="700" font-size="10.5" fill="#fff">Broken: cross if safe</text>'
+        '<text class="svg-quiz-hide" x="155" y="58" font-family="Arial,sans-serif" font-weight="700" font-size="10.5" fill="#fff">Broken: cross if safe</text>'
 
         '<line x1="16" y1="81" x2="145" y2="81" stroke="#fff" stroke-width="3.5"/>'
         '<line x1="16" y1="89" x2="145" y2="89" stroke="#fff" stroke-width="3.5" stroke-dasharray="14 10"/>'
-        '<text x="155" y="89" font-family="Arial,sans-serif" font-weight="700" font-size="10.5" fill="#85dac5">Double: obey YOUR side</text>'
+        '<text class="svg-quiz-hide" x="155" y="89" font-family="Arial,sans-serif" font-weight="700" font-size="10.5" fill="#85dac5">Double: obey YOUR side</text>'
 
         '<line x1="16" y1="118" x2="145" y2="118" stroke="#facc15" stroke-width="4.5"/>'
-        '<text x="155" y="122" font-family="Arial,sans-serif" font-weight="700" font-size="10.5" fill="#fde047">Yellow: overrides white</text>',
+        '<text class="svg-quiz-hide" x="155" y="122" font-family="Arial,sans-serif" font-weight="700" font-size="10.5" fill="#fde047">Yellow: overrides white</text>',
         260, 140
     )
 
@@ -268,16 +268,16 @@ def build_svg_library():
         '<rect width="260" height="140" rx="10" fill="#45555e"/>'
         # Left half: STOP line
         '<rect x="20" y="56" width="95" height="9" fill="#fff"/>'
-        '<text x="67" y="42" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="11" fill="#fff">STOP line (B,2a)</text>'
-        '<text x="67" y="92" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#d9eef5">Full stop before line</text>'
+        '<g class="svg-quiz-hide"><text x="67" y="42" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="11" fill="#fff">STOP line (B,2a)</text>'
+        '<text x="67" y="92" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#d9eef5">Full stop before line</text></g>'
         '<line x1="130" y1="14" x2="130" y2="126" stroke="#64748b" stroke-width="2" stroke-dasharray="4 4"/>'
         # Right half: Shark teeth
         '<polygon points="150,56 164,56 157,70" fill="#fff"/>'
         '<polygon points="172,56 186,56 179,70" fill="#fff"/>'
         '<polygon points="194,56 208,56 201,70" fill="#fff"/>'
         '<polygon points="216,56 230,56 223,70" fill="#fff"/>'
-        '<text x="195" y="42" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="11" fill="#fff">Shark teeth (B,1)</text>'
-        '<text x="195" y="92" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#d9eef5">Yield; stop if needed</text>',
+        '<g class="svg-quiz-hide"><text x="195" y="42" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="11" fill="#fff">Shark teeth (B,1)</text>'
+        '<text x="195" y="92" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#d9eef5">Yield; stop if needed</text></g>',
         260, 140
     )
 
@@ -285,18 +285,17 @@ def build_svg_library():
         '<rect width="220" height="125" rx="10" fill="#45555e"/>'
         + ''.join(f'<rect x="{24+i*28}" y="30" width="16" height="64" fill="#fff"/>' for i in range(6))
         + '<rect x="12" y="8" width="44" height="18" rx="4" fill="#0d5ca6"/><text x="34" y="21" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="10" fill="#fff">E,11a</text>'
-        + '<text x="138" y="21" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="10" fill="#85dac5">STOP for pedestrians</text>',
+        + '<text class="svg-quiz-hide" x="138" y="21" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="10" fill="#85dac5">STOP for pedestrians</text>',
         220, 125
     )
 
     svgs["cross-combined"] = _wrap(
         '<rect width="220" height="125" rx="10" fill="#45555e"/>'
         '<rect x="20" y="34" width="180" height="24" fill="#b93a32"/>'
-        '<line x1="20" y1="34" x2="200" y2="34" stroke="#fff" stroke-width="3"/>'
-        '<line x1="20" y1="58" x2="200" y2="58" stroke="#fff" stroke-width="3"/>'
-        + ''.join(f'<rect x="{24+i*28}" y="64" width="16" height="44" fill="#fff"/>' for i in range(6))
+        + ''.join(f'<rect x="{22+i*26}" y="31" width="14" height="5" fill="#fff"/><rect x="{22+i*26}" y="55" width="14" height="5" fill="#fff"/>' for i in range(7))
+        + ''.join(f'<rect x="{24+i*28}" y="66" width="16" height="44" fill="#fff"/>' for i in range(6))
         + '<rect x="12" y="8" width="44" height="18" rx="4" fill="#0d5ca6"/><text x="34" y="21" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="10" fill="#fff">E,11b</text>'
-        + '<text x="138" y="21" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="10" fill="#85dac5">STOP for BOTH</text>',
+        + '<text class="svg-quiz-hide" x="138" y="21" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="10" fill="#85dac5">STOP for BOTH</text>',
         220, 125
     )
 
@@ -306,16 +305,16 @@ def build_svg_library():
         '<line x1="20" y1="42" x2="200" y2="42" stroke="#fff" stroke-width="4"/>'
         '<line x1="20" y1="84" x2="200" y2="84" stroke="#fff" stroke-width="4"/>'
         + _b1(36, 18)
-        + '<text x="134" y="21" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="10" fill="#fde047">Read B,1 or B,2a!</text>'
-        + '<text x="110" y="68" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="12" fill="#fff">CYCLES ONLY</text>',
+        + '<text class="svg-quiz-hide" x="134" y="21" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="10" fill="#fde047">Read B,1 or B,2a!</text>'
+        + '<text class="svg-quiz-hide" x="110" y="68" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="12" fill="#fff">CYCLES ONLY</text>',
         220, 125
     )
 
     svgs["cross-gue"] = _wrap(
         '<rect width="220" height="125" rx="10" fill="#45555e"/>'
         + ''.join(f'<rect x="{22+i*26}" y="42" width="14" height="12" fill="#fff"/><rect x="{22+i*26}" y="76" width="14" height="12" fill="#fff"/>' for i in range(7))
-        + '<text x="110" y="21" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="10" fill="#f3bc5f">Ford (gué) · Broken squares</text>'
-        + '<text x="110" y="109" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="10" fill="#fff">Users yield (drive prudently)</text>',
+        + '<text class="svg-quiz-hide" x="110" y="21" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="10" fill="#f3bc5f">Ford (gué) · Broken squares</text>'
+        + '<text class="svg-quiz-hide" x="110" y="109" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="10" fill="#fff">Users yield (drive prudently)</text>',
         220, 125
     )
 
@@ -334,10 +333,10 @@ def build_svg_library():
         _arrow_defs() + _road_cross()
         # thick priority curve highlighted subtly on pavement
         + '<path d="M140 200 V106 Q140 100 134 100 H0" fill="none" stroke="#facc15" stroke-width="5" opacity=".45"/>'
-        # signs: B3+cfg for A, B3+cfg for C, B1 for B
+        # signs: B3+cfg for A, B3+cfg for C, B1+cfg for B
         + _b3(188, 154) + '<rect x="177" y="168" width="22" height="22" rx="3" fill="#fff" stroke="#111" stroke-width="1.3"/><path d="M188 188 V179 H179" fill="none" stroke="#111" stroke-width="4"/><line x1="188" y1="170" x2="188" y2="175" stroke="#111" stroke-width="1.6"/><line x1="192" y1="179" x2="197" y2="179" stroke="#111" stroke-width="1.6"/>'
-        + _b1(92, 48)
-        + _b3(74, 150)
+        + _b1(92, 34) + '<rect x="83" y="46" width="18" height="18" rx="2.5" fill="#fff" stroke="#111" stroke-width="1.2"/><path d="M92 48 V55 H99" fill="none" stroke="#111" stroke-width="3.2"/><line x1="92" y1="59" x2="92" y2="62" stroke="#111" stroke-width="1.3"/><line x1="85" y1="55" x2="88" y2="55" stroke="#111" stroke-width="1.3"/>'
+        + _b3(74, 150) + '<rect x="65" y="164" width="18" height="18" rx="2.5" fill="#fff" stroke="#111" stroke-width="1.2"/><path d="M74 180 V173 H81" fill="none" stroke="#111" stroke-width="3.2"/><line x1="74" y1="166" x2="74" y2="169" stroke="#111" stroke-width="1.3"/><line x1="67" y1="173" x2="70" y2="173" stroke="#111" stroke-width="1.3"/>'
         # arrows
         + '<path d="M158 148 V105 Q158 84 134 84 H66" stroke="#00b894" stroke-width="3" fill="none" marker-end="url(#ah-g)"/>'
         + '<path d="M122 52 V146" stroke="#e74c3c" stroke-width="3" fill="none" marker-end="url(#ah-r)"/>'
@@ -352,7 +351,7 @@ def build_svg_library():
         _arrow_defs() + _road_cross()
         + '<path d="M140 200 V106 Q140 100 146 100 H280" fill="none" stroke="#facc15" stroke-width="5" opacity=".45"/>'
         + _b3(188, 154) + '<rect x="177" y="168" width="22" height="22" rx="3" fill="#fff" stroke="#111" stroke-width="1.3"/><path d="M188 188 V179 H197" fill="none" stroke="#111" stroke-width="4"/><line x1="188" y1="170" x2="188" y2="175" stroke="#111" stroke-width="1.6"/><line x1="179" y1="179" x2="184" y2="179" stroke="#111" stroke-width="1.6"/>'
-        + _b3(198, 48)
+        + _b3(198, 34) + '<rect x="189" y="46" width="18" height="18" rx="2.5" fill="#fff" stroke="#111" stroke-width="1.2"/><path d="M198 62 V55 H191" fill="none" stroke="#111" stroke-width="3.2"/><line x1="198" y1="48" x2="198" y2="51" stroke="#111" stroke-width="1.3"/><line x1="202" y1="55" x2="205" y2="55" stroke="#111" stroke-width="1.3"/>'
         + '<path d="M158 148 V52" stroke="#00b894" stroke-width="3" fill="none" marker-end="url(#ah-g)"/>'
         + '<path d="M214 82 H152 Q122 82 122 114 V162" stroke="#f39c12" stroke-width="3" fill="none" marker-end="url(#ah-y)"/>'
         + _car(158, 166, 0, "#008f7b", "A")
@@ -372,8 +371,9 @@ def build_svg_library():
 
     svgs["prio-both-left"] = _wrap(
         _arrow_defs() + _road_cross()
-        + '<path d="M158 148 V114 Q158 92 122 92 H64" stroke="#00b894" stroke-width="3.2" fill="none" marker-end="url(#ah-g)"/>'
-        + '<path d="M122 52 V86 Q122 108 158 108 H216" stroke="#f39c12" stroke-width="3.2" fill="none" marker-end="url(#ah-y)"/>'
+        # Non-intersecting curves passing IN FRONT of each other (right-side to right-side, Art. 124)
+        + '<path d="M158 148 Q134 118 64 82" stroke="#00b894" stroke-width="3.2" fill="none" marker-end="url(#ah-g)"/>'
+        + '<path d="M122 52 Q146 82 216 118" stroke="#f39c12" stroke-width="3.2" fill="none" marker-end="url(#ah-y)"/>'
         + _car(158, 166, 0, "#008f7b", "A")
         + _car(122, 34, 180, "#d89a26", "B")
         + '<text x="10" y="188" font-family="Arial,sans-serif" font-weight="800" font-size="9.5" fill="#102d38">Both turn left</text>',
@@ -500,7 +500,7 @@ def build_svg_library():
         + _car(42, 42, 0, "#94a3b8", "L") + _car(42, 114, 0, "#94a3b8", "L")
         + _car(182, 42, 0, "#94a3b8", "R") + _car(182, 114, 0, "#94a3b8", "R")
         + _car(111, 92, 0, "#d94841", "112")
-        + '<text x="111" y="22" text-anchor="middle" font-family="Arial,sans-serif" font-weight="900" font-size="11" fill="#85dac5">CORRIDOR</text>',
+        + '<text class="svg-quiz-hide" x="111" y="22" text-anchor="middle" font-family="Arial,sans-serif" font-weight="900" font-size="11" fill="#85dac5">CORRIDOR</text>',
         260, 160
     )
 
@@ -517,8 +517,33 @@ def build_svg_library():
         + _car(142, 42, 0, "#94a3b8", "2") + _car(142, 114, 0, "#94a3b8", "2")
         + _car(222, 42, 0, "#94a3b8", "3") + _car(222, 114, 0, "#94a3b8", "3")
         + _car(91, 92, 0, "#d94841", "112")
-        + '<text x="91" y="22" text-anchor="middle" font-family="Arial,sans-serif" font-weight="900" font-size="10.5" fill="#85dac5">CORRIDOR</text>',
+        + '<text class="svg-quiz-hide" x="91" y="22" text-anchor="middle" font-family="Arial,sans-serif" font-weight="900" font-size="10.5" fill="#85dac5">CORRIDOR</text>',
         280, 160
+    )
+
+    # === 5B. TURNING POSITIONING (ART. 122, LESSON 4) ===
+    svgs["turn-position"] = _wrap(
+        _arrow_defs()
+        + '<rect width="280" height="170" rx="10" fill="#dbe8df"/>'
+        # Left panel: Two-way road (right tight, left from centre axis)
+        + '<rect x="10" y="10" width="124" height="150" rx="8" fill="#45555e"/>'
+        + '<line x1="72" y1="62" x2="72" y2="160" stroke="#fff" stroke-width="2" stroke-dasharray="6 5"/>'
+        + '<rect x="10" y="10" width="124" height="52" rx="6" fill="#45555e"/>'
+        + '<line x1="10" y1="36" x2="134" y2="36" stroke="#fff" stroke-width="1.5" stroke-dasharray="5 5"/>'
+        # Right turn tight
+        + '<path d="M116 140 V64 Q116 48 128 48" fill="none" stroke="#00b894" stroke-width="3" marker-end="url(#ah-g)"/>'
+        # Left turn from centre axis wide into right lane
+        + '<path d="M84 140 V62 Q84 24 24 24" fill="none" stroke="#f39c12" stroke-width="3" marker-end="url(#ah-y)"/>'
+        + '<text class="svg-quiz-hide" x="72" y="153" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="9.5" fill="#fff">Two-way: R tight · L axis</text>'
+        # Right panel: One-way street (left turn from far left edge!)
+        + '<rect x="146" y="10" width="124" height="150" rx="8" fill="#45555e"/>'
+        + '<rect x="146" y="10" width="124" height="52" rx="6" fill="#45555e"/>'
+        + '<line x1="146" y1="36" x2="270" y2="36" stroke="#fff" stroke-width="1.5" stroke-dasharray="5 5"/>'
+        + '<path d="M250 140 V64 Q250 48 264 48" fill="none" stroke="#00b894" stroke-width="3" marker-end="url(#ah-g)"/>'
+        + '<path d="M168 140 V54 Q168 24 152 24" fill="none" stroke="#f39c12" stroke-width="3" marker-end="url(#ah-y)"/>'
+        + '<path d="M208 138 V100 M202 108 L208 98 L214 108" fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-linecap="round"/>'
+        + '<text class="svg-quiz-hide" x="208" y="153" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="9.5" fill="#fde047">One-way: L from left edge</text>',
+        280, 170
     )
 
     # === 6. DASHBOARD WARNING LIGHTS (LESSON 8 + QUIZ) ===

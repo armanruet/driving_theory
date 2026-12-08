@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120" width="200" height="120">
+<rect x="4" y="4" width="192" height="112" rx="12" fill="#ffffff" stroke="#111827" stroke-width="5"/>
+  <rect x="28" y="20" width="144" height="58" rx="8" fill="#f59e0b" stroke="#111827" stroke-width="4"/>
+  <circle cx="76" cy="39" r="6" fill="#111827"/><path d="M68 68 V50 H84 V68" fill="#111827"/>
+  <circle cx="116" cy="43" r="5" fill="#111827"/><path d="M109 68 V53 H123 V68" fill="#111827"/>
+  <text x="100" y="102" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="14" fill="#111827">Ramassage scolaire</text>
+</svg>
