@@ -96,8 +96,8 @@ for m, needed in VALID_MODULES.items():
 
 page = (WORK / 'template.html').read_text()
 page = page.replace('{{CONTENT}}', content)
-page = page.replace('{{QUESTIONS}}', json.dumps(questions, ensure_ascii=False, separators=(',', ':')))
-page = page.replace('{{SVG_LIB}}', json.dumps(svg_lib, ensure_ascii=False, separators=(',', ':')))
+page = page.replace('{{QUESTIONS}}', json.dumps(questions, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/'))
+page = page.replace('{{SVG_LIB}}', json.dumps(svg_lib, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/'))
 page = page.replace('{{APP_JS}}', (WORK / 'app.js').read_text())
 page = page.replace('</head>', '<!-- Independent study guide. Legal and exam source links are listed in the Sources section. -->\n</head>')
 

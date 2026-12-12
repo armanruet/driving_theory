@@ -217,11 +217,24 @@ $('#dash-saved-link')?.addEventListener('click',()=>{
     if(savedChip) savedChip.click();
   }
 });
+function syncRecognitionAccessibility(){
+  atlasCards.forEach(card=>{
+    const img=$('img',card);
+    if(recognition){
+      card.setAttribute('aria-label','Open sign to identify');
+      if(img) img.setAttribute('alt','Road sign');
+    }else{
+      card.setAttribute('aria-label',`Open ${card.dataset.code}: ${card.dataset.title}`);
+      if(img) img.setAttribute('alt',`${card.dataset.code}: ${card.dataset.title}`);
+    }
+  });
+}
 $('#recognition-toggle').addEventListener('click',()=>{
   recognition=!recognition;
   atlas.classList.toggle('practice',recognition);
   $('#recognition-toggle').setAttribute('aria-pressed',String(recognition));
   $('#recognition-toggle').textContent=recognition?'Show all':'Recognition';
+  syncRecognitionAccessibility();
   filterSigns();
 });
 
@@ -232,7 +245,8 @@ function renderSignDialog(){
   $('#sign-dialog-pos').textContent=`${dialogIdx+1} / ${dialogCards.length}`;
   const imgSrc=$('img',card).getAttribute('src');
   const showMeta=!recognition||dialogRevealed;
-  $('#sign-dialog-content').innerHTML=`<img src="${imgSrc}" alt="${esc(card.dataset.code)} sign enlarged">${showMeta?`<span class="sign-code">${esc(card.dataset.code)}</span><h3>${esc(card.dataset.title)}</h3><p>${esc(card.dataset.meaning)}</p>`:'<p class="small" style="text-align:center;margin:8px 0">Name this sign in your head, then tap Reveal.</p>'}`;
+  const imgAlt=showMeta?`${esc(card.dataset.code)} sign enlarged`:'Road sign to identify';
+  $('#sign-dialog-content').innerHTML=`<img src="${imgSrc}" alt="${imgAlt}">${showMeta?`<span class="sign-code">${esc(card.dataset.code)}</span><h3>${esc(card.dataset.title)}</h3><p>${esc(card.dataset.meaning)}</p>`:'<p class="small" style="text-align:center;margin:8px 0">Name this sign in your head, then tap Reveal.</p>'}`;
   $('#sign-reveal').hidden=showMeta;
   $('#sign-prev').disabled=dialogIdx<=0;
   $('#sign-next').disabled=dialogIdx>=dialogCards.length-1;
@@ -257,7 +271,7 @@ atlasCards.forEach(card=>{
   const starBtn=$('.card-star',card);
   starBtn?.addEventListener('click',e=>{e.stopPropagation();toggleStarCode(card.dataset.code)});
   card.addEventListener('click',()=>openSignCard(card));
-  card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openSignCard(card)}});
+  card.addEventListener('keydown',e=>{if(e.target.closest('.card-star'))return;if(e.key==='Enter'||e.key===' '){e.preventDefault();openSignCard(card)}});
 });
 $('#sign-star')?.addEventListener('click',()=>{if(dialogCards[dialogIdx]) toggleStarCode(dialogCards[dialogIdx].dataset.code)});
 $('#sign-prev').addEventListener('click',()=>stepSignDialog(-1));
@@ -336,7 +350,7 @@ function refreshDashboard(){
   const mistakes=getMistakes();
   $('#dash-mistakes').textContent=String(Object.keys(mistakes).length);
   $('#dash-saved').textContent=String(savedSigns.size);
-  const hist=getHistory().filter(h=>h.label==='54-Q Timed Training Exam');
+  const hist=getHistory().filter(h=>h.label==='54-Q Timed Training Exam' && (!h.style || h.style==='exam'));
   $('#dash-best').textContent=hist.length?`${Math.max(...hist.map(h=>h.pct))}%`:'—';
   let nextLesson=1;
   for(let i=1;i<=12;i++){if(!completed.includes(`lesson-${i}`)){nextLesson=i;break}if(i===12)nextLesson=12}
@@ -408,7 +422,8 @@ function buildSignFlashcards(count=20, onlySaved=false){
   if(!onlySaved){
     const core=shuffle(source.filter(s=>!TOURIST_SIGNS.has(s.code)));
     const tourist=shuffle(source.filter(s=>TOURIST_SIGNS.has(s.code)));
-    chosen=shuffle([...core.slice(0,Math.min(count,core.length)),...tourist.slice(0,Math.max(0,count-core.length))]).slice(0,count);
+    const touristPick=Math.min(tourist.length, Math.min(2, Math.floor(Math.random()*3)));
+    chosen=shuffle([...core.slice(0,Math.min(count-touristPick,core.length)),...tourist.slice(0,touristPick)]).slice(0,count);
   }else{
     chosen=shuffle([...source]).slice(0,Math.min(count,source.length));
   }
@@ -471,8 +486,12 @@ function buildSessionQuestions(){
   return {questions:shuffle(allQuestions.filter(q=>q.t===chosenTopic)).map(shuffleQuestionOptions),time:0,label:`Topic · ${chosenTopic}`};
 }
 
+let visualUid=0;
 function renderVisualHtml(q){
-  if(q.svg && svgLibrary[q.svg]) return svgLibrary[q.svg];
+  if(q.svg && svgLibrary[q.svg]){
+    const uid=`q${++visualUid}-`;
+    return svgLibrary[q.svg].replace(/id="([^"]+)"/g,`id="${uid}$1"`).replace(/url\(#([^)]+)\)/g,`url(#${uid}$1)`);
+  }
   if(q.sign){
     const codes=Array.isArray(q.sign)?q.sign:[q.sign];
     const imgs=codes.map(c=>{
@@ -508,12 +527,14 @@ function exitQuiz(){
   $('#quiz-setup').hidden=false;
   refreshSetupMeta();
   $('#quiz-setup').scrollIntoView({behavior:'smooth',block:'start'});
+  document.body.classList.remove('quiz-active');
 }
 
 function mountSession(sessObj){
   clearInterval(tick);
   hideConfirmBar();
   session=sessObj;
+  document.body.classList.add('quiz-active');
   $('#question-dots').classList.remove('expanded');
   $('#dots-expand').setAttribute('aria-expanded','false');
   $('#dots-expand').textContent='Grid ▾';
@@ -736,7 +757,7 @@ if(qCard){
 
 function completeQuiz(auto){
   if(!session||session.finished)return;
-  session.finished=true;clearInterval(tick);hideConfirmBar();clearActiveSession();
+  session.finished=true;clearInterval(tick);hideConfirmBar();clearActiveSession();document.body.classList.remove('quiz-active');
   const mistakes=getMistakes();
   const modStats={};
   MODULE_ORDER.forEach(m=>{modStats[m]={total:0,correct:0,wrong:0}});
@@ -757,7 +778,7 @@ function completeQuiz(auto){
   saveMistakes(mistakes);
 
   const total=session.questions.length,wrongTotal=total-correct,percent=Math.round(correct/total*100),flagged=session.flagged.size;
-  const isTimedFull=session.label==='54-Q Timed Training Exam';
+  const isTimedFull=session.label==='54-Q Timed Training Exam' && session.style==='exam';
   const outsideTargetModules=MODULE_ORDER.filter(m=>modStats[m].total>0 && modStats[m].wrong>MODULE_META[m].cap);
   const modelTargetsMet=isTimedFull && wrongTotal<=11 && outsideTargetModules.length===0;
 
@@ -774,8 +795,10 @@ function completeQuiz(auto){
 
   const hist=getHistory();
   const d=new Date();
+  const histLabel=(session.label==='54-Q Timed Training Exam' && session.style!=='exam')?'54-Q Practice (Study)':session.label;
   hist.unshift({
-    label:session.label,
+    label:histLabel,
+    style:session.style,
     score:`${correct}/${total}`,
     pct:percent,
     note:isTimedFull?(modelTargetsMet?'Targets met (unverified model)':`${wrongTotal} errors`):`${wrongTotal} errors`,
@@ -813,6 +836,7 @@ function renderResultReview(filter){
 // Keyboard shortcuts
 document.addEventListener('keydown',e=>{
   if(e.key==='Escape') closeNav();
+  if(e.metaKey||e.ctrlKey||e.altKey) return;
   if(dialog.open){
     if(e.key==='ArrowLeft'){e.preventDefault();stepSignDialog(-1)}
     else if(e.key==='ArrowRight'){e.preventDefault();stepSignDialog(1)}
@@ -846,6 +870,8 @@ $('#reset-progress').addEventListener('click',()=>{
     return;
   }
   clearTimeout(resetTimer);resetArmed=false;
+  clearInterval(tick);session=null;document.body.classList.remove('quiz-active');
+  $('#quiz-shell').hidden=true;$('#quiz-results').hidden=true;$('#quiz-setup').hidden=false;
   store.clear();completed=[];savedSigns=new Set();$$('.check-grid input[type="checkbox"]').forEach(b=>b.checked=false);
   updateProgress();syncStarUI();filterSigns();refreshSetupMeta();
   btn.textContent='✓ Progress cleared';

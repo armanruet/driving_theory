@@ -2,7 +2,7 @@
 
 def _wrap(body, w=280, h=190, viewbox=None):
     vb = viewbox or f"0 0 {w} {h}"
-    return f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="{vb}" role="img" aria-hidden="true">{body}</svg>'
+    return f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="{vb}" aria-hidden="true">{body}</svg>'
 
 
 def _car(x, y, rot, color, label):
@@ -116,7 +116,7 @@ def build_svg_library():
     svgs["police-speed"] = _wrap(
         _officer_base()
         + '<path d="M125 58 L168 58" stroke="#0c2d48" stroke-width="9" stroke-linecap="round"/>'
-        + '<path d="M158 42 Q178 58 158 74" fill="none" stroke="#008f7b" stroke-width="3" stroke-dasharray="4 3"/>'
+        + '<path d="M144 43 Q166 34 188 43 M150 37 L142 43 L151 47 M182 37 L190 43 L181 47" fill="none" stroke="#008f7b" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>'
         + '<path d="M95 58 L54 70" stroke="#0c2d48" stroke-width="9" stroke-linecap="round"/>'
         + '<path d="M44 50 V86 M39 56 L44 48 L49 56 M39 80 L44 88 L49 80" fill="none" stroke="#d89a26" stroke-width="3" stroke-linecap="round"/>'
         + '<g class="svg-quiz-hide"><text x="34" y="116" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="10" fill="#a87010">SLOW</text>'
@@ -237,9 +237,10 @@ def build_svg_library():
         '<line x1="138" y1="27" x2="138" y2="53" stroke="#fff" stroke-width="6" stroke-linecap="round"/>'
         '<text class="svg-quiz-hide" x="138" y="78" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="10" fill="#008f7b">GO</text>'
 
-        '<rect x="168" y="18" width="44" height="44" rx="7" fill="#182228"/>'
-        '<polygon points="179,31 201,31 190,51" fill="none" stroke="#fff" stroke-width="4"/>'
-        '<text class="svg-quiz-hide" x="190" y="78" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="10" fill="#1784b5">YIELD</text>'
+        '<rect x="166" y="18" width="46" height="44" rx="7" fill="#182228"/>'
+        '<line x1="178" y1="27" x2="178" y2="53" stroke="#fff" stroke-width="5" stroke-linecap="round"/>'
+        '<polygon points="187,32 205,32 196,49" fill="none" stroke="#fff" stroke-width="3.2"/>'
+        '<text class="svg-quiz-hide" x="189" y="78" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="9.5" fill="#1784b5">GO+YIELD</text>'
         '<g class="svg-quiz-hide"><text x="110" y="112" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="10" fill="#102d38">Bus &amp; Tram white/yellow signals</text>'
         '<text x="110" y="126" text-anchor="middle" font-family="Arial,sans-serif" font-size="9.5" fill="#607580">Oblique bar = go left or right</text></g>',
         220, 140
@@ -268,7 +269,7 @@ def build_svg_library():
         '<rect width="260" height="140" rx="10" fill="#45555e"/>'
         # Left half: STOP line
         '<rect x="20" y="56" width="95" height="9" fill="#fff"/>'
-        '<g class="svg-quiz-hide"><text x="67" y="42" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="11" fill="#fff">STOP line (B,2a)</text>'
+        '<g class="svg-quiz-hide"><text x="67" y="42" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="10.2" fill="#fff">STOP (B,2a / lights)</text>'
         '<text x="67" y="92" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#d9eef5">Full stop before line</text></g>'
         '<line x1="130" y1="14" x2="130" y2="126" stroke="#64748b" stroke-width="2" stroke-dasharray="4 4"/>'
         # Right half: Shark teeth
@@ -450,11 +451,14 @@ def build_svg_library():
         _arrow_defs()
         + '<rect width="280" height="200" rx="10" fill="#dbe8df"/>'
         + '<path d="M96,0 H184 V55 L164,74 V126 L184,145 V200 H96 V145 L116,126 V74 L96,55 Z" fill="#45555e"/>'
-        # B,5 facing A (red circle: down black, up red)
+        # B,5 facing A (red circle: left black arrow down, right red arrow up)
         + '<circle cx="204" cy="156" r="14" fill="#fff" stroke="#d94841" stroke-width="4"/>'
-        + '<path d="M199 149 V163 M209 163 V149" stroke="#111" stroke-width="2.5"/><path d="M209 163 V149" stroke="#d94841" stroke-width="3"/>'
-        # B,6 facing B (blue square)
-        + '<rect x="64" y="30" width="24" height="24" rx="4" fill="#0d5ca6"/><path d="M72 47 V37" stroke="#fff" stroke-width="2.8"/><path d="M80 37 V47" stroke="#ff5252" stroke-width="2.8"/>'
+        + '<path d="M199 148 V162 M195.5 158.5 L199 163 L202.5 158.5" fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>'
+        + '<path d="M209 164 V150 M205.5 153.5 L209 149 L212.5 153.5" fill="none" stroke="#d94841" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>'
+        # B,6 facing B (blue square: left red arrow down, right white arrow up)
+        + '<rect x="64" y="30" width="24" height="24" rx="4" fill="#0d5ca6"/>'
+        + '<path d="M71 35 V48 M68 44.5 L71 49 L74 44.5" fill="none" stroke="#ff5252" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>'
+        + '<path d="M81 49 V36 M78 39.5 L81 35 L84 39.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>'
         + '<path d="M154 148 V112" stroke="#00b894" stroke-width="3" fill="none" marker-end="url(#ah-g)"/>'
         + '<path d="M126 52 V106" stroke="#f39c12" stroke-width="3" fill="none" marker-end="url(#ah-y)"/>'
         + _car(154, 168, 0, "#008f7b", "A")

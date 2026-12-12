@@ -171,7 +171,6 @@
     ],
     "a": 2,
     "x": "Art. 115.2(e): an up-and-down hand movement means slow down; a horizontal swinging of the arm means speed up.",
-    "svg": "police-speed",
     "id": 13
   },
   {
@@ -626,14 +625,14 @@
   {
     "m": "TC-Signs",
     "t": "Signs",
-    "q": "What is the exact difference between this sign (C,2) and C,2a (plain red-bordered white circle)?",
+    "q": "What is the exact difference between this sign (C,2, plain red-bordered white circle) and C,2a (with a “BARRÉ” panel underneath)?",
     "o": [
       "C,2 closes the road in both directions except for residents and suppliers; C,2a is a fuller closure",
       "C,2 bans parking only; C,2a bans stopping",
       "They have identical meaning"
     ],
     "a": 0,
-    "x": "C,2 prohibits entry in both directions except residents/suppliers (riverains et fournisseurs); C,2a closes access without that resident exception.",
+    "x": "C,2 (plain red-bordered white circle) prohibits entry in both directions except residents/suppliers (riverains et fournisseurs); C,2a (with a “BARRÉ” panel underneath) closes access without that resident exception.",
     "sign": "C,2",
     "id": 47
   },
@@ -992,7 +991,7 @@
       "The course of the priority road curving to the left; thin lines are non-priority roads"
     ],
     "a": 2,
-    "x": "The panneau de configuration (S,0) shows the priority road as a thick line and non-priority approaches as thin lines. Signal when following the bend!",
+    "x": "The panneau de configuration (priority configuration panel) shows the priority road as a thick line and non-priority approaches as thin lines. Signal when following the bend!",
     "sign": [
       "B,3",
       "S,0"
@@ -1066,8 +1065,7 @@
       "Loop behind each other (left-side to left-side)"
     ],
     "a": 0,
-    "x": "Art. 124 al. 3: when two opposing vehicles both turn left at the same intersection, they must 'se croiser à gauche'—passing in front of each other (right-side to right-side) without looping behind.",
-    "svg": "prio-both-left"
+    "x": "Art. 124 al. 3: when two opposing vehicles both turn left at the same intersection, they must 'se croiser à gauche'—passing in front of each other (right-side to right-side) without looping behind."
   },
   {
     "m": "TC-Priority",
@@ -1439,7 +1437,6 @@
     ],
     "a": 0,
     "x": "On two lanes, left lane moves left and right lane moves right (using the shoulder edge if safe) to open a central corridor.",
-    "svg": "corridor-2lane",
     "id": 105
   },
   {
@@ -1453,7 +1450,6 @@
     ],
     "a": 2,
     "x": "With 3+ lanes: Lane 1 moves far left; Lane 2 and all lanes to its right move right, creating the corridor between Lane 1 and Lane 2.",
-    "svg": "corridor-3lane",
     "id": 106
   },
   {
@@ -1518,7 +1514,7 @@
       "Yes, if traffic is light"
     ],
     "a": 0,
-    "x": "Carpool lanes (F,20c or D,10 + 6ac) are reserved for qualifying multi-occupant vehicles (and buses under D,10 + 6ac); solo car drivers may not enter them to drive or overtake (except when encroaching to form an emergency corridor, Art. 156(10)).",
+    "x": "Carpool lanes (F,20c or D,10 + 6ac) are reserved for qualifying multi-occupant vehicles (and buses under D,10 + 6ac); solo car drivers may not enter them to drive or overtake (except when encroaching to form an emergency corridor, Art. 156(8)).",
     "id": 111
   },
   {
@@ -1544,7 +1540,7 @@
       "Overtaking is allowed on all bridges"
     ],
     "a": 1,
-    "x": "Art. 126.1.i prohibits overtaking on bridges whose carriageway is narrower than 6 metres.",
+    "x": "Art. 126.1.i prohibits overtaking on bridges whose carriageway is narrower than 6 metres (unless it can be done without crossing the safety line or entering the left half of the carriageway).",
     "id": 113
   },
   {
@@ -1792,11 +1788,11 @@
     "q": "What is the maximum permitted REAR overhang of a load on a road vehicle, and what rule applies to rear bicycle racks?",
     "o": [
       "Max 0.5 m to the rear",
-      "Max 2 m to the rear; a rear bike rack counts as load and must never obscure lights or the number plate",
+      "Max 2 m to the rear for general loads (max 1 m for a towbar-mounted rack); loads/racks must never obscure lights or the number plate",
       "Max 3 m to the rear; bike racks are exempt from lighting rules"
     ],
     "a": 1,
-    "x": "Art. 9 caps rear projection at 2 m (and total width at 2.55 m, height at 4.00 m). Rear bike racks require repeater lights and a visible duplicate plate if they obscure the car's own.",
+    "x": "Art. 9(1)(2°) caps general rear load overhang at 2 m (mark > 1 m with a ≥ 40×40 cm panel/flag); under Art. 49 E, towbar-mounted bike/cargo racks are capped at 1 m and must never obscure lights or the number plate.",
     "id": 132
   },
   {
@@ -1997,18 +1993,18 @@
     "id": 147
   },
   {
+    "id": 148,
     "m": "PS-Signs",
     "t": "Signs",
-    "q": "What does this sign (E,17) mark?",
+    "sign": "S,3i",
+    "q": "This supplementary panel (Model 3i) is mounted beneath a speed-limit sign on the right side of a multi-lane carriageway. Which lane does the sign apply to?",
     "o": [
-      "Motorway (130 km/h)",
-      "Car park reserved for cars",
-      "Road for motor vehicles (expressway—special access & no-reversing rules, but NOT a 130 km/h motorway)"
+      "Strictly the rightmost lane of the carriageway (e.g. a deceleration or exit lane)",
+      "All lanes in your direction of travel",
+      "Only vehicles overtaking on the left"
     ],
-    "a": 2,
-    "x": "E,17 starts a road for motor vehicles (route pour véhicules automoteurs): eligible motor vehicles ≥ 40 km/h capable, no reversing/U-turns, ordinary 90 km/h default unless signed.",
-    "sign": "E,17",
-    "id": 148
+    "a": 0,
+    "x": "Model 3i (Art. 107 Ch. IX) restricts the main sign strictly to the rightmost lane of the carriageway."
   },
   {
     "m": "PS-Signs",
@@ -2185,7 +2181,7 @@
     "o": [
       "No parking on odd-numbered hours",
       "Paid parking for 1 hour",
-      "No parking on this side from 08:00 on day 1 until day 16 of the month (unless panel specifies another time)"
+      "No parking on this side from 08:00 on day 1 until 08:00 on day 16 of the month (unless panel specifies another time)"
     ],
     "a": 2,
     "x": "C,20a (I) bans parking on that side during the first half of the month; C,20b (II) during the second half. Default changeover is 08:00 on days 1 and 16.",
@@ -2389,18 +2385,18 @@
     "id": 175
   },
   {
+    "id": 176,
     "m": "PS-Signs",
     "t": "Signs",
-    "q": "What does this blue parking panel (Model 7a) beneath E,23 or C,18 require?",
+    "sign": "H,1",
+    "q": "You pass a yellow-background H,1 Zone 30 sign and then cross two intersections inside the neighbourhood without seeing another speed sign. What speed limit applies?",
     "o": [
-      "Residents only may park here",
-      "Buy a paper ticket from a machine",
-      "Display a standard blue parking disc set to the next half-hour after arrival, within the maximum duration shown"
+      "50 km/h, because intersections cancel all speed signs",
+      "30 km/h throughout the entire zone until you pass an H,2 end-of-zone sign (or directly enter another zone)",
+      "20 km/h inside all zones"
     ],
-    "a": 2,
-    "x": "Model 7a mandates a blue parking disc (disque de stationnement) set immediately to the next half-hour.",
-    "sign": "S,7a",
-    "id": 176
+    "a": 1,
+    "x": "Zonal signs (H,1) apply across the entire street network until H,2—intersections do not cancel them. Under the 2024 rule, H,2 is not required if another zone begins directly."
   },
   {
     "m": "PS-Signs",
@@ -2518,16 +2514,16 @@
   },
   {
     "id": 185,
-    "m": "TC-Code",
+    "m": "PS-Code",
     "t": "Eco-driving",
-    "q": "Which driving habit reduces both fuel consumption and brake wear when approaching a red light or slowing queue?",
+    "q": "Which of the following is explicitly prohibited as an environmental/noise nuisance under Art. 160(1) of the Luxembourg Code de la Route?",
     "o": [
-      "Release the accelerator early and let fuel cut-off / engine braking slow the car smoothly in gear",
-      "Keep accelerating until the last moment, then brake hard",
-      "Shift into neutral and coast downhill with the engine off"
+      "Washing your car on a public road, unnecessarily screeching tyres, or leaving the engine idling to warm the cabin while parked",
+      "Using air conditioning on a motorway",
+      "Driving an electric vehicle in a residential zone"
     ],
     "a": 0,
-    "x": "Anticipating stops by lifting off the accelerator early in gear cuts fuel injection to zero and reduces brake wear. Coasting in neutral or with the engine off is illegal (Art. 160(1)(c))."
+    "x": "Art. 160(1)(e)–(l) prohibits unnecessary idling, open-exhaust revving, tyre screeching, slamming doors, pointless urban cruising, washing vehicles on public roads and non-emergency street repairs."
   },
   {
     "m": "PS-Code",
@@ -2660,17 +2656,17 @@
     "id": 195
   },
   {
-    "m": "PS-Code",
-    "t": "Overtaking",
-    "q": "On a signed bicycle street (E,18a), a cyclist rides at 18 km/h ahead of your car. May you overtake them if the road is wide and clear?",
+    "id": 196,
+    "m": "TC-Code",
+    "t": "Vulnerable users",
+    "q": "May a 9-year-old child ride an electric scooter (micro-véhicule électrique) on a public road in Luxembourg if accompanied by an adult?",
     "o": [
-      "No—motor vehicles are strictly prohibited from overtaking any vehicle on a bicycle street",
-      "Yes, up to 30 km/h",
-      "Yes, leaving at least 1.5 m clearance"
+      "Yes, if they stay on a cycle path",
+      "No—children under 10 are prohibited from riding electric cycles or electric micro-vehicles on public roads even when accompanied",
+      "Yes, provided they wear a helmet"
     ],
-    "a": 0,
-    "x": "On a bicycle street (E,18a), max speed is 30 km/h and motor vehicles may not overtake any vehicle.",
-    "id": 196
+    "a": 1,
+    "x": "Under Art. 73, the minimum age to ride a vehicle on public roads is 10; the under-10 accompanied/cycle-path exemption for ordinary bicycles explicitly excludes electric cycles and electric micro-vehicles."
   },
   {
     "m": "PS-Code",
@@ -2794,12 +2790,12 @@
     "t": "Emergency",
     "q": "When is wearing a high-visibility safety vest legally mandatory in Luxembourg?",
     "o": [
-      "For anyone stepping onto a motorway carriageway/shoulder, and outside built-up areas at night or in poor visibility",
+      "For anyone stepping onto a motorway/expressway (grande voirie) carriageway or shoulder (unless moving straight to safety by the shortest path), and rural ordinary carriageways at night or in poor visibility",
       "Only for professional truck drivers",
       "Only inside built-up areas"
     ],
     "a": 0,
-    "x": "You must carry a compliant warning triangle and at least one high-vis vest, and wear the vest on motorway carriageways/shoulders and outside built-up areas at night or in poor visibility.",
+    "x": "Art. 170(2) requires a high-visibility vest on foot on any grande voirie (E,15 motorway or E,17 expressway) carriageway, hard shoulder or emergency bay—unless reaching safety by the shortest path—and on rural ordinary carriageways at night or in poor visibility.",
     "id": 206
   },
   {
@@ -2952,17 +2948,17 @@
     "id": 217
   },
   {
-    "m": "PS-Code",
-    "t": "Speed",
-    "q": "Outside a built-up area (not overtaking), what minimum distance must you keep behind a truck displaying orange ADR dangerous-goods plates?",
+    "id": 218,
+    "m": "TC-Code",
+    "t": "Markings",
+    "q": "A delivery van is parked in your lane beside a continuous white safety line. May you cross or straddle the continuous line to bypass it?",
     "o": [
-      "50 metres",
-      "100 metres",
-      "200 metres"
+      "Never under any circumstances",
+      "Yes, carefully to bypass (contournement, Art. 127) after yielding to oncoming traffic—never if the vehicle is stopped before a pedestrian or cycle crossing",
+      "Only if you switch on your hazard lights"
     ],
     "a": 1,
-    "x": "Art. 141(1) requires at least 100 m outside built-up areas (and 50 m inside built-up areas) behind ADR orange-plate vehicles.",
-    "id": 218
+    "x": "Art. 110(2)(a) explicitly allows crossing/straddling a continuous safety line for Art. 127 contournement of a stopped/parked vehicle or obstacle, provided you yield to oncoming traffic and never bypass a vehicle stopped before a crossing."
   },
   {
     "m": "TC-Code",
@@ -2975,7 +2971,6 @@
     ],
     "a": 2,
     "x": "Art. 122: to turn left from a one-way street, position as close as possible to the far-left edge (on a two-way road, near the centre axis without crossing it) and enter the new road on its right side.",
-    "svg": "turn-position",
     "id": 219
   },
   {
@@ -2989,7 +2984,6 @@
     ],
     "a": 2,
     "x": "Art. 122: to turn right, hug the right edge as closely as possible and turn as tightly as possible, checking mirrors and blind spots for cyclists/pedestrians.",
-    "svg": "turn-position",
     "id": 220
   },
   {
@@ -3075,7 +3069,7 @@
     "t": "Occupant safety",
     "q": "A 10-year-old child is 145 cm tall and weighs 39 kg. Under Art. 160bis(5), how may they travel if no child booster seat is used?",
     "o": [
-      "In a rear seat wearing the standard adult seat belt (never in the front seat)",
+      "In a rear seat wearing the standard adult seat belt (not in the front seat where rear seats exist)",
       "In the front passenger seat wearing the adult seat belt",
       "Without any seat belt on short trips"
     ],
@@ -3366,7 +3360,7 @@
       "It covers third-party bodily injury and property damage; the insurer has a right of recourse (up to €3,000) for drink/drug driving, refusing tests, or hit-and-run"
     ],
     "a": 2,
-    "x": "Loi 16 avril 2003 / RGD 11 nov. 2003: RC Autos covers third-party injury/damage; recourse up to €3,000 applies for alcohol/drugs, test refusal, or hit-and-run. A detached trailer also needs its own insurance certificate (Art. 70(5°)).",
+    "x": "Under RGD 11 nov. 2003 Art. 6(1)–(2), where expressly provided in the policy contract, the insurer has a right of recourse (capped at €3,000 for natural persons, except intentional acts/racing) for drink/drug driving, refusing a test, or fleeing the scene to evade a test.",
     "id": 248
   },
   {
@@ -3392,7 +3386,7 @@
       "No lights are required in daylight"
     ],
     "a": 1,
-    "x": "Art. 131bis(2): flashing yellow beacons are mandatory on tractors/machines ≤ 40 km/h on public roads (and tow/works/refuse vehicles). Slow down and pass only when safe.",
+    "x": "Art. 131bis(2): flashing yellow beacons are mandatory on all tractors and on machines with a max design speed ≤ 40 km/h on public roads (and tow/works/refuse vehicles). Slow down and pass only when safe.",
     "id": 250
   },
   {
@@ -3457,7 +3451,7 @@
       "Only a first-aid kit"
     ],
     "a": 1,
-    "x": "Art. 49 K–N: in Luxembourg, a warning triangle and at least one high-vis vest are mandatory for M1 cars; fire extinguishers and first-aid kits are mandatory for heavier/commercial classes (N/special > 3.5 t), not M1 passenger cars.",
+    "x": "Under Art. 49 K–N, an ordinary M1 Category B car must carry a warning triangle and at least one high-visibility vest; fire extinguishers are mandatory for goods vehicles (N1–N3) and special-use vehicles > 3.5 t (Art. 49 M), and first-aid kits for N2/N3 and special-use vehicles > 3.5 t (Art. 49 N)—not M1 cars.",
     "id": 255
   },
   {
@@ -3524,5 +3518,266 @@
     "a": 0,
     "x": "Art. 160(1)(m) explicitly prohibits refuelling with the engine running or while smoking.",
     "id": 260
+  },
+  {
+    "id": 261,
+    "m": "TC-Code",
+    "t": "Parking",
+    "q": "Under Art. 169, what must you check before opening your car door after parking along a street?",
+    "o": [
+      "Only whether a car is directly behind you",
+      "Mirrors and blind spots (e.g. far-hand / Dutch-reach) to ensure opening the door causes no danger or obstruction to cyclists, pedestrians or traffic",
+      "Nothing, because approaching cyclists must always stop for opening doors"
+    ],
+    "a": 1,
+    "x": "Art. 169 prohibits opening a door or alighting without first ensuring it cannot cause danger or obstruction to other road users, and forbids leaving doors open while parked."
+  },
+  {
+    "id": 262,
+    "m": "TC-Code",
+    "t": "Parking",
+    "q": "You pull over briefly to drop off a parcel at a doorstep and step away from the steering wheel. What does Art. 170(1) legally require?",
+    "o": [
+      "Leave the engine running with hazard lights on so others see you",
+      "Switch off the engine whenever you leave the steering wheel and secure the vehicle against rolling or unauthorised use",
+      "Keep the engine running if you will be back within 2 minutes"
+    ],
+    "a": 1,
+    "x": "Art. 170(1) requires the driver to stop the engine whenever leaving the steering wheel (narrow exceptions: PTO equipment, door-to-door delivery, trams) and take all precautions against accidents."
+  },
+  {
+    "id": 263,
+    "m": "PS-Code",
+    "t": "Parking",
+    "q": "Is briefly stopping (arrêt) to let a passenger out in front of a school’s main entrance or beside a loading dock legally permitted in Luxembourg?",
+    "o": [
+      "No—both are strict stopping-and-parking bans",
+      "Yes, if it is a brief stop (arrêt) that does not endanger or unnecessarily obstruct traffic—Art. 166 bans parking (stationnement) there, not stopping",
+      "Only outside school hours"
+    ],
+    "a": 1,
+    "x": "Under Art. 166(o), (p), (t), main entrances/exits of schools, public parks, places of worship, performance venues, fuel pumps (without consent) and loading docks are parking-only bans (stationnement), not Art. 164 stopping bans."
+  },
+  {
+    "id": 264,
+    "m": "PS-Code",
+    "t": "Parking",
+    "q": "On a one-way street with no parking prohibition signs, on which side(s) of the carriageway may you stop or park?",
+    "o": [
+      "Right side only",
+      "Either the left or right side, facing the direction of travel",
+      "Either side, facing either direction"
+    ],
+    "a": 1,
+    "x": "Under Art. 164(1) & Art. 165, on a one-way street you may stop or park on either the left or the right side provided your vehicle faces the direction of travel."
+  },
+  {
+    "id": 265,
+    "m": "TC-Code",
+    "t": "Lights & signals",
+    "q": "Inside a built-up area, when is using your car horn legally permitted (Art. 132–133)?",
+    "o": [
+      "Only in case of imminent danger",
+      "Whenever a car ahead delays moving off at a green light",
+      "To greet someone or signal arrival at a friend’s house"
+    ],
+    "a": 0,
+    "x": "Art. 132–133 restrict audible warnings inside built-up areas strictly to cases of imminent danger. Outside town, the horn may also warn before overtaking or at blind layouts; at night, brief headlight flashes may replace it."
+  },
+  {
+    "id": 266,
+    "m": "PS-Code",
+    "t": "Lights & signals",
+    "q": "Outside a built-up area at night, you need to warn a driver ahead before overtaking. What is the preferred legal warning under Art. 133?",
+    "o": [
+      "A long continuous horn blast",
+      "Brief headlight flashes (replacing the horn where suitable at night)",
+      "Switching on hazard lights while overtaking"
+    ],
+    "a": 1,
+    "x": "Under Art. 133, outside built-up areas brief headlight flashes may replace the horn at night or whenever more suitable."
+  },
+  {
+    "id": 267,
+    "m": "TC-Code",
+    "t": "Driver fitness",
+    "q": "What are the legal consequences in Luxembourg of driving with THC ≥ 1 ng/mL in your blood (or refusing a roadside saliva/blood drug test)?",
+    "o": [
+      "A €74 fixed fine and 0 points",
+      "A criminal offence (délit): 6 points deducted, immediate licence withdrawal, heavy fine and/or prison",
+      "2 points deducted and a warning letter"
+    ],
+    "a": 1,
+    "x": "Under Loi 1955 Art. 12 & Art. 2bis, driving with statutory drug levels (e.g. THC ≥ 1 ng/mL, cocaine, amphetamines, MDMA, morphine) or refusing a test is a criminal offence carrying 6 points and immediate licence withdrawal."
+  },
+  {
+    "id": 268,
+    "m": "TC-Code",
+    "t": "Driver fitness",
+    "q": "You are prescribed a new medicine whose leaflet warns of drowsiness, and you feel slightly light-headed. What should you do?",
+    "o": [
+      "Drive only on familiar short urban trips",
+      "Do not drive and consult your doctor or pharmacist—never stop essential medication without medical advice",
+      "Drink strong coffee to cancel out the drowsiness"
+    ],
+    "a": 1,
+    "x": "Prescription and OTC medicines can severely impair reaction time and vigilance (RGD 2004 Art. 2(c)). Never drive while impaired by medication, and consult a doctor/pharmacist rather than abruptly stopping essential treatment."
+  },
+  {
+    "id": 269,
+    "m": "PS-Code",
+    "t": "Driver fitness",
+    "q": "You have just had a heated argument and feel angry and agitated before getting into your car. How does this affect driving safety?",
+    "o": [
+      "It improves alertness and reaction speed",
+      "Strong emotions distort risk perception and increase aggressive/impulsive decisions—calm down before setting off",
+      "It has no effect if you obey speed limits"
+    ],
+    "a": 1,
+    "x": "RGD 2004 Art. 2(c) explicitly highlights emotional states: anger, stress and grief impair perception, evaluation and decision-making. Pause and calm down before driving."
+  },
+  {
+    "id": 270,
+    "m": "TC-Code",
+    "t": "Vulnerable users",
+    "q": "You approach an elderly pedestrian or a person using a white cane or wheelchair near the kerb. What does Art. 142(2) require?",
+    "o": [
+      "Sound your horn to let them know you are passing",
+      "Slow down, move aside, or stop as needed—allow extra time and never rush them",
+      "Maintain your speed if they are not on a zebra crossing"
+    ],
+    "a": 1,
+    "x": "Art. 142(2) specifically requires drivers to slow down, move aside, or stop when needed on approaching children, elderly people, or persons with disabilities / reduced mobility."
+  },
+  {
+    "id": 271,
+    "m": "PS-Code",
+    "t": "Vulnerable users",
+    "q": "Two cyclists are riding side-by-side on a built-up-area street (50 km/h limit) as you approach to overtake them. What does Art. 160(3) require of cyclists?",
+    "o": [
+      "Cyclists may never ride two abreast anywhere in Luxembourg",
+      "Cyclists may ride up to two abreast, but must move into single file in bends, crests, level crossings, at night, or in built-up areas ≥ 50 km/h when being overtaken",
+      "Cyclists always have the right to stay two abreast in town"
+    ],
+    "a": 1,
+    "x": "Under Art. 160(3)(c)–(d), cyclists may ride at most two abreast and must form single file in bends, crests, level crossings, at night, in ≥ 50 km/h built-up areas when being overtaken (or expecting to be), or when obstructing."
+  },
+  {
+    "id": 272,
+    "m": "TC-Code",
+    "t": "Emergency",
+    "q": "At an accident scene, a casualty is unresponsive and NOT breathing normally after you have secured the scene and alerted 112. What is the priority action?",
+    "o": [
+      "Place them in the recovery position and wait for the ambulance",
+      "Start CPR (chest compressions) immediately and use an AED if available and trained",
+      "Give them water to help them regain consciousness"
+    ],
+    "a": 1,
+    "x": "Recovery position is for an unresponsive casualty who IS breathing normally. If unresponsive and NOT breathing normally, start CPR immediately and use an AED if available. Never give food or drink."
+  },
+  {
+    "id": 273,
+    "m": "PS-Code",
+    "t": "Vehicle safety",
+    "q": "Why are cracked mirrors, worn wiper blades, or missing rear red reflectors (catadioptres) treated as safety defects?",
+    "o": [
+      "Only for cosmetic reasons at technical inspection",
+      "They directly impair visibility, rear/blind-spot observation, and your vehicle’s night-time visibility when parked or if rear lights fail",
+      "Reflectors are optional on modern cars with LED lights"
+    ],
+    "a": 1,
+    "x": "RGD 2004 Art. 2(b) specifically lists mirrors, wipers/washers and reflectors (catadioptres: white front, amber side, red rear) as core safety items to inspect and keep clean and intact."
+  },
+  {
+    "id": 274,
+    "m": "TC-Code",
+    "t": "Markings",
+    "q": "How does a continuous white edge line (ligne de rive, Art. 110(2)(c)) differ legally from a continuous white centre safety line?",
+    "o": [
+      "Neither line may ever be crossed",
+      "An ordinary edge line may be crossed (e.g. to stop/park on a usable shoulder), whereas a safety line must not be crossed except for Art. 127 obstacle bypass",
+      "An edge line only applies to cyclists"
+    ],
+    "a": 1,
+    "x": "Under Art. 110(2)(c), edge lines (lignes de rive) delimit the carriageway edge and may be crossed (on motorways, do not cross into a closed hard shoulder unless dynamically opened under Art. 156bis)."
+  },
+  {
+    "id": 275,
+    "m": "TC-Priority",
+    "t": "Priority",
+    "q": "An ambulance approaches an intersection with BOTH its siren and blue flashing lights active, while a police officer in the centre raises one arm vertically. What must the ambulance do?",
+    "o": [
+      "Proceed through because emergency vehicles override police signals",
+      "Stop and obey the police officer—under Art. 136(7), emergency vehicles must still obey police officer injunctions",
+      "Proceed only if it slows to 20 km/h"
+    ],
+    "a": 1,
+    "x": "Art. 136(7) exempts emergency vehicles (with both siren and blue lights) from priority rules EXCEPT police officer injunctions (Art. 136(2)(a)). Police signals are always at the top of the hierarchy."
+  },
+  {
+    "id": 276,
+    "m": "TC-Priority",
+    "t": "Priority",
+    "q": "You are driving past a reserved bus lane (D,10) and need to enter a private driveway on your right. May you cross the reserved bus lane?",
+    "o": [
+      "No—you may never cross a D,10 lane under any circumstances",
+      "Yes, under Art. 104(2)(d) you may cross a reserved bus/cycle/tram lane to access roadside property or otherwise inaccessible parking, yielding to users on that lane",
+      "Yes, and buses must yield to you when you indicate"
+    ],
+    "a": 1,
+    "x": "Art. 104(2)(d) allows crossing a reserved lane (D,10, D,11, cycle path/lane or footway) to enter/leave roadside property or otherwise inaccessible parking while yielding to users of that reserved part."
+  },
+  {
+    "id": 277,
+    "m": "PS-Code",
+    "t": "Vehicle safety",
+    "q": "Which part of the Luxembourg vehicle registration certificate (certificat d’immatriculation) must you carry in the car, and where should the other part be kept?",
+    "o": [
+      "Carry Part I (grey) on board; keep Part II (yellow) safely at home",
+      "Carry Part II (yellow) on board; keep Part I (grey) at home",
+      "Carry both Part I and Part II in the glovebox at all times"
+    ],
+    "a": 0,
+    "x": "Under Art. 70(4°)(a), Part I (grey) must be carried on board. Keep Part II (yellow) at home—it may only temporarily replace a stolen Part I for 1 month together with a police theft report."
+  },
+  {
+    "id": 278,
+    "m": "PS-Code",
+    "t": "Licence & load",
+    "q": "Which other vehicle categories does a Luxembourg Category B driving licence automatically authorise you to drive without an extra exam?",
+    "o": [
+      "Category A (all motorcycles) and Category C (trucks)",
+      "Categories AM (mopeds/light quadricycles), F (tractors/machines ≤ 12,000 kg) and quadricycles",
+      "Only Category B passenger cars—nothing else"
+    ],
+    "a": 1,
+    "x": "Under Art. 76(16.3), Category B automatically covers AM, F (tractors/machines ≤ 12,000 kg) and quadricycles (plus A1 ≤ 125 cc in Luxembourg after 2 years of B + 7 h training)."
+  },
+  {
+    "id": 279,
+    "m": "TC-Signs",
+    "t": "Signs",
+    "sign": "B,7b",
+    "q": "What does this double St. Andrew’s Cross sign (B,7b) at an unguarded level crossing indicate?",
+    "o": [
+      "A single-track railway crossing",
+      "A level crossing with MORE than one railway track—moderate speed, clear the tracks immediately on a train’s approach, and watch for a second train",
+      "A tram stop 150 m ahead"
+    ],
+    "a": 1,
+    "x": "B,7a marks a single track; B,7b marks a multi-track level crossing. Under Art. 137(2), moderate speed, cross without lingering, and never assume the crossing is clear after one train passes."
+  },
+  {
+    "id": 280,
+    "m": "PS-Code",
+    "t": "Licence & load",
+    "q": "You are stopped by Police in Luxembourg for driving at 0.90 g/L blood alcohol (0.40 mg/L air), OR for speeding > 50% and ≥ 40 km/h over the limit. How many points are deducted?",
+    "o": [
+      "2 points",
+      "4 points (and extreme speeding > 50% & ≥ 40 km/h triggers immediate on-the-spot licence withdrawal)",
+      "0 points on a first offence"
+    ],
+    "a": 1,
+    "x": "Under Loi 1955 Art. 2bis(2)(10)–(11) & Art. 13(13), alcohol 0.8–<1.2 g/L and extreme speeding (> 50% & ≥ 40 km/h over) each deduct 4 points; extreme speeding (non-CSA) also triggers immediate licence withdrawal."
   }
 ]
