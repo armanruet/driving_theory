@@ -550,6 +550,33 @@ def build_svg_library():
         280, 170
     )
 
+    svgs["roundabout-multilane"] = _wrap(
+        _arrow_defs()
+        + '<rect width="280" height="210" rx="10" fill="#dbe8df"/>'
+        # 4 approaches
+        + '<rect x="108" y="0" width="64" height="210" fill="#45555e"/>'
+        + '<rect x="0" y="73" width="280" height="64" fill="#45555e"/>'
+        # 2-lane circular carriageway
+        + '<circle cx="140" cy="105" r="72" fill="#45555e"/>'
+        + '<circle cx="140" cy="105" r="52" fill="none" stroke="#fff" stroke-width="1.8" stroke-dasharray="6 5"/>'
+        + '<circle cx="140" cy="105" r="30" fill="#6aa876" stroke="#fff" stroke-width="2.5"/>'
+        # Approach lane dividers
+        + '<line x1="140" y1="176" x2="140" y2="210" stroke="#fff" stroke-width="2"/>'
+        + '<line x1="156" y1="176" x2="156" y2="210" stroke="#fff" stroke-width="1.5" stroke-dasharray="5 4"/>'
+        # Outer lane green path (Exit 1 right & Exit 2 straight)
+        + '<path d="M164 202 V168 Q168 134 214 121" fill="none" stroke="#00b894" stroke-width="3" marker-end="url(#ah-g)"/>'
+        + '<path d="M164 178 Q196 146 198 105 Q198 62 156 36 V14" fill="none" stroke="#00b894" stroke-width="2.6" stroke-dasharray="5 3" marker-end="url(#ah-g)"/>'
+        # Inner lane amber path (Exit 3 left: enter inner -> shift outer -> exit)
+        + '<path d="M148 202 V160 A41 41 0 0 0 140 64 A54 54 0 0 0 80 88 H16" fill="none" stroke="#f39c12" stroke-width="3" marker-end="url(#ah-y)"/>'
+        # Labels
+        + '<text x="140" y="108" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="9" fill="#fff">2-LANE</text>'
+        + '<rect x="6" y="6" width="114" height="20" rx="5" fill="#fff" opacity=".92"/>'
+        + '<text x="63" y="19" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="8.8" fill="#008f7b">Outer: R / Straight</text>'
+        + '<rect x="160" y="6" width="114" height="20" rx="5" fill="#fff" opacity=".92"/>'
+        + '<text x="217" y="19" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="8.8" fill="#b47b11">Inner: Left / U-turn</text>',
+        280, 210
+    )
+
     # === 6. DASHBOARD WARNING LIGHTS (LESSON 8 + QUIZ) ===
     def _dash(color, path_html):
         return _wrap(

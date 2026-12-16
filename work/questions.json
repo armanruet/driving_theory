@@ -3779,5 +3779,70 @@
     ],
     "a": 1,
     "x": "Under Loi 1955 Art. 2bis(2)(10)–(11) & Art. 13(13), alcohol 0.8–<1.2 g/L and extreme speeding (> 50% & ≥ 40 km/h over) each deduct 4 points; extreme speeding (non-CSA) also triggers immediate licence withdrawal."
+  },
+  {
+    "id": 281,
+    "m": "TC-Code",
+    "t": "Markings",
+    "q": "A continuous white line outlines a roadside parking strip (bande de stationnement, Art. 110(2)(d)). May you cross this continuous line to enter or leave a parking space?",
+    "o": [
+      "No—no continuous white line may ever be crossed",
+      "Yes—unlike a continuous safety line, continuous white lines (or corner stubs) delimiting parking bays may be crossed",
+      "Only if you are driving an electric vehicle"
+    ],
+    "a": 1,
+    "x": "Under Art. 110(2)(d), continuous white lines (or corner stubs, amorces) that delimit parking strips or bays may be crossed—unlike continuous safety lines in Art. 110(2)(a)."
+  },
+  {
+    "id": 282,
+    "m": "TC-Code",
+    "t": "Markings",
+    "q": "Under the 2024 Art. 110(2)(t) rule, what is required for a speed limit (C,14) or prohibition sign painted directly onto the road surface to be legally valid?",
+    "o": [
+      "It is legally binding on its own even with no upright sign",
+      "It is authorised only in combination with the corresponding upright road sign (it reinforces the sign rather than replacing it)",
+      "It applies only during daylight hours"
+    ],
+    "a": 1,
+    "x": "Art. 110(2)(t) states that painting road signs (A,11–13, A,23, C,14, C,18, C,19) on the carriageway is authorised only in combination with the installation of the upright sign itself."
+  },
+  {
+    "id": 283,
+    "m": "PS-Code",
+    "t": "Lights & weather",
+    "q": "Under Art. 144.A.4°, may you use your front fog lights simultaneously with your main-beam headlights (feux de route)?",
+    "o": [
+      "Yes, on unlit rural roads in fog",
+      "No—front fog lights must never be used simultaneously with main-beam headlights, and must always be lit together with rear lights",
+      "Yes, if visibility is below 50 m"
+    ],
+    "a": 1,
+    "x": "Art. 144.A.4° explicitly prohibits using front fog lights simultaneously with main-beam headlights (feux-route), and requires rear lights to be lit at the same time."
+  },
+  {
+    "id": 284,
+    "m": "TC-Code",
+    "t": "Lights & weather",
+    "q": "What are the statutory colours of passive reflectors (catadioptres) on a motor vehicle in Luxembourg, and what is the colour of a reversing light?",
+    "o": [
+      "White front, amber side, red rear reflectors; white reversing light",
+      "Red front, white side, amber rear reflectors; amber reversing light",
+      "Yellow on all sides; red reversing light"
+    ],
+    "a": 0,
+    "x": "Under Art. 42–45, reflectors (catadioptres) are white at the front, amber on the sides, and red at the rear (triangular red at the rear of trailers); reversing lights are white."
+  },
+  {
+    "id": 285,
+    "m": "TC-Code",
+    "t": "Lights & weather",
+    "q": "Under Art. 149bis, which motor vehicles must ride with dipped headlights switched on even during bright daylight in Luxembourg?",
+    "o": [
+      "Only heavy trucks over 7.5 tonnes",
+      "Motorcycles (as well as tricycles and quadricycles)",
+      "Only vehicles towing a trailer"
+    ],
+    "a": 1,
+    "x": "Art. 149bis makes daytime dipped headlights mandatory for motorcycles (and applicable to tricycles/quadricycles); mopeds are permitted to use their front light by day."
   }
 ]
