@@ -250,18 +250,18 @@ def build_svg_library():
     svgs["mark-lines"] = _wrap(
         '<rect width="260" height="140" rx="10" fill="#45555e"/>'
         # 4 horizontal strips
-        '<line x1="16" y1="24" x2="145" y2="24" stroke="#fff" stroke-width="4.5"/>'
-        '<text class="svg-quiz-hide" x="155" y="28" font-family="Arial,sans-serif" font-weight="700" font-size="10.5" fill="#fff">Continuous: DO NOT cross</text>'
+        '<line x1="14" y1="24" x2="104" y2="24" stroke="#fff" stroke-width="4.5"/>'
+        '<text class="svg-quiz-hide" x="114" y="27.5" font-family="Arial,sans-serif" font-weight="700" font-size="9.5" fill="#fff">Continuous: DO NOT cross</text>'
 
-        '<line x1="16" y1="54" x2="145" y2="54" stroke="#fff" stroke-width="4" stroke-dasharray="14 10"/>'
-        '<text class="svg-quiz-hide" x="155" y="58" font-family="Arial,sans-serif" font-weight="700" font-size="10.5" fill="#fff">Broken: cross if safe</text>'
+        '<line x1="14" y1="54" x2="104" y2="54" stroke="#fff" stroke-width="4" stroke-dasharray="12 8"/>'
+        '<text class="svg-quiz-hide" x="114" y="57.5" font-family="Arial,sans-serif" font-weight="700" font-size="9.5" fill="#fff">Broken: cross if safe</text>'
 
-        '<line x1="16" y1="81" x2="145" y2="81" stroke="#fff" stroke-width="3.5"/>'
-        '<line x1="16" y1="89" x2="145" y2="89" stroke="#fff" stroke-width="3.5" stroke-dasharray="14 10"/>'
-        '<text class="svg-quiz-hide" x="155" y="89" font-family="Arial,sans-serif" font-weight="700" font-size="10.5" fill="#85dac5">Double: obey YOUR side</text>'
+        '<line x1="14" y1="81" x2="104" y2="81" stroke="#fff" stroke-width="3.5"/>'
+        '<line x1="14" y1="89" x2="104" y2="89" stroke="#fff" stroke-width="3.5" stroke-dasharray="12 8"/>'
+        '<text class="svg-quiz-hide" x="114" y="88.5" font-family="Arial,sans-serif" font-weight="700" font-size="9.5" fill="#85dac5">Double: obey YOUR side</text>'
 
-        '<line x1="16" y1="118" x2="145" y2="118" stroke="#facc15" stroke-width="4.5"/>'
-        '<text class="svg-quiz-hide" x="155" y="122" font-family="Arial,sans-serif" font-weight="700" font-size="10.5" fill="#fde047">Yellow: overrides white</text>',
+        '<line x1="14" y1="118" x2="104" y2="118" stroke="#facc15" stroke-width="4.5"/>'
+        '<text class="svg-quiz-hide" x="114" y="121.5" font-family="Arial,sans-serif" font-weight="700" font-size="9.5" fill="#fde047">Yellow: overrides white</text>',
         260, 140
     )
 
@@ -424,7 +424,7 @@ def build_svg_library():
         # continuous footway/cycle path along right edge
         + '<rect x="168" y="0" width="22" height="200" fill="#c97b63"/>'
         + '<rect x="190" y="76" width="90" height="48" fill="#a89f91"/>'
-        + '<text x="235" y="68" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="9.5" fill="#5c5346">Private driveway</text>'
+        + '<text x="234" y="68" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="8.6" fill="#5c5346">Private driveway</text>'
         + '<path d="M148 148 V48" stroke="#00b894" stroke-width="3.2" fill="none" marker-end="url(#ah-g)"/>'
         + '<path d="M214 100 H158" stroke="#f39c12" stroke-width="3.2" fill="none" marker-end="url(#ah-y)"/>'
         + _car(148, 166, 0, "#008f7b", "A")
@@ -538,7 +538,7 @@ def build_svg_library():
         + '<path d="M116 140 V64 Q116 48 128 48" fill="none" stroke="#00b894" stroke-width="3" marker-end="url(#ah-g)"/>'
         # Left turn from centre axis wide into right lane
         + '<path d="M84 140 V62 Q84 24 24 24" fill="none" stroke="#f39c12" stroke-width="3" marker-end="url(#ah-y)"/>'
-        + '<text class="svg-quiz-hide" x="72" y="153" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="9.5" fill="#fff">Two-way: R tight · L axis</text>'
+        + '<text class="svg-quiz-hide" x="72" y="153" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="8.5" fill="#fff">Two-way: R tight · L axis</text>'
         # Right panel: One-way street (left turn from far left edge!)
         + '<rect x="146" y="10" width="124" height="150" rx="8" fill="#45555e"/>'
         + '<rect x="146" y="10" width="124" height="52" rx="6" fill="#45555e"/>'
@@ -546,7 +546,7 @@ def build_svg_library():
         + '<path d="M250 140 V64 Q250 48 264 48" fill="none" stroke="#00b894" stroke-width="3" marker-end="url(#ah-g)"/>'
         + '<path d="M168 140 V54 Q168 24 152 24" fill="none" stroke="#f39c12" stroke-width="3" marker-end="url(#ah-y)"/>'
         + '<path d="M208 138 V100 M202 108 L208 98 L214 108" fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-linecap="round"/>'
-        + '<text class="svg-quiz-hide" x="208" y="153" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="9.5" fill="#fde047">One-way: L from left edge</text>',
+        + '<text class="svg-quiz-hide" x="208" y="153" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="8.5" fill="#fde047">One-way: L from left edge</text>',
         280, 170
     )
 
